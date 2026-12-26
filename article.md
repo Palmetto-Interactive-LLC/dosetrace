@@ -2,13 +2,17 @@
 
 *Matt Lucas · [Palmetto Interactive](https://palmettointeractive.com/) · December 2026*
 
-I love [Cost Plus Drugs](https://costplusdrugs.com/). My son has a congenital heart condition, and Cost Plus has helped our family manage what we spend on prescriptions.
+It’s Christmas night and the kids are getting settled in. I’m sitting here watching the NFL game and doing a little coding.
 
-I’ve been reading Mark Cuban’s recent posts about [pharmacy benefit managers](https://x.com/mcuban/status/2101437645070958903), or PBMs. [Health plans hire them](https://www.gao.gov/products/gao-24-106898) to process prescription claims and negotiate rebates with drug companies. Mark’s also been pushing for [more disclosure of what drug companies and wholesalers charge](https://x.com/mcuban/status/2135428356149514694).
+I’ve been reading a good bit of what Mark Cuban’s been posting lately about [the cost of prescription drugs](https://x.com/mcuban/status/2135428356149514694) and [pharmacy benefit managers](https://x.com/mcuban/status/2101437645070958903), or PBMs. He’d like drug companies and wholesalers to be more open about what they charge.
 
-Another passion of mine is connected data. I love figuring out what you can learn by putting two sets of records together. So on Christmas night, I used AI to help me match the [Cost Plus price list](https://api-docs.costplusdrugs.com/) with public records on drug costs.
+Now, I love [Cost Plus Drugs](https://costplusdrugs.com/). My son has a congenital heart condition, and they’ve helped our family quite a bit with the cost of prescriptions.
 
-## What does it cost to get a prescription to your door?
+So I got to thinking about what we pay for a refill. Could I get a prescription filled and shipped to the house for less than the average pharmacy pays just for the pills?
+
+I love working with connected data, so I figured I’d see if I could answer that while the game was on. I used AI to help me match the [Cost Plus price list](https://api-docs.costplusdrugs.com/) with the prices pharmacies report to the federal government.
+
+## What I’d pay and what a pharmacy pays
 
 On December 25, 2026, Cost Plus listed 30 tablets of imatinib, 400 mg each, for $29.50. Add $5.00 to fill the prescription and $5.25 for standard shipping on that order alone. **You’d pay $39.75 delivered.**
 
@@ -38,7 +42,9 @@ Were people getting more pills when a health plan covered the prescription?
 
 Both groups averaged about 61 tablets. The tablets came in the same 30-count Teva bottle. One prescription can cover several bottles.
 
-These are payments reported before rebates. They include fees to fill prescriptions and money from other payers. We can’t tell what patients paid, what the state ultimately spent or how much a PBM kept.
+The amounts include fees to fill prescriptions and money from other payers. They’re reported before rebates.
+
+[Health plans hire PBMs](https://www.gao.gov/products/gao-24-106898) to handle prescription claims and negotiate rebates with drug companies. These records can’t tell us how much a PBM kept, what patients paid or what the state ultimately spent.
 
 If I were buying that coverage, I’d want to see the paperwork for those 522 prescriptions. How much of the $293,329.71 reached the pharmacies? What came back in rebates?
 
