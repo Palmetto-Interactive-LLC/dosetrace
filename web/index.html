@@ -8,15 +8,17 @@
       content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"
     />
     <link rel="icon" href="data:," />
-    <title>DoseTrace · Massachusetts Medicaid payments</title>
+    <title>DoseTrace · Prescription prices and public payments</title>
     <link rel="stylesheet" href="style.css" />
     <script defer src="dashboard.js"></script>
     <script defer src="search.js"></script>
+    <script defer src="network.js"></script>
+    <link rel="stylesheet" href="network.css" />
   </head>
   <body>
     <header>
       <div class="wrap">
-        <a class="logo" href="#identity"
+        <a class="logo" href="#overview"
           ><svg width="36" height="36" viewBox="0 0 40 36" aria-hidden="true">
             <g transform="rotate(-40 20 18)" fill="none" stroke-width="4">
               <rect x="2" y="10" width="36" height="16" rx="8" stroke="currentColor" />
@@ -45,7 +47,7 @@
             id="search"
             type="search"
             aria-label="Check a med"
-            placeholder="Check a med"
+            placeholder="Check a med by name or code"
             autocomplete="off"
             spellcheck="false"
             aria-controls="lookup"
@@ -56,78 +58,93 @@
         >
       </div>
     </header>
+    <div class="frozen">
+      <div class="wrap">
+        <strong>Data frozen on December 25, 2026.</strong> <span>Prices do not update.</span>
+      </div>
+    </div>
     <div id="lookup" hidden>
       <div class="wrap">
         <div class="lookup-title">
-          <h2>Check a med</h2>
-          <button id="close">Close search</button>
+          <h2 id="selection" tabindex="-1">Check a med</h2>
+          <button id="close" type="button">Close search</button>
         </div>
         <p id="matches" role="status"></p>
-        <div id="options">
-          <label>Drug and strength<select id="drug"></select></label>
-          <label>Package code<select id="package"></select></label>
-          <label>Medicaid records<select id="state"></select></label>
-        </div>
+        <div id="suggestions" aria-label="Choose a medicine and strength" role="group"></div>
         <div id="answer" hidden>
-          <div class="prices" id="compare"></div>
-          <div id="breakdown"></div>
-          <div id="ledger"></div>
+          <div class="prices">
+            <div>
+              <div class="cash-heading">
+                <h3>Cost Plus cash order</h3>
+                <button type="button" id="switch-size" hidden></button>
+              </div>
+              <p id="order-size"></p>
+              <dl id="breakdown" aria-live="polite" aria-atomic="true"></dl>
+            </div>
+            <div>
+              <h3 id="unit-heading"></h3>
+              <p>Compare the same unit across three sources.</p>
+              <dl id="compare"></dl>
+            </div>
+          </div>
+          <div class="records">
+            <div class="options">
+              <label id="package-label">Package code<select id="package"></select></label>
+              <label id="state-label">State comparison<select id="state"></select></label>
+              <p id="package-note"></p>
+            </div>
+            <div id="ledger"></div>
+          </div>
           <div class="source">
-            <button id="csv">Download comparison CSV</button> ·
-            <a
-              href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/checks/payments.md"
-              >How we matched records</a
-            >
+            <button id="csv">Download comparison CSV</button>
+            <span>Searches stay on this device. Check with your pharmacy for today’s price.</span>
           </div>
         </div>
-        <p class="scope">
-          Searches stay on your device. Prices are dated snapshots. Package codes identify possible
-          equivalents. Medicaid reports payments before rebates. These figures cannot predict your
-          insurance price.
-        </p>
       </div>
     </div>
-    <div id="status" class="wrap" role="status">Loading the six figures…</div>
+    <div id="status" class="wrap" role="status">Loading the figures…</div>
     <main hidden>
-      <section id="identity" class="dark">
+      <section id="overview">
         <div class="wrap">
-          <h1>One tablet, two payment rates</h1>
-          <p>
-            Massachusetts Medicaid, 2025. Each row compares the same package. The figures are
-            average dollars per tablet, before rebates.
-          </p>
-          <div class="map">
-            <div class="names">
-              <a
-                href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1e4d828-7870-4ea9-a66a-e658487bd859"
-                ><span>Teva · 30 tablets</span><b id="teva"></b
-              ></a>
-              <a
-                href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a7ccbbf-da20-4012-9717-31c411efb3fb"
-                ><span>Laurus · 30 tablets</span><b id="laurus"></b
-              ></a>
+          <h1>What does a prescription cost?</h1>
+          <img
+            src="pharmacy.webp"
+            width="2098"
+            height="750"
+            alt="A family and pharmacist review a receipt while legislators review public spending."
+          />
+          <div class="overview-facts">
+            <div>
+              <h3>At the pharmacy</h3>
+              <p>
+                For <strong id="order-count"></strong> offers, Cost Plus charged less for 30 pills
+                delivered than the national cost for pharmacies to buy them.
+              </p>
             </div>
-            <svg viewBox="0 0 240 200" preserveAspectRatio="none" aria-hidden="true">
-              <path
-                d="M0 48H40C110 48 90 100 150 100H232M0 152H40C110 152 90 100 150 100M218 90L232 100 218 110"
-              />
-              <circle cx="5" cy="48" r="4" />
-              <circle cx="5" cy="152" r="4" />
-            </svg>
-            <a class="match" href="https://rxnav.nlm.nih.gov/REST/rxcui/476556/historystatus.json"
-              ><span>Both bottles contain</span><b>Emtricitabine<br />+ tenofovir DF</b
-              ><span>200 mg / 300 mg per tablet</span></a
-            >
+            <div>
+              <h3>In Medicaid</h3>
+              <p>
+                We made <strong id="state-count"></strong> comparisons in
+                <strong id="states-count"></strong> states. Each paired direct and health plan
+                payments for the same package.
+              </p>
+            </div>
+            <div>
+              <h3>In Medicare</h3>
+              <p>
+                Connecting ingredients matched <strong id="linked-count"></strong> generic names. A
+                search by name alone matched <strong id="name-count"></strong>.
+              </p>
+            </div>
           </div>
           <div class="source">
-            The amounts include fees to fill prescriptions.
-            <a
-              href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/massachusetts.csv"
-              >See all eight comparisons</a
-            >
-            across both packages.
+            Cost Plus, Dec 25, 2026 and pharmacy survey, Dec 23, 2026. One cash order shipped alone,
+            including both fees. Medicaid, 2025. Medicare Part D, 2024.
           </div>
         </div>
+      </section>
+      <section id="identity" class="dark">
+        <div class="wrap"><div id="network"></div></div>
       </section>
       <section id="quarters">
         <div class="wrap">
@@ -142,15 +159,8 @@
           </figure>
           <div class="source">
             <span
-              ><a
-                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/massachusetts.csv"
-                >Package <span id="package-code"></span
-              ></a>
-              · 750 direct prescriptions and 1,890 through plans, before rebates.</span
-            >
-            <a
-              href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/checks/payments.md"
-              >How we compared payments</a
+              >Teva package <span id="package-code"></span> · 750 direct prescriptions and 1,890
+              through plans, before rebates.</span
             >
           </div>
         </div>
@@ -164,10 +174,7 @@
           </p>
           <div class="comparison">
             <div>
-              <a
-                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/benchmark.csv#L66"
-                >Cost Plus, delivered</a
-              ><strong id="delivered"></strong>
+              <span>Cost Plus, delivered</span><strong id="delivered"></strong>
               <div class="strip" id="cash-strip"></div>
               <div class="bill">
                 <span>Medicine <b id="base"></b></span
@@ -176,9 +183,7 @@
               </div>
             </div>
             <div>
-              <a href="https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
-                >Pharmacy benchmark</a
-              ><strong id="reference"></strong>
+              <span>Pharmacy benchmark</span><strong id="reference"></strong>
               <div class="strip" id="nadac-strip"></div>
               <div class="explain">
                 The national survey average for buying 30 tablets, before filling the prescription.
@@ -186,8 +191,8 @@
             </div>
           </div>
           <div class="source">
-            Cost Plus, Dec 25, 2026, with standard shipping. The Dec 23 pharmacy survey excludes
-            rebates paid later.
+            Cost Plus, Dec 25, 2026, one order shipped alone at standard rates. The Dec 23 pharmacy
+            survey excludes rebates paid later.
           </div>
           <details>
             <summary>See the price per tablet</summary>
@@ -202,19 +207,15 @@
       </section>
       <section id="fees">
         <div class="wrap">
-          <h2>How much do fees matter?</h2>
+          <h2>How many orders cost less?</h2>
           <p>
-            We checked <b id="eligible"></b> generic offers for 30 tablets or capsules. How many
-            came in below the pharmacy benchmark?
+            We compared <b id="eligible"></b> Cost Plus orders of 30 pills with the national cost
+            for pharmacies to buy the pills. Each bar counts orders still below that cost.
           </p>
           <figure id="fee-bars"></figure>
           <div class="source">
-            One order shipped alone. We used the lowest
-            <a
-              href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/benchmark.csv"
-              >matching pharmacy cost</a
-            >
-            for 30 units on Dec 23, 2026.
+            Each order shipped alone at standard rates on Dec 25, 2026. We used the lowest matching
+            pharmacy cost on Dec 23, 2026.
           </div>
         </div>
       </section>
@@ -231,12 +232,8 @@
           </figure>
           <div class="source">
             <span
-              >For
-              <a
-                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/quantities.csv"
-                id="crossed"
-              ></a
-              >, only the 90-count order came in below the December 2026 benchmark.</span
+              >For <span id="crossed"></span>, only the 90-count order came in below the December
+              2026 benchmark.</span
             >
           </div>
         </div>
@@ -252,10 +249,7 @@
           <div class="source">
             <span
               >RxNorm found
-              <a
-                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/recovered.csv"
-                id="new"
-              ></a>
+              <span id="new"></span>
               the name search missed. It also missed <b id="lost"></b> that matched by name.</span
             ><button id="export">Download chart</button>
           </div>

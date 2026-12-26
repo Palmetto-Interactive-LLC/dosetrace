@@ -30,6 +30,14 @@ def build(db):
             product.setdefault("codes", {})[r["ndc"]] = [
                 r[k] for k in ("nadac", "class", "amount", "units", "quarters")
             ]
+    # Limit the alternative quantity to two published prices with verified fees.
+    with open("results/quantities.csv") as f:
+        for r in csv.DictReader(f):
+            products[r["sku"]]["ninety"] = {
+                "quantity": "90",
+                "base": r["base90"],
+                "delivered": r["delivered90"],
+            }
     records = {}
     for n, state, q, dr, du, dt, pr, pu, pt, lo, hi in db.execute("""
       SELECT ndc,state,quarter,p.direct_rx,p.direct_units,p.direct_total,p.plan_rx,p.plan_units,p.plan_total,low,high

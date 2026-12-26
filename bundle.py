@@ -26,7 +26,10 @@ def replace_once(page: str, pattern: str, replacement: str) -> str:
 
 
 def stylesheet() -> str:
-    css = (WEB / "style.css").read_text(encoding="utf-8")
+    css = "\n".join(
+        (WEB / file).read_text(encoding="utf-8")
+        for file in ("style.css", "network.css")
+    )
     types = {
         ".ttf": "font/ttf",
         ".woff": "font/woff",
@@ -56,6 +59,14 @@ def build() -> None:
         page, r'<link\b(?=[^>]*\bhref="style\.css")[^>]*>', f"<style>{css}</style>"
     )
 
+    page = replace_once(page, r'<link rel="stylesheet" href="network.css" />', "")
+    page = replace_once(
+        page,
+        'src="pharmacy.webp"',
+        'src="data:image/webp;base64,'
+        + encoded((WEB / "pharmacy.webp").read_bytes())
+        + '"',
+    )
     blocks = ["<!--" + (ROOT / "LICENSE").read_text(encoding="utf-8") + "-->"]
     for name in ("evidence", "catalog"):
         raw = (WEB / f"{name}.json").read_bytes()
@@ -77,7 +88,7 @@ def build() -> None:
         license_text = license_file.read_text(encoding="utf-8").replace("--", "—")
         blocks.append(f"<!--{license_text}-->")
     scripts = []
-    for name in ("dashboard.js", "search.js"):
+    for name in ("dashboard.js", "search.js", "network.js"):
         tag = rf'<script\b(?=[^>]*\bdefer\b)(?=[^>]*\bsrc="{re.escape(name)}")[^>]*>\s*</script>'
         page = replace_once(page, tag, "")
         source = (WEB / name).read_text(encoding="utf-8")

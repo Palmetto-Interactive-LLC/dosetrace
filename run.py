@@ -143,6 +143,9 @@ left join verified v using(sku) where o.category='Generic'""",
         SELECT ndc, direct_rate, plan_rate, direct_rx, plan_rx FROM sustained
         WHERE state='MA' AND scd='476556' ORDER BY ndc
     """).fetchall()
+    evidence["statePairs"], evidence["stateCount"] = db.execute(
+        "SELECT count(*),count(DISTINCT state) FROM sustained"
+    ).fetchone()
     evidence["packages"] = packages
     evidence["quarters"] = db.execute(
         """select quarter,direct_rate,plan_rate,high from massachusetts where ndc=? order by quarter""",

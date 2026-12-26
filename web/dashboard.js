@@ -135,7 +135,7 @@ function render(d) {
     sizes,
   } = d;
   if (
-    ![total, baseline, ontology, recovered, ...fees, ...sizes].every(
+    ![total, baseline, ontology, recovered, d.statePairs, d.stateCount, ...fees, ...sizes].every(
       (n) => Number.isSafeInteger(n) && n >= 0,
     ) ||
     total === 0 ||
@@ -192,17 +192,11 @@ function render(d) {
   };
   if (d.packages[0][0] !== "00093770456" || d.packages[1][0] !== "42385095330")
     throw new Error("Check the Massachusetts package codes.");
-  for (const [i, id] of ["teva", "laurus"].entries()) {
-    const [, direct, plan] = d.packages[i];
-    for (const [label, value] of [
-      ["State pays directly", direct],
-      ["Via health plan", plan],
-    ]) {
-      const cell = add(byId(id), "span");
-      add(cell, "small", label);
-      add(cell, "strong", usd(value));
-    }
-  }
+  byId("order-count").textContent = count(fees[3]) + " of " + count(fees[0]);
+  byId("state-count").textContent = count(d.statePairs);
+  byId("states-count").textContent = count(d.stateCount);
+  byId("linked-count").textContent = count(ontology) + " of " + count(total);
+  byId("name-count").textContent = count(baseline);
   byId("package-code").textContent = d.packages[0][0];
   const caption = document.querySelector("#quarters figcaption");
   const title = caption.textContent;
@@ -224,7 +218,7 @@ function render(d) {
   }
   const [eligible, ...steps] = fees;
   byId("eligible").textContent = count(eligible);
-  const labels = ["Medicine alone", "With dispensing", "With dispensing and shipping"];
+  const labels = ["Medicine alone", "After the fee to fill it", "With standard shipping too"];
   steps.forEach((n, i) => bar("fee-bars", labels[i], n, eligible));
   const [paired, thirty, ninety, crossed] = sizes;
   byId("paired").textContent = count(paired);

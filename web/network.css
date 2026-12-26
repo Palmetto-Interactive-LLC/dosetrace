@@ -1,0 +1,32 @@
+#network {
+  text-align: center;
+  font:
+    500 16px/1.4 Public,
+    sans-serif;
+  color: #f8f7f0;
+}
+#network h2 {
+  font:
+    500 clamp(min(11vw, 40px), 5.2vw, 76px) / 1.03 Newsreader,
+    Georgia,
+    serif;
+  margin: 0;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+#network p {
+  color: #c1d9d2;
+  font:
+    400 clamp(16px, 1.5vw, 21px) / 1.4 Public,
+    sans-serif;
+  margin: 8px auto 0;
+  max-width: 100%;
+  text-wrap: balance;
+}
+#network svg {
+  display: block;
+  margin: clamp(28px, 3vw, 46px) auto 0;
+  max-width: 100%;
+  height: auto;
+  font-variant-numeric: tabular-nums;
+}

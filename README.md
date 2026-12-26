@@ -1,14 +1,19 @@
 # DoseTrace
 
-[Read the article](article.md) · [Six graphics](figures/) · [Findings and SQL](findings.md) · [Source files](data/SOURCES.md) · [Limitations](LIMITATIONS.md)
+[**Download Check a med**](https://github.com/Palmetto-Interactive-LLC/dosetrace/releases/download/v1.1.0/DoseTrace.html) · [Download the whole project as a ZIP](https://github.com/Palmetto-Interactive-LLC/dosetrace/archive/refs/heads/main.zip)
 
-[**Download Check a med for free**](https://github.com/Palmetto-Interactive-LLC/dosetrace/releases/download/v1.0.0/DoseTrace.html) · [Release and checksums](https://github.com/Palmetto-Interactive-LLC/dosetrace/releases/tag/v1.0.0)
+**Frozen on December 25, 2026.** The free lookup uses Cost Plus prices from that day, pharmacy costs from December 23 and Medicaid payments from 2025. It does not update or check your insurance.
 
-Open the downloaded HTML file in your browser. Search a drug, strength or 11-digit package code. Choose a package and state, then export the comparison as a CSV. No server, account or installation required. Searches stay on your computer. External source links need internet access.
+1. Open the downloaded `DoseTrace.html` in your browser. No sign-in, installation or internet connection needed.
+2. Type a generic name in **Check a med**. Pick the strength and form on your label to see the order total and cost per unit.
+3. Try **amlodipine 5 mg** and choose **Show 90 instead**. The switch appears when both 30 and 90 counts have verified prices.
+4. To follow the Massachusetts example, try **00093770456** for Teva or **42385095330** for Laurus. In the Massachusetts table, switch between payments per prescription, payments per tablet and tablets per prescription.
 
-Try **00093770456**. Massachusetts reported $46.01 per prescription directly and $561.93 through health plans in the second quarter of 2025. Both groups averaged about 61 tablets. Switch to **42385095330** for another supplier of the same tablet.
+Searches stay on your device. You can download the comparison as a CSV. To look up today’s price, visit [Cost Plus Drugs](https://costplusdrugs.com/).
 
-[![Two packages of the same tablet in Massachusetts](figures/identity.png)](article.md)
+[Read the article](article.md) · [Seven illustrations and charts](figures/) · [Check the findings](findings.md) · [Original sources](data/SOURCES.md) · [Limitations](LIMITATIONS.md) · [Release and checksums](https://github.com/Palmetto-Interactive-LLC/dosetrace/releases/tag/v1.1.0)
+
+![Two packages of the same tablet in Massachusetts](figures/identity.png)
 
 [Massachusetts records](results/massachusetts.csv) · [All 2,152 comparisons](results/sustained.csv) · [How we selected the records](checks/payments.md)
 
@@ -16,7 +21,7 @@ The search covers available generic offers with at least one unit-checked compar
 
 ## Run from the repository
 
-After downloading this repo, open a terminal in the project folder. With Python 3 and make installed, run
+For local development, unpack the ZIP and open a terminal in the project folder. With Python 3 and make installed, run
 
 ```sh
 make serve
@@ -36,6 +41,7 @@ This creates a dedicated Python 3.13 environment in `work/.venv`, installs hash-
 
 | Task | Command |
 |---|---|
+| Recalculate the article examples | `duckdb work/a.db < checks/cases.sql` |
 | Repeat input checks, tests and output checks offline | `make check` |
 | Run [the published queries](findings.md) with the DuckDB CLI | `duckdb work/a.db` |
 | Regenerate figures and [SVG](results/match-rate.svg) with uv and installed Chrome | `make capture` |
