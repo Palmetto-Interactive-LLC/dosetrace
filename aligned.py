@@ -1,45 +1,17 @@
 """Build the 2025 national quarterly comparison from the repository root."""
 
 import datetime
-import hashlib
-import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import duckdb
 
-RAW = Path("data/raw/aligned")
-URL = "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv"
-SHA = "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80"
-
-
-def verify(path, expected):
-    with path.open("rb") as stream:
-        if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
-            raise ValueError(f"SHA-256 mismatch for {path}")
-
-
-def download():
-    RAW.mkdir(parents=True, exist_ok=True)
-    target = RAW / "nadac.csv"
-    if target.exists():
-        verify(target, SHA)
-        return
-    with TemporaryDirectory(dir=RAW) as tmp:
-        csv = Path(tmp) / target.name
-        subprocess.run(
-            ["curl", "-fsSL", "--retry", "3", "-o", str(csv), URL], check=True
-        )
-        verify(csv, SHA)
-        csv.replace(target)
+from data.restore import RAW, restore
 
 
 def main():
-    download()
-    verify(
-        Path("data/raw/0/sdud2025_updated11242026.csv"),
-        "967c142333655e00d53b061ca8728bddc0155305aeb10cc1077fe8e2fce6a88a",
-    )
+    restore("nadac2025", RAW, check=False, snapshot=None)
+    restore("sdud", RAW, check=True, snapshot=None)
     db = duckdb.connect()
     db.execute("""
         CREATE TABLE weekly AS

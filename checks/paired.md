@@ -1,6 +1,6 @@
 # Imatinib 400 mg oral tablets in 2025 Medicaid data
 
-Run `.venv/bin/python paired.py` after closing the writer to `work/a.db`.
+Run `work/.venv/bin/python paired.py` after closing the writer to `work/a.db`.
 [Pair ledger](../results/state_pairs.csv) · [Source records](../data/SOURCES.md) · [Unit checks](../data/UNITS.md)
 
 Select distinct NDCs from `prices` with `scd='403879' AND class='G'`.

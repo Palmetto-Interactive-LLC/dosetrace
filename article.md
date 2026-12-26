@@ -1,72 +1,121 @@
-# The $39.75 question Mark Cuban gave us the tools to ask
+# How Mark Cuban’s $39.75 price led us to a question for Georgia
 
-*By [Palmetto Interactive](https://palmettointeractive.com/) · December 2026*
+*By Matt Lucas, [Palmetto Interactive](https://palmettointeractive.com/) · December 2026*
 
-There is a remarkably useful feature tucked inside [Cost Plus Drugs’ public price list](https://api.costplusdrugs.com/pricelist/cpd). Alongside the price, Mark Cuban’s company publishes the identifiers a researcher needs to check its work.
+Mark Cuban’s pharmacy did something I wish more companies would do. They published enough information for us to check their prices ourselves.
 
-Take imatinib. When we looked on December 25, Cost Plus listed 30 tablets of the 400 mg strength for **$29.50**. Add the $5 dispensing fee and $5.25 standard shipping for that one order. The bill comes to **$39.75**.
+Take a drug called imatinib. On December 25, [Cost Plus Drugs](https://costplusdrugs.com/) listed 30 of the 400 mg tablets for $29.50. Add $5.00 to fill the prescription and $5.25 to ship it. **You’re at $39.75 delivered.**
 
-Two days earlier, the federal government’s [pharmacy acquisition benchmark](https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704) was $2.84679 per tablet for each of the [14 linked generic packages](results/benchmark.csv). Multiply by 30 and round to cents. That’s **$85.40** before a pharmacy dispenses or ships anything.
+Two days earlier, the federal government’s [national survey of pharmacy costs](https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704) put the cost of buying those 30 tablets at **$85.40**.
 
-That’s the part worth pausing over. A public cash price, with both fees included, came in below a national benchmark for what pharmacies pay to acquire the drug. We can’t see Cost Plus’s invoice. We can show you [the exact records](results/prices.csv) and [the calculation](findings.md).
+![Cost Plus listed $39.75 including standard shipping. The national pharmacy cost benchmark was $85.40.](figures/cost.png)
 
-![Cost Plus receipt and benchmarks for imatinib](figures/cost.png)
+That second number is what caught my attention. It’s a measure of what pharmacies pay to put the medicine on the shelf. A customer could order it from Cost Plus, pay both fees and still come in under half that amount.
 
-## The search that missed imatinib
+The survey leaves out some rebates. We can’t see what Cost Plus paid its supplier or what your insurance would charge you.
 
-Cuban has [written about passing lower costs through to customers](https://x.com/mcuban/status/1997732468162449641). In a [December 22 healthcare proposal](https://x.com/mcuban/status/2135428356149514694), he pushed for disclosure of manufacturer net prices and wholesale prices to pharmacies and hospitals. Both ideas depend on knowing what buyers are actually comparing.
+When we [checked the two prices](checks/cases.sql), we found something else. Georgia had reported two very different amounts for the same tablet. And the first time we searched for that drug in Medicare, we couldn’t even find it.
 
-Try looking up “Imatinib” in our [Medicare Part D extract](results/spending.csv) using an exact generic-name match. You’ll miss it. Medicare calls it **Imatinib Mesylate**. And even after you find that row, you still have a problem. Which strength was purchased?
+## The one word that got in the way
 
-An ontology is a way to record what things are and how they relate. The [National Library of Medicine’s RxNorm](https://www.nlm.nih.gov/research/umls/rxnorm/) distinguishes an ingredient from a specific strength and form. A National Drug Code identifies a particular packaged product. Cost Plus tells us which codes it can supply an equivalent for. We checked those links against RxNorm before comparing any prices.
+At [Palmetto](https://palmettointeractive.com/work/), we started with a simple question. How many drugs on the Cost Plus price list could we find in Medicare’s prescription spending records?
 
-![How imatinib connects to an eligible package](figures/identity.png)
+We took the names from one list and looked for them on the other. We ignored differences in capital letters and punctuation. **We missed imatinib.**
 
-We put that approach up against straightforward name matching. Of 850 distinct names on generic offers, **571 matched by name and 764 matched through the ingredient graph**. [Imatinib, atorvastatin and the other recoveries](results/recovered.csv) were among 203 names the first pass missed. The graph also lost ten matches. You can inspect [every outcome](results/coverage.csv).
+Here’s why.
 
-![Match rates for name matching and RxNorm](figures/coverage.png)
+![Cost Plus lists Imatinib. Medicare lists Imatinib Mesylate. Both point to imatinib as the active ingredient.](figures/identity.png)
 
-A [2022 Annals study](https://pubmed.ncbi.nlm.nih.gov/35724381/) inspired this experiment. Its [published correction](https://pubmed.ncbi.nlm.nih.gov/35816714/) is one reason we kept the historical estimates out of our results. The underlying measurement problem persists. [Medicare](https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-spending-by-drug/medicare-part-d-spending-by-drug) still pools dosage forms and strengths.
+[Cost Plus](results/benchmark.csv#L66) calls it imatinib. [Medicare](results/spending.csv#L1488) calls it imatinib mesylate. You can stare at those two names and make a pretty good guess. I wouldn’t want to do that 850 times and publish the results.
 
-Consider sucralfate. In [our data](results/multiform.csv), one offer is a 1,000 mg tablet. Another is a suspension containing 100 mg per milliliter. A tablet and a milliliter both count as a unit in their respective records. Giving them the same dollar benchmark would make the comparison meaningless.
+Fortunately, the National Library of Medicine maintains a [drug dictionary called RxNorm](https://www.nlm.nih.gov/research/umls/rxnorm/). It tells us that both names point to [the same active ingredient](https://rxnav.nlm.nih.gov/REST/rxcui/282388/properties.json).
 
-The [additional Medicare spending we could identify](findings.md) measures the reach of the search. To compare products, we turned to [Medicaid utilization](https://data.medicaid.gov/dataset/158a1baa-5506-400a-8ec3-97756f0b0536) and checked [how each product is measured](data/UNITS.md).
+Now we can ask a better question. Which records are for the **400 mg tablet**?
 
-## A question for Georgia
+This is where Cuban’s team did us a real favor. Their [downloadable price list](https://api.costplusdrugs.com/pricelist/cpd) includes package codes for drugs they can supply an equivalent for. Think of a package code like a barcode on a box. It gives us something specific to look up in another list.
 
-For imatinib 400 mg, we picked the linked generic package with the most visible national Medicaid units in 2025. Its code is **59651024130**. In each quarter, [national managed-care reimbursement per tablet](results/national.csv) exceeded fee-for-service reimbursement. The chart shows the highest weekly acquisition benchmark for that exact package in each quarter of the same year.
+We checked those codes against the [400 mg tablet record](https://rxnav.nlm.nih.gov/REST/rxcui/403879/historystatus.json). We found [14 generic package codes](results/benchmark.csv#L66) with a published pharmacy cost. All 14 gave us the same $85.40 for 30 tablets. We don’t know which package Cost Plus would ship.
 
-![National gross reimbursement by program and quarter](figures/quarters.png)
+Neither list could answer our question on its own. Once we connected the records, we could compare the cost of the same 30 tablets.
 
-Geography could explain some of that gap. So we held the state, quarter and package constant. In Georgia in the second quarter, the [public records](results/state_pairs.csv) show the following.
+That map of how a drug name relates to an ingredient, a strength and a package has a name. It’s called an *ontology*.
 
-| Program | Prescriptions | Reported tablets | Gross total reimbursement | Per tablet |
+## What else did we miss?
+
+Of the 850 distinct names on Cost Plus generic offers, we found 571 by name alone. With the drug dictionary and rules for common abbreviations, we found 764.
+
+![The share of names matched rose from 67.2% to 89.9%.](figures/coverage.png)
+
+We [picked up 203 names](results/recovered.csv), including atorvastatin. The new search missed 10 names the first one found. We’ve published [both sets of results](results/coverage.csv) so you can see where each approach worked.
+
+There’s a limit to what connecting records can do. A [2022 study in Annals of Internal Medicine](https://pubmed.ncbi.nlm.nih.gov/35724381/) got us interested in drugs that come in more than one form. We ran our own comparison.
+
+Consider sucralfate. You can buy a 1,000 mg tablet or a liquid containing 100 mg per milliliter. In the public [Medicare file](https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-spending-by-drug/medicare-part-d-spending-by-drug), those forms can get rolled together. How much did Medicare spend on the tablets alone? That file can’t tell us.
+
+[Medicaid publishes package codes](https://data.medicaid.gov/dataset/158a1baa-5506-400a-8ec3-97756f0b0536). Once we [checked the units](data/UNITS.md), we could compare tablets with tablets and liquid with liquid. Across the catalog, we found [172 cases](results/multiform.csv) where we could compare more than one form of the same ingredient or mix of ingredients.
+
+## A question I’d ask in Georgia
+
+Cuban has [asked manufacturers and wholesalers to disclose more of their prices](https://x.com/mcuban/status/2135428356149514694). Here’s a case where I’d love to see the paperwork.
+
+We went back to imatinib. Of the 400 mg packages we matched to the federal survey, we picked the one with the most tablets in the [2025 Medicaid records we could see](results/prices.csv). Its code is **59651024130**.
+
+Medicaid can pay a pharmacy directly. That’s called fee-for-service. A state can also hire a health plan to handle those payments. That’s called managed care.
+
+For this one package, the national records showed a higher amount per tablet under managed care in [every quarter of 2025](results/national.csv#L18-L25).
+
+![National amounts per imatinib tablet under the two Medicaid payment arrangements in 2025.](figures/quarters.png)
+
+Different states pay different amounts. So we looked for places where we could hold the state and the time period constant, too.
+
+Here’s what [Georgia reported from April through June 2025](results/state_pairs.csv). Same package code. Same three months.
+
+| How the prescription was paid | Prescriptions | Tablets | Total reported | Per tablet |
 |---|---:|---:|---:|---:|
-| Managed care | 13 | 474 | $38,526.19 | $81.28 |
-| Fee-for-service | 17 | 510 | $1,552.58 | $3.04 |
+| Through a health plan | 13 | 474 | $38,526.19 | **$81.28** |
+| Directly by the state | 17 | 510 | $1,552.58 | **$3.04** |
 
-**What explains the difference for the same package, in the same state, in the same quarter?** A buyer could ask for the pharmacy payment, applicable contract terms, dispensing charges, other-payer amounts and subsequent adjustments for those claims.
+If I were reviewing that contract, I’d start with those 13 prescriptions. How much did the pharmacies receive? What did the contract say they should receive? Were there adjustments later?
 
-Those are small groups. Only eight state-quarter pairs across four states had visible data for both programs. [Take Georgia out](checks/paired.md) and the remaining six split evenly on which program paid more. The [CMS fields](https://www.medicaid.gov/medicaid/prescription-drugs/downloads/cms-r-144-state-invoice-data-definitions-jul-2021.pdf) include dispensing and other payers, before rebates. They don’t show what a pharmacy benefit manager kept. This is a question a purchaser can put to a contractor, with the relevant product code already in hand.
+The [public totals](https://www.medicaid.gov/medicaid/prescription-drugs/downloads/cms-r-144-state-invoice-data-definitions-jul-2021.pdf) include fees to fill prescriptions and money from other payers. They’re recorded before rebates. They can’t tell us what a middleman kept.
 
-## An idea for Cost Plus
+And the sample is small. Across four states, we could make just eight comparisons that held the state, quarter and package constant. The health plan figure was higher in five. [Leave Georgia out](checks/paired.md) and the other six split evenly.
 
-We ran the same checkout test across [1,423 eligible 30-count generic tablet and capsule offers](results/benchmark.csv). For each offer we used the **lowest** generic acquisition benchmark among its verified equivalent packages. The medication alone came in below that mark 1,330 times. After dispensing and standard shipping on a single order, 328 did.
+Georgia gives us a specific question to ask. We’d need the answer before drawing a conclusion about why those bills differ.
 
-![How fees change the comparison](figures/fees.png)
+## Mark, here’s one thing I’d love to see at checkout
 
-What happens when a buyer can spread the fees over more units? The [Cost Plus API](https://api-docs.costplusdrugs.com/) already publishes sample totals at multiple quantities. We found [1,390 offers with consistent 30- and 90-count examples](results/quantities.csv). For **289** of them, the delivered price per unit fell below the same benchmark only at 90 units.
+Cuban has [written about passing lower costs along to customers](https://x.com/mcuban/status/1997732468162449641). The [Cost Plus price list](https://api-docs.costplusdrugs.com/) gives us a way to see how much of that price makes it to the front door.
 
-![Same offers at two order sizes](figures/quantity.png)
+We checked [1,423 generic offers for 30 tablets or capsules](results/benchmark.csv). When more than one package matched, we used the lowest published generic pharmacy cost.
 
-Take the combination tablet containing 10 mg each of amlodipine and atorvastatin. The published medication amounts were $22.63 for 30 and $67.90 for 90. With $5 dispensing and $5.25 shipping once per order, that’s **$32.88 for 30** or **$78.15 for 90**. The acquisition benchmark was $0.94298 per tablet. The order size changes which side of that line the price falls on.
+The medicine alone came in below that mark 1,330 times. Include the fee to fill the prescription and ship it by itself, and **328 still came in below**.
 
-Cost Plus could put the **delivered price per unit beside each permitted quantity**, with the shipping and dispensing portions visible. Patients and prescribers could compare the options allowed by a prescription without doing the division themselves. An employer could ask its plan for the same breakdown. A pharmacy benchmark alone can't tell someone whether to use insurance or pay cash.
+![Of 1,423 offers, 1,330 were below the benchmark before fees, 518 after dispensing and 328 after shipping.](figures/fees.png)
 
-That is the larger value of publishing the identifiers alongside the price. Anyone can ask a sharper question, see where the records stop and bring the right evidence to the person who can answer it.
+Order size made a difference. Take a tablet containing 10 mg each of amlodipine and atorvastatin. The fee to fill it was $5.00. Shipping was $5.25 either way.
+
+| One order | Medicine | Delivered | Per tablet, delivered |
+|---|---:|---:|---:|
+| 30 tablets | $22.63 | $32.88 | **$1.10** |
+| 90 tablets | $67.90 | $78.15 | **$0.87** |
+
+The pharmacy benchmark was $0.94 per tablet, rounded to the nearest cent. That puts the smaller order above it and the larger one below it.
+
+We found [1,390 offers we could check at both sizes](results/quantities.csv). For **289 of them**, the delivered price per tablet or capsule fell below the benchmark only on the 90-count order.
+
+![At 30 units, 307 offers came in below the benchmark. At 90 units, 596 did.](figures/quantity.png)
+
+I’d put those two delivered prices per tablet right beside the quantities. If my prescription allows either option, I can see what I’d pay today and what each tablet costs. Then I can compare that with my insurance price.
+
+That’s what I like most about what Cost Plus has done here. They gave us enough information to check their price. We ended up with a question for a state buyer and an idea that could help someone filling a prescription.
+
+We’ve put [the data and the work behind it on GitHub](https://github.com/Palmetto-Interactive-LLC/dosetrace). Pick a drug you know and [check the numbers](findings.md).
 
 ---
 
-We built [DoseTrace](https://github.com/Palmetto-Interactive-LLC/dosetrace) at [Palmetto Interactive](https://palmettointeractive.com/work/) using the same approach we use in [Proofline](https://useproofline.app/), our public-records investigation workspace. We connect records across sources and preserve a path back to each observation. Our work on [Membl](https://membl.io/) shares that emphasis on verification.
+Matt Lucas is with [Palmetto Interactive](https://palmettointeractive.com/). We use the same approach in [Proofline](https://useproofline.app/), where we connect public records and let people trace a finding back to its source. We also build [Membl](https://membl.io/).
 
-[Reproduce the analysis](README.md) · [Download the results](results/) · [Read the limitations](LIMITATIONS.md) · [Inspect 20 examples](checks/sample.csv) · [See Cuban's posts](social.md) · [Source register](data/SOURCES.md)
+Research note. We couldn’t verify what the journal’s [correction](https://pubmed.ncbi.nlm.nih.gov/35816714/) changed, so we left the study’s estimates out.
+
+[Sources](data/SOURCES.md) · [20 examples you can check](checks/sample.csv) · [What the data can’t tell us](LIMITATIONS.md) · [Cuban’s posts](social.md)

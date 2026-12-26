@@ -3,7 +3,7 @@ CREATE OR REPLACE TABLE med AS FROM read_csv('work/med.csv',types={'ndc':'VARCHA
 CREATE OR REPLACE TABLE nad AS
 SELECT NDC AS ndc, "Pricing Unit" AS unit, "NADAC Per Unit"::decimal(16,6) AS nadac,
 "Classification for Rate Setting" AS class, "NDC Description" AS description
-FROM read_csv('data/raw/1/*.csv',all_varchar=true) WHERE "As of Date"='12/23/2026';
+FROM read_csv('data/raw/1/nadac-national-average-drug-acquisition-cost-12-23-2026.csv',all_varchar=true) WHERE "As of Date"='12/23/2026';
 CREATE OR REPLACE TABLE offers AS SELECT *,
  CASE WHEN lower(unit) IN ('ea','tablets','capsules') AND
  regexp_matches(label_form,'(?i)tablet|capsule') AND NOT contains(label_form,'&') THEN 'EA'

@@ -1,29 +1,38 @@
 # DoseTrace
 
-**What can we learn when a pharmacy publishes both its prices and its product identifiers?**
+[Read the article](article.md) · [Six graphics](figures/) · [Findings and SQL](findings.md) · [Source files](data/SOURCES.md) · [Limitations](LIMITATIONS.md)
 
-[Read the article](article.md) · [Five findings and SQL](findings.md) · [Original sources](data/SOURCES.md) · [Download results](results/) · [Six publication figures](figures/)
+Cost Plus listed 30 imatinib tablets at **$39.75 delivered**. The U.S. pharmacy cost benchmark for the same strength and quantity was **$85.40**. How do you check that comparison when the same drug goes by different names?
 
-![Name matching versus RxNorm](figures/coverage.png)
+[![Cost Plus and Medicare use different names for the same ingredient](figures/identity.png)](article.md)
 
-We tested the [Cost Plus Drugs pricing API](https://api-docs.costplusdrugs.com/) against Medicare Part D, Medicaid utilization and pharmacy acquisition benchmarks. RxNorm and explicit dictionary rules recovered 203 names and missed 10 that matched by name alone. Medicare still pools strengths and forms. To check dollars per tablet we followed package codes into Medicaid and NADAC.
+## View the figures
 
-[Imatinib investigation](checks/paired.md) · [Fee comparisons](results/benchmark.csv) · [Order sizes](results/quantities.csv) · [Source profiles](data/PROFILE.md) · [Graph schema](ontology.md) · [Limitations](LIMITATIONS.md)
+After downloading this repo, open a terminal in the project folder. With Python 3 and make installed, run
+
+```sh
+make serve
+```
+
+Open [DoseTrace on your computer](http://127.0.0.1:18629/). No package install, account or data download is needed for this view. Press Ctrl+C to stop. If the port is busy, use `make serve PORT=8080` and visit [port 8080](http://127.0.0.1:8080/).
 
 ## Reproduce
 
-Run at the repository root with Python 3.13, uv, curl and make. The build downloads pinned public data, verifies SHA-256, generates the GraphML and DuckDB files in work, exports CSVs and runs tests. It uses [a frozen extract of the December 25 Cost Plus fields](data/offers.json.gz) because the API changes. [Restoration and verification](data/RESTORE.md) explains how to check an original API capture. No credentials or cloud runtime required.
+To rebuild the analysis on macOS or Linux, install [uv](https://docs.astral.sh/uv/), make, curl and shasum. Allow several GB of disk space. From the repo root run
 
 ```sh
-uv venv --python 3.13
-uv pip install -r requirements.txt
 make all
-make check
 ```
 
-Use the DuckDB CLI with `duckdb work/a.db` to run [the queries](findings.md). The Python package can also run them. The CSVs import directly into DuckDB. Read NDC and concept IDs as text, including leading zeros. Verify outputs with `shasum -a 256 -c checks/outputs.sha256`.
+This creates a dedicated Python 3.13 environment in `work/.venv`, installs hash-locked packages, verifies six public downloads and checks the [frozen Cost Plus extract](data/offers.json.gz). It rebuilds the database and graph in `work/`, rewrites the analytical outputs and runs tests. [Restoration notes](data/RESTORE.md) explain how to check a retained API response. [Security and verification](SECURITY.md) covers integrity checks and dependency review.
 
-For the static local dashboard run `make serve` and visit [localhost](http://127.0.0.1:18629/). To regenerate the six PNGs and [standalone chart](results/match-rate.svg), install Google Chrome and run `make capture`. Browser rendering varies by platform.
+| Task | Command |
+|---|---|
+| Repeat input checks, tests and output checks offline | `make check` |
+| Run [the published queries](findings.md) with the DuckDB CLI | `duckdb work/a.db` |
+| Regenerate figures and [SVG](results/match-rate.svg) with uv and installed Chrome | `make capture` |
+
+[How the records connect](ontology.md) · [20 examples](checks/sample.csv) · [Georgia case study](checks/paired.md) · [Data profiles](data/PROFILE.md)
 
 ## Read the evidence
 

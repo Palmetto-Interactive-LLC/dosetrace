@@ -29,6 +29,12 @@ INPUTS = {
         133485403,
         "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101",
     ),
+    "nadac2025": (
+        "aligned/nadac.csv",
+        "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+        139475442,
+        "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80",
+    ),
     "partd": (
         "2/partd.csv",
         "https://data.cms.gov/sites/default/files/2026-06/98218f98-166c-4723-8438-c344a4ef96a6/DSD_PTD_RY26_P04_V10_DY24_BGM.csv",

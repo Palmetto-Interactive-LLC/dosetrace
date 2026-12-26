@@ -9,7 +9,7 @@ mkdir -p data/raw/units data/raw/0
 curl -fLsS https://download.medicaid.gov/data/drugproducts-q3-2026.csv -o data/raw/units/drugproducts-q3-2026.csv
 curl -fLsS https://data.medicaid.gov/api/1/metastore/schemas/data-dictionary/items/8b3e3880-fd1b-487c-9817-9aa93009f2aa -o data/raw/units/dictionary.json
 curl -fLsS https://download.medicaid.gov/data/sdud2025_updated11242026.csv -o data/raw/0/sdud2025_updated11242026.csv
-.venv/bin/python medicaid.py
+work/.venv/bin/python medicaid.py
 shasum -a 256 data/raw/units/* work/med.csv
 ```
 

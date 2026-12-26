@@ -1,142 +1,235 @@
-'use strict';
-const byId = id => document.getElementById(id);
-const count = n => n.toLocaleString('en-US');
-const usd = (n, digits = 2) => n == null ? 'Unavailable' :
-  n > 0 && n < 10 ** -digits ? '<$' + (10 ** -digits).toFixed(digits) :
-  n.toLocaleString('en-US', {style:'currency', currency:'USD', maximumFractionDigits:digits});
-const desktop = matchMedia('(min-width: 681px)');
+"use strict";
+const byId = (id) => document.getElementById(id);
+const count = (n) => n.toLocaleString("en-US");
+const usd = (value) => value.toLocaleString("en-US", { style: "currency", currency: "USD" });
+const desktop = matchMedia("(min-width: 681px)");
 
 function chart(data, compact = false) {
-  const {total, baseline, ontology} = data;
+  const { total, baseline, ontology } = data;
   const width = compact ? 400 : 1160;
   const left = compact ? 20 : 245;
   const length = compact ? 360 : 740;
-  const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   const height = compact ? 330 : 320;
-  svg.setAttribute('viewBox', '0 0 '+width+' '+height);
-  svg.setAttribute('width',width);
-  svg.setAttribute('height',height);
-  svg.setAttribute('role','img');
-  svg.setAttribute('aria-label', 'Medicare Part D matches out of '+total+' generic-offer names. Name matching '+baseline+', RxNorm '+ontology+'.');
+  svg.setAttribute("viewBox", "0 0 " + width + " " + height);
+  svg.setAttribute("width", width);
+  svg.setAttribute("height", height);
+  svg.setAttribute("role", "img");
+  svg.setAttribute(
+    "aria-label",
+    "Medicare Part D matches out of " +
+      total +
+      " generic-offer names. Name matching " +
+      baseline +
+      ", RxNorm " +
+      ontology +
+      ".",
+  );
   function add(type, attrs, content) {
-    const el = document.createElementNS(svg.namespaceURI,type);
-    Object.entries(attrs).forEach(([k,v]) => el.setAttribute(k,v));
+    const el = document.createElementNS(svg.namespaceURI, type);
+    Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v));
     if (content !== undefined) el.textContent = content;
     svg.append(el);
   }
-  function label(x,y,value,size,fill='#102e30',weight=400,anchor='start') {
-    add('text',{x,y,fill,'font-family':'Arial, Helvetica, sans-serif','font-size':size,'font-weight':weight,'text-anchor':anchor},value);
+  function label(x, y, value, size, fill = "#102e30", weight = 400, anchor = "start") {
+    add(
+      "text",
+      {
+        x,
+        y,
+        fill,
+        "font-family": "Arial, Helvetica, sans-serif",
+        "font-size": size,
+        "font-weight": weight,
+        "text-anchor": anchor,
+      },
+      value,
+    );
   }
-  add('rect',{width,height,fill:'#fff'});
-  label(compact?20:36,39,'Medicare Part D · 2024',compact?17:20,'#102e30',700);
-  label(compact?20:1124,compact?62:39,count(total)+' distinct Cost Plus generic names · Dec 2026',compact?13:16,'#485d5b',400,compact?'start':'end');
-  for(let i=0;i<=4;i++){
-    const x=left+length*i/4;
-    if(!compact) add('line',{x1:x,x2:x,y1:92,y2:268,stroke:'#dfe7e3'});
-    label(x,compact?304:81,i*25+'%',14,'#526462',400,compact&&i===0?'start':compact&&i===4?'end':'middle');
+  add("rect", { width, height, fill: "#f8f7f0" });
+  label(compact ? 20 : 36, 39, "Medicare Part D · 2024", compact ? 17 : 20, "#102e30", 700);
+  label(
+    compact ? 20 : 1124,
+    compact ? 62 : 39,
+    count(total) + " distinct Cost Plus generic names · Dec 2026",
+    compact ? 13 : 16,
+    "#485d5b",
+    400,
+    compact ? "start" : "end",
+  );
+  for (let i = 0; i <= 4; i++) {
+    const x = left + (length * i) / 4;
+    if (!compact) add("line", { x1: x, x2: x, y1: 92, y2: 268, stroke: "#c8d2cf" });
+    label(
+      x,
+      compact ? 304 : 81,
+      i * 25 + "%",
+      14,
+      "#526462",
+      400,
+      compact && i === 0 ? "start" : compact && i === 4 ? "end" : "middle",
+    );
   }
-  [['Name only',baseline,'#526d83'],['RxNorm',ontology,'#007663']].forEach(([name,n,color],i)=>{
-    const y=(compact?124:108)+i*(compact?104:94);
-    label(compact?20:36,compact?y-28:y+23,name,compact?18:22,'#102e30',700);
-    label(compact?20:36,compact?y-9:y+48,count(n)+' matched',compact?14:16,'#526462');
-    const bar={x:left,y,width:length,height:compact?38:54,rx:5};
-    add('rect',{...bar,fill:'#edf1ee'});
-    add('rect',{...bar,width:length*n/total,fill:color});
-    label(width-(compact?20:36),compact?y-12:y+39,(100*n/total).toFixed(1)+'%',compact?28:36,color,700,'end');
+  [
+    ["Name only", baseline, "#526d83"],
+    ["RxNorm", ontology, "#007663"],
+  ].forEach(([name, n, color], i) => {
+    const y = (compact ? 124 : 108) + i * (compact ? 104 : 94);
+    label(compact ? 20 : 36, compact ? y - 28 : y + 23, name, compact ? 18 : 22, "#102e30", 700);
+    label(
+      compact ? 20 : 36,
+      compact ? y - 9 : y + 48,
+      count(n) + " matched",
+      compact ? 14 : 16,
+      "#526462",
+    );
+    const bar = { x: left, y, width: length, height: compact ? 38 : 54, rx: 5 };
+    add("rect", { ...bar, fill: "#dce8df" });
+    add("rect", { ...bar, width: (length * n) / total, fill: color });
+    label(
+      width - (compact ? 20 : 36),
+      compact ? y - 12 : y + 39,
+      ((100 * n) / total).toFixed(1) + "%",
+      compact ? 28 : 36,
+      color,
+      700,
+      "end",
+    );
   });
-  if(!compact) label(36,298,'DoseTrace   /   Share of generic-offer medication names matched to Medicare Part D',15,'#526462');
+  if (!compact)
+    label(36, 298, "DoseTrace   /   Generic names matched to Medicare Part D", 15, "#526462");
   return svg;
 }
 
-function row(container, title, amount, note) {
-  const div=document.createElement('div');
-  div.className='row';
-  const label=document.createElement('span');
-  label.textContent=title;
-  if(note){
-    const sub=document.createElement('em');
-    sub.textContent=note;
-    label.append(sub);
-  }
-  const value=document.createElement('b');
-  value.textContent=amount;
-  div.append(label,value);
-  byId(container).append(div);
+function add(parent, tag, text = "", className = "") {
+  const element = document.createElement(tag);
+  element.textContent = text;
+  element.className = className;
+  parent.append(element);
+  return element;
 }
-
-function comparisons({quarters, fees, ndc}) {
-  const ceiling = Math.ceil(Math.max(...quarters.flatMap(q=>q.slice(1))) / 5) * 5;
-  byId('package-code').textContent=ndc;
-  byId('quarter-bars').innerHTML=quarters.map(([q,ffs,mco,max])=>`
-    <div class="quarter">
-      <b>Q${q}</b>
-      <div class="pair" style="--peak:${100*max/ceiling}%">
-        <div style="--width:${100*ffs/ceiling}%"><span>Fee-for-service </span>${usd(ffs)}</div>
-        <div style="--width:${100*mco/ceiling}%"><span>Managed care </span>${usd(mco)}</div>
-      </div>
-      <b class="peak"><span>NADAC max </span>${('$'+max.toFixed(5))}</b>
-    </div>`).join('');
-  const [eligible,...stages]=fees;
-  byId('eligible').textContent=count(eligible);
-  const labels=['Medication only','With dispensing','With dispensing + shipping'];
-  byId('fee-bars').innerHTML=stages.map((n,i)=>{
-    const pct=100*n/eligible;
-    return `<div class="stage">
-      <b>${labels[i]}</b>
-      <div class="rail" style="--width:${pct}%"></div>
-      <strong>${count(n)}</strong><b>${pct.toFixed(1)}%</b>
-    </div>`;
-  }).join('');
+function share(node, ratio) {
+  node.style.setProperty("--share", 100 * ratio + "%");
 }
-
+function bar(id, label, n, total, paired = false) {
+  const item = add(byId(id), "div", "", "bar");
+  add(item, "span", label);
+  share(add(item, "span", "", "rail"), n / total);
+  add(item, "strong", count(n));
+  add(item, "b", ((n / total) * 100).toFixed(1) + "%");
+  if (paired) item.setAttribute("aria-label", label + ", " + n + " of " + total + " offers");
+}
 function render(d) {
-  const [paired,thirty,ninety,crossed]=d.sizes;
-  byId('paired').textContent=count(paired);
-  byId('crossed').textContent=count(crossed);
-  byId('duo').innerHTML=[thirty,ninety].map((n,i)=>`<article><small>${i?90:30} units · One order</small><strong>${(100*n/paired).toFixed(1)}%</strong><i style="--size:${100*n/paired}%"></i>${count(n)} of ${count(paired)} offers</article>`).join('');
-  const {total, baseline, ontology, recovered, quantity, base, dispensing, shipping, nadac, medicaid} = d;
-  if (!Number.isSafeInteger(total) || total<=0 ||
-      ![baseline,ontology,recovered].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=total) ||
-      recovered>ontology || recovered>total-baseline || ontology-recovered>baseline ||
-      !Number.isFinite(quantity) || quantity<=0 ||
-      ![base,dispensing,shipping].every(n=>Number.isFinite(n)&&n>=0) ||
-      ![nadac,medicaid].every(n=>n===null || (Number.isFinite(n)&&n>=0)) ||
-      !['drug','ingredient','ndc','rx','unit','year'].every(k=>typeof d[k]==='string' && d[k].trim()))
-    throw new Error('Check counts, identifiers, units and prices in evidence.json.');
-  for(const k of ['ingredient','ndc','unit']) byId(k).textContent=d[k];
-  for(const k of ['drug','year']) document.querySelectorAll('.'+k).forEach(el=>el.textContent=d[k]);
-  byId('rx').textContent=/^\d+$/.test(d.rx)?'RxCUI '+d.rx:d.rx;
-  byId('qty').textContent=String(quantity)+' '+d.unit;
-  byId('recovered').textContent=count(recovered);
-  const draw=()=>byId('chart').replaceChildren(chart(d,!desktop.matches));
+  const {
+    total,
+    baseline,
+    ontology,
+    recovered,
+    quantity,
+    base,
+    dispensing,
+    shipping,
+    nadac,
+    quarters,
+    fees,
+    sizes,
+  } = d;
+  if (
+    ![total, baseline, ontology, recovered, ...fees, ...sizes].every(
+      (n) => Number.isSafeInteger(n) && n >= 0,
+    ) ||
+    total === 0 ||
+    baseline > total ||
+    ontology > total ||
+    recovered > ontology ||
+    recovered > total - baseline ||
+    ontology - recovered > baseline ||
+    quantity !== 30 ||
+    d.rx !== "403879" ||
+    d.ndc !== "59651024130" ||
+    ![base, dispensing, shipping, nadac].every((n) => Number.isFinite(n) && n >= 0) ||
+    nadac === 0 ||
+    quarters.length !== 4 ||
+    !quarters.every(
+      (r, i) => r.length === 4 && r[0] === i + 1 && r.every((n) => Number.isFinite(n) && n > 0),
+    ) ||
+    fees.length !== 4 ||
+    sizes.length !== 4 ||
+    !fees[0] ||
+    !sizes[0]
+  )
+    throw new Error("The figures need a valid DoseTrace snapshot. Restore web/evidence.json.");
+  const delivered = base + dispensing + shipping;
+  const reference = nadac * quantity;
+  for (const [key, value] of Object.entries({ base, dispensing, shipping, delivered, reference }))
+    byId(key).textContent = usd(value);
+  for (const [label, amount] of [
+    ["Cost Plus before fees", base / quantity],
+    ["Cost Plus with delivery", delivered / quantity],
+    ["Pharmacy benchmark", nadac],
+    ["Medicaid share, 2025", d.medicaid],
+  ]) {
+    add(byId("per-tablet"), "dt", label);
+    add(byId("per-tablet"), "dd", amount === null ? "Unavailable" : usd(amount));
+  }
+  const max = Math.max(delivered, reference);
+  share(byId("cash-strip"), delivered / max);
+  share(byId("nadac-strip"), reference / max);
+  byId("total").textContent = count(total);
+  byId("new").textContent = count(recovered) + " names";
+  byId("lost").textContent = count(baseline + recovered - ontology);
+  const draw = () => byId("chart").replaceChildren(chart(d, !desktop.matches));
   draw();
-  desktop.addEventListener('change',draw);
-  byId('export').onclick=()=>{
-    const xml=new XMLSerializer().serializeToString(chart(d));
-    const url=URL.createObjectURL(new Blob([xml],{type:'image/svg+xml;charset=utf-8'}));
-    const link=document.createElement('a');
-    link.href=url;
-    link.download='dosetrace-match-coverage.svg';
+  desktop.addEventListener("change", draw);
+  byId("export").onclick = () => {
+    const xml = new XMLSerializer().serializeToString(chart(d));
+    const url = URL.createObjectURL(new Blob([xml], { type: "image/svg+xml;charset=utf-8" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "dosetrace-match-coverage.svg";
     link.click();
-    setTimeout(()=>URL.revokeObjectURL(url),30000);
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
   };
-  const delivered=base+dispensing+shipping;
-  row('receipt','Medication',usd(base));
-  row('receipt','Dispensing',usd(dispensing));
-  row('receipt','Standard shipping',usd(shipping));
-  row('receipt','Order total',usd(delivered));
-  row('rates','Cost Plus before fees',usd(base/quantity,5));
-  row('rates','Cost Plus delivered',usd(delivered/quantity,5),'Both fees spread across this order');
-  row('rates','NADAC',usd(nadac,5),'Pharmacy acquisition · Dec 2026');
-  row('rates','Medicaid share',usd(medicaid,5),'Gross reimbursement · '+d.year);
-  comparisons(d);
-  byId('status').hidden=true;
-  document.querySelector('main').hidden=false;
+  byId("package-code").textContent = d.ndc;
+  const caption = document.querySelector("#quarters figcaption");
+  const title = caption.textContent;
+  caption.replaceChildren();
+  add(caption, "span", title);
+  const programs = ["State pays directly", "Through a health plan"];
+  for (const program of programs) add(caption, "span", program, "key");
+  const ceiling = Math.max(...quarters.flatMap((q) => q.slice(1, 3))) * 1.28;
+  for (const [q, ffs, mco] of quarters) {
+    const group = add(byId("quarter-bars"), "div", "", "quarter");
+    const columns = add(group, "div", "", "columns");
+    [ffs, mco].forEach((value, i) => {
+      const column = add(columns, "div");
+      share(column, value / ceiling);
+      const text = add(column, "b", usd(value));
+      text.setAttribute("aria-label", "Q" + q + " " + programs[i] + " " + usd(value));
+    });
+    add(group, "span", "Q" + q);
+  }
+  const [eligible, ...steps] = fees;
+  byId("eligible").textContent = count(eligible);
+  const labels = ["Medicine alone", "With dispensing", "With dispensing and shipping"];
+  steps.forEach((n, i) => bar("fee-bars", labels[i], n, eligible));
+  const [paired, thirty, ninety, crossed] = sizes;
+  byId("paired").textContent = count(paired);
+  byId("crossed").textContent = count(crossed) + " offers";
+  bar("duo", "30 count", thirty, paired, true);
+  bar("duo", "90 count", ninety, paired, true);
+  byId("status").hidden = true;
+  document.querySelector("main").hidden = false;
 }
-
-fetch('evidence.json',{cache:'no-store'}).then(response=>{
-  if(!response.ok) throw new Error('Waiting for web/evidence.json. Refresh once the file is available.');
-  return response.json();
-}).then(render).catch(error=>{
-  byId('status').textContent=location.protocol==='file:'?'Serve the web directory over local HTTP to load evidence.json.':error.message;
-});
+fetch("evidence.json", { cache: "no-store" })
+  .then((response) => {
+    if (!response.ok) throw new Error("Missing web/evidence.json. Restore the file and reload.");
+    return response.json();
+  })
+  .then(render)
+  .catch((error) => {
+    byId("status").textContent =
+      location.protocol === "file:"
+        ? "Run make serve in the project folder and open http://127.0.0.1:18629/."
+        : error.message;
+  });

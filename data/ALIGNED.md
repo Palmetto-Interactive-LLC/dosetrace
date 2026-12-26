@@ -1,6 +1,6 @@
 # 2025 national Medicaid reimbursement and weekly NADAC
 
-Run `.venv/bin/python aligned.py` from the repository root with DuckDB, curl, the [2025 SDUD CSV](https://download.medicaid.gov/data/sdud2025_updated11242026.csv) in `data/raw/0/` and the outputs of `medicaid.py` and `rx.py` in `work/`. The script downloads missing NADAC data and checks both annual CSVs against pinned SHA-256 digests.
+Run `work/.venv/bin/python aligned.py` from the repository root with DuckDB, curl, the [2025 SDUD CSV](https://download.medicaid.gov/data/sdud2025_updated11242026.csv) in `data/raw/0/` and the outputs of `medicaid.py` and `rx.py` in `work/`. The script downloads missing NADAC data and checks both annual CSVs against pinned SHA-256 digests.
 
 [CMS 2025 NADAC](https://data.medicaid.gov/dataset/f38d0706-1239-442c-a3cc-40ef1b686ac0) · [annual CSV](https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv) · [CMS catalog](https://data.medicaid.gov/data.json). Retrieved December 25, 2026 Eastern (December 26 UTC). The local file `data/raw/aligned/nadac.csv` matches the HTTP length of 139,475,442 bytes. SHA-256 values below are local reproducibility checks.
 

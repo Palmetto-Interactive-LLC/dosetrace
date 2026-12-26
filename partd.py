@@ -1,4 +1,4 @@
-"""Run .venv/bin/python -B partd.py from the repo root. No network access.
+"""Run work/.venv/bin/python -B partd.py from the repo root. No network access.
 
 base.csv uses distinct original Generic medication names, ignoring case and
 punctuation but preserving token order, salts and modifiers. Each matching
