@@ -1,86 +1,93 @@
-# Massachusetts reported $46.01 and $561.93 for nearly identical prescription sizes
+# What I found when I matched Mark Cuban’s drug price list with Medicaid records
 
 *Matt Lucas · [Palmetto Interactive](https://palmettointeractive.com/) · December 2026*
 
-From April through June 2025, Massachusetts Medicaid reported an average of **$46.01 per prescription** when the state paid pharmacies directly. When a health plan handled the payment, the average was **$561.93**.
+I love [Cost Plus Drugs](https://costplusdrugs.com/). My son has a congenital heart condition, and Cost Plus has helped our family manage what we spend on prescriptions.
 
-Both figures are for the same generic HIV medication, labeled by Teva and sold in the same 30-tablet bottle. The average prescription sizes were within three hundredths of a tablet of each other.
+I’ve been reading Mark Cuban’s recent posts about [pharmacy benefit managers](https://x.com/mcuban/status/2101437645070958903), or PBMs. [Health plans hire them](https://www.gao.gov/products/gao-24-106898) to process prescription claims and negotiate rebates with drug companies. Mark’s also been pushing for [more disclosure of what drug companies and wholesalers charge](https://x.com/mcuban/status/2135428356149514694).
 
-| Massachusetts, April through June 2025 | State paid directly | Through a health plan |
+Another passion of mine is connected data. I love figuring out what you can learn by putting two sets of records together. So on Christmas night, I used AI to help me match the [Cost Plus price list](https://api-docs.costplusdrugs.com/) with public records on drug costs.
+
+## What does it cost to get a prescription to your door?
+
+On December 25, 2026, Cost Plus listed 30 tablets of imatinib, 400 mg each, for $29.50. Add $5.00 to fill the prescription and $5.25 for standard shipping on that order alone. **You’d pay $39.75 delivered.**
+
+The [December 23 federal survey](https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704) put the national average cost to a pharmacy at **$85.40** for those same 30 tablets. That’s for the medicine alone.
+
+![Cost Plus listed 30 imatinib tablets for $39.75 delivered. The national pharmacy cost for the medicine alone was $85.40.](figures/cost.png)
+
+I checked [1,423 Cost Plus offers](results/benchmark.csv) for 30 generic tablets or capsules. **In 328 cases, you could have the prescription filled and delivered for less than the national average cost of the medicine alone.**
+
+I used the lowest figure when the survey listed several prices for the same drug. For imatinib at this strength, all 14 matching packages had the same rate. The survey leaves out some rebates. An individual pharmacy might pay less, and your insurance might give you a better deal.
+
+![How many Cost Plus orders came in below the national pharmacy cost after adding each fee](figures/fees.png)
+
+## Two ways Massachusetts paid for an HIV medicine
+
+Massachusetts Medicaid can pay a pharmacy directly or cover a prescription through a health plan. For one generic tablet from Teva, direct payments averaged **$46.01 per prescription**. Payments through health plans averaged **$561.93**.
+
+Were people getting more pills when a health plan covered the prescription?
+
+| [Massachusetts Medicaid, April through June 2025](results/massachusetts.csv) | State paid directly | Through a health plan |
 |---|---:|---:|
-| Prescriptions | 238 | 522 |
-| Tablets per prescription | 61.35 | 61.33 |
-| Total reported | $10,950.64 | $293,329.71 |
-| Average per prescription | **$46.01** | **$561.93** |
+| Prescriptions filled | 238 | 522 |
+| Total tablets | 14,601 | 32,012 |
+| Average tablets per prescription | **61.35** | **61.33** |
+| Total payments reported | $10,950.64 | $293,329.71 |
+| Average payment per prescription | **$46.01** | **$561.93** |
 
-The [state’s figures](results/massachusetts.csv) include fees for filling prescriptions and payments from other sources. They’re gross amounts, before rebates. They don’t tell us what patients paid or what Massachusetts ultimately spent.
+Both groups averaged about 61 tablets. The tablets came in the same 30-count Teva bottle. One prescription can cover several bottles.
 
-If I were responsible for that contract, I’d ask the plan to walk me through the $293,329.71. How much went to the pharmacies? Which pricing terms applied? What adjustments came through later?
+These are payments reported before rebates. They include fees to fill prescriptions and money from other payers. We can’t tell what patients paid, what the state ultimately spent or how much a PBM kept.
 
-We found those records while checking prices at Mark Cuban’s Cost Plus Drugs.
+If I were buying that coverage, I’d want to see the paperwork for those 522 prescriptions. How much of the $293,329.71 reached the pharmacies? What came back in rebates?
 
-## What Cost Plus made possible
+![In every quarter of 2025, Massachusetts reported more than 12 times as much per Teva tablet through a health plan as it did directly.](figures/quarters.png)
 
-A price on a website is useful when you’re filling a prescription. For our work at [Palmetto](https://palmettointeractive.com/work/), one of the most useful things in the [Cost Plus file](https://api-docs.costplusdrugs.com/) is the list of package codes that comes with each price.
+## Where AI helped
 
-Each code identifies a specific product down to the package size. Medicaid uses those codes in its [public payment records](https://data.medicaid.gov/dataset/158a1baa-5506-400a-8ec3-97756f0b0536). The federal government uses them in its [weekly survey of pharmacy costs](https://data.medicaid.gov/dataset/f38d0706-1239-442c-a3cc-40ef1b686ac0).
+You can check one of those averages on a calculator. Divide $293,329.71 by 522 prescriptions and you get $561.93. The [2025 Medicaid file](https://data.medicaid.gov/dataset/158a1baa-5506-400a-8ec3-97756f0b0536) has [more than five million rows](data/PROFILE.md).
 
-That let us start with a drug on the Cost Plus list and look up what happened to it across the country. We compared two ways of paying for prescriptions, one package at a time. We kept the state and the quarter the same.
+Cost Plus publishes a code for each package it can use to fill an order. Medicaid uses those same codes. It’s like using the barcode on a box of cereal to compare prices at two grocery stores.
 
-We wanted enough prescriptions on both sides to make the comparison useful. We required at least 100 under each payment method every quarter. We also required the average prescription sizes to be within 10% of each other, all year.
+I wanted to know where a gap like the one in Massachusetts lasted all year. AI helped me write [a short program](payments.sql) to check.
 
-That left [2,152 comparisons across 32 states](results/sustained.csv). In just **eight**, the health plan amount per tablet or capsule was at least twice the direct amount every quarter. The reverse happened **734 times**.
+In each state, the program paired direct and health plan payments for the same package over the same three months. It divided each total by the number of pills.
 
-Massachusetts was unusual. For Teva’s product, the amount per tablet through health plans was more than **12 times** the direct amount in all four quarters.
+After looking at the data, I chose to keep comparisons with at least 100 prescriptions on each side every quarter. The two groups also had to average about the same number of pills per prescription, within 10%.
 
-![Quarterly Medicaid amounts for the same Teva tablet in Massachusetts](figures/quarters.png)
+That left [2,152 comparisons across 32 states](results/sustained.csv). In **eight**, the health plan amount per pill was at least double the direct amount every quarter. The opposite happened **734 times**.
 
-## A second supplier gave us another way to check
+## Two different bottles held the same medicine
 
-We ranked the differences by how well they held up all year. Even in the quarter when the two rates came closest, Teva’s package had the largest ratio in our group.
+For each comparison, I divided the health plan payment per pill by the direct payment per pill. I used the lowest of the four quarterly results to rank each package. That way, one expensive quarter couldn’t put a drug on top. Massachusetts came in first and second.
 
-The second largest gap by that measure belonged to another Massachusetts package, this one from Laurus.
+One was the [Teva bottle](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1e4d828-7870-4ea9-a66a-e658487bd859). The other came from [Laurus](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a7ccbbf-da20-4012-9717-31c411efb3fb). They have different package codes.
 
-The two bottles carry different codes. The [National Library of Medicine’s drug dictionary](https://rxnav.nlm.nih.gov/REST/rxcui/476556/historystatus.json) connects both to the same tablet. Each contains 200 mg of emtricitabine and 300 mg of tenofovir disoproxil fumarate. You can check the labels from [Teva](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1e4d828-7870-4ea9-a66a-e658487bd859) and [Laurus](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a7ccbbf-da20-4012-9717-31c411efb3fb).
+[RxNorm, the National Library of Medicine’s drug dictionary](https://rxnav.nlm.nih.gov/REST/rxcui/476556/historystatus.json), connects both codes to the same tablet. Each contains 200 mg of emtricitabine and 300 mg of tenofovir disoproxil fumarate.
 
-![Full-year Medicaid payments per tablet for both suppliers](figures/identity.png)
+![Massachusetts reported higher payments through health plans for both suppliers of the same tablet.](figures/identity.png)
 
-For Laurus, the health plan amount was more than five times the direct amount every quarter. A review limited to Teva would have missed that entirely.
+The package codes let me compare Teva with Teva and Laurus with Laurus. RxNorm showed me that the top two results were for the same medicine. That’s why I love working with **ontologies**, maps that show how things relate to each other.
 
-We needed to keep the two suppliers separate to compare payments fairly. We also needed to know they sold the same tablet to see the pattern across suppliers. A map of those relationships is called an ontology.
+Every quarter, the health plan amount per tablet was more than **12 times** the direct amount for Teva and more than **five times** for Laurus. When I allowed a 20% difference in prescription size, the two packages [ranked first and third](checks/payments.md).
 
-The ranking depends on the rules we chose. When we relaxed the prescription size limit to 20%, the two packages ranked first and third. We’ve published [the rules and the results with that limit removed](checks/payments.md).
+On Christmas Day, Cost Plus listed [30 of these tablets](results/benchmark.csv) for $8.99. Add $5.00 to fill the prescription and $5.25 to ship it alone. That’s **$19.24 delivered**. The supplier can vary. The Medicaid prescriptions were larger on average and filled the year before, so we can’t use that price to calculate savings.
 
-Cuban has [called for more disclosure of the prices manufacturers and wholesalers charge](https://x.com/mcuban/status/2135428356149514694). I’d like to see the same level of detail on the payment side. The public records tell us which contracts to ask about. We’d need the underlying statements to explain the difference.
+## Check a medicine yourself
 
-## What a customer can actually buy
+We built [DoseTrace](https://github.com/Palmetto-Interactive-LLC/dosetrace) at [Palmetto Interactive](https://palmettointeractive.com/work/) so anyone can run these comparisons for free, including the Cost Plus team. [Download the file](https://github.com/Palmetto-Interactive-LLC/dosetrace/releases/download/v1.0.0/DoseTrace.html) and open it in your browser. It works offline, and your searches stay on your computer.
 
-On December 25, 2026, [Cost Plus listed the same strength](results/benchmark.csv) at **$8.99 for 30 tablets**. Add $5.00 to fill the prescription and $5.25 for standard shipping. That brings one order to **$19.24**.
+Enter a name in **Check a med** or try **00093770456** for Teva and **42385095330** for Laurus. You can compare payments per pill or per prescription and download the numbers.
 
-That price is from 2026. The Medicaid records cover 2025. It’s for 30 tablets, and Cost Plus can supply an equivalent product. We can’t apply it to the 2025 prescriptions and call the difference savings.
+If you buy prescription coverage for your employees, try a drug you spend a lot on. Ask your plan what the pharmacy received for that package and how much you got back in rebates.
 
-We could make a much closer comparison using prices published two days apart. We checked [1,423 generic offers](results/benchmark.csv) for 30 tablets or capsules against the [December 23 pharmacy cost survey](https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704). When several generic packages qualified, we used the lowest reported cost.
+As a dad, I want to know what a refill is going to cost my family before I order it. Mark Cuban and his team made that easy. They also gave the rest of us enough information to check their prices for ourselves.
 
-For **328 offers**, a customer could pay for the medicine, have the prescription filled and get it delivered for less than the national benchmark for buying the medicine alone.
-
-![The number of Cost Plus offers below the pharmacy benchmark after each fee](figures/fees.png)
-
-One example is imatinib. All 14 matching generic packages had the same benchmark for 30 of the 400 mg tablets. Cost Plus listed the order for less than half that amount, including both fees.
-
-![Imatinib cost $39.75 delivered compared with an $85.40 pharmacy acquisition benchmark](figures/cost.png)
-
-The survey excludes some rebates. It won’t tell you what an individual pharmacy paid or whether your insurance offers a better deal.
-
-## A free way to check another drug
-
-We built [DoseTrace](https://github.com/Palmetto-Interactive-LLC/dosetrace) so the Cost Plus team, state buyers and anyone else can run these comparisons for free.
-
-[Download DoseTrace](https://github.com/Palmetto-Interactive-LLC/dosetrace/releases/download/v1.0.0/DoseTrace.html) and open it in a browser. Type **00093770456** into **Check a med** to see the Massachusetts records. Switch between dollars per prescription, dollars per tablet and tablets per prescription. Select **42385095330** to check the second supplier. You can download the numbers for either one. The file works offline, and your searches stay on your computer.
-
-For anyone buying prescription coverage, I’d start with a drug that accounts for a meaningful share of your bill. Pull the package code from the claims file and ask the plan to reconcile its numbers with the pharmacy’s. For the Teva prescriptions, I’d want to see what happened between the pharmacy counter and the $561.93 average.
+We need more people like Mark Cuban.
 
 ---
 
-At [Palmetto Interactive](https://palmettointeractive.com/), we use the same approach in [Proofline](https://useproofline.app/), where we connect public records and let people trace a finding back to its source. We also build [Membl](https://membl.io/).
+At [Palmetto Interactive](https://palmettointeractive.com/), we use the same approach in [Proofline](https://useproofline.app/), where you can trace a finding back to the public records behind it. We also build [Membl](https://membl.io/).
 
 [Source files](data/SOURCES.md) · [Run the calculations](checks/payments.sql) · [Other findings](findings.md) · [Limitations](LIMITATIONS.md)
