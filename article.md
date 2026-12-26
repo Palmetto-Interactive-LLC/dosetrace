@@ -20,7 +20,7 @@ The [December 23 federal survey](https://data.medicaid.gov/dataset/fbb83258-11c7
 
 ![Cost Plus listed 30 imatinib tablets for $39.75 delivered. The national pharmacy cost for the medicine alone was $85.40.](figures/cost.png)
 
-I checked [1,423 Cost Plus offers](results/benchmark.csv) for 30 generic tablets or capsules. **In 328 cases, you could have the prescription filled and delivered for less than the national average cost of the medicine alone.**
+I checked 1,423 Cost Plus offers for 30 generic tablets or capsules. **In 328 cases, you could have the prescription filled and delivered for less than the national average cost of the medicine alone.**
 
 I used the lowest figure when the survey listed several prices for the same drug. For imatinib at this strength, all 14 matching packages had the same rate. The survey leaves out some rebates. An individual pharmacy might pay less, and your insurance might give you a better deal.
 
@@ -78,7 +78,7 @@ The package codes let me compare Teva with Teva and Laurus with Laurus. RxNorm s
 
 Every quarter, the health plan amount per tablet was more than **12 times** the direct amount for Teva and more than **five times** for Laurus. When I allowed a 20% difference in prescription size, the two packages [ranked first and third](checks/payments.md).
 
-On Christmas Day, Cost Plus listed [30 of these tablets](results/benchmark.csv) for $8.99. Add $5.00 to fill the prescription and $5.25 to ship it alone. That’s **$19.24 delivered**. The supplier can vary. The Medicaid prescriptions were larger on average and filled the year before, so we can’t use that price to calculate savings.
+On Christmas Day, Cost Plus listed 30 of these tablets for $8.99. Add $5.00 to fill the prescription and $5.25 to ship it alone. That’s **$19.24 delivered**. The supplier can vary. The Medicaid prescriptions were larger on average and filled the year before, so we can’t use that price to calculate savings.
 
 ## Check a medicine yourself
 
