@@ -2,11 +2,19 @@
 
 [Read the article](article.md) · [Six graphics](figures/) · [Findings and SQL](findings.md) · [Source files](data/SOURCES.md) · [Limitations](LIMITATIONS.md)
 
-Cost Plus listed 30 imatinib tablets at **$39.75 delivered**. The U.S. pharmacy cost benchmark for the same strength and quantity was **$85.40**. How do you check that comparison when the same drug goes by different names?
+[**Download Check a med for free**](https://github.com/Palmetto-Interactive-LLC/dosetrace/releases/download/v1.0.0/DoseTrace.html) · [Release and checksums](https://github.com/Palmetto-Interactive-LLC/dosetrace/releases/tag/v1.0.0)
 
-[![Cost Plus and Medicare use different names for the same ingredient](figures/identity.png)](article.md)
+Open the downloaded HTML file in your browser. Search a drug, strength or 11-digit package code. Choose a package and state, then export the comparison as a CSV. No server, account or installation required. Searches stay on your computer. External source links need internet access.
 
-## View the figures
+Try **00093770456**. Massachusetts reported $46.01 per prescription directly and $561.93 through health plans in the second quarter of 2025. Both groups averaged about 61 tablets. Switch to **42385095330** for another supplier of the same tablet.
+
+[![Two packages of the same tablet in Massachusetts](figures/identity.png)](article.md)
+
+[Massachusetts records](results/massachusetts.csv) · [All 2,152 comparisons](results/sustained.csv) · [How we selected the records](checks/payments.md)
+
+The search covers available generic offers with at least one unit-checked comparison. State results require comparable prescription sizes and sufficient visible data all year. National figures use Medicaid's share. State comparisons include all payers. Missing results never mean zero. The catalog is a December 2026 snapshot, not a live quote.
+
+## Run from the repository
 
 After downloading this repo, open a terminal in the project folder. With Python 3 and make installed, run
 
@@ -24,7 +32,7 @@ To rebuild the analysis on macOS or Linux, install [uv](https://docs.astral.sh/u
 make all
 ```
 
-This creates a dedicated Python 3.13 environment in `work/.venv`, installs hash-locked packages, verifies six public downloads and checks the [frozen Cost Plus extract](data/offers.json.gz). It rebuilds the database and graph in `work/`, rewrites the analytical outputs and runs tests. [Restoration notes](data/RESTORE.md) explain how to check a retained API response. [Security and verification](SECURITY.md) covers integrity checks and dependency review.
+This creates a dedicated Python 3.13 environment in `work/.venv`, installs hash-locked packages, verifies six public downloads and checks the [frozen Cost Plus extract](data/offers.json.gz). It rebuilds the database and graph in `work/`, rewrites the analytical outputs, generates DoseTrace.html and runs tests. [Restoration notes](data/RESTORE.md) explain how to check a retained API response. [Security and verification](SECURITY.md) covers integrity checks and dependency review.
 
 | Task | Command |
 |---|---|
@@ -47,3 +55,7 @@ This creates a dedicated Python 3.13 environment in `work/.venv`, installs hash-
 Each spending row is a single CMS Overall brand and generic pair. The weighted column is the 2024 CMS weighted average per dosage unit. Join through ingredient sets for context only. The prices table repeats each SKU across eligible packages. Never sum spend or orders down that table. The 2025 Medicaid amount column is the Medicaid component. National quarterly and state case studies instead use gross total reimbursement including other payers. Missing values stay missing.
 
 An independent research project from [Palmetto Interactive](https://palmettointeractive.com/). No affiliation with or endorsement by Cost Plus Drugs, CMS or NLM is implied.
+
+## License
+
+The original DoseTrace software is free to use and modify under the [MIT License](LICENSE). The license covers the software. External datasets retain their source terms, and the bundled fonts use the [Open Font License](SECURITY.md#dashboard-assets). The article and publication figures are separate editorial material.

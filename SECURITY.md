@@ -34,4 +34,4 @@ Contact [Palmetto Interactive](https://palmettointeractive.com/) privately with 
 
 ## Dashboard assets
 
-The dashboard loads its scripts, styles and fonts locally. The links to source records take you off the local page. [Newsreader](https://github.com/google/fonts/tree/main/ofl/newsreader) and [Public Sans](https://github.com/google/fonts/tree/main/ofl/publicsans) are bundled under their respective [Newsreader](web/fonts/newsreader-OFL.txt) and [Public Sans](web/fonts/publicsans-OFL.txt) Open Font Licenses.
+The single-file release embeds the catalog, fonts and scripts, blocks network requests with a content security policy and stores no queries. Opening an external source link navigates away. The development dashboard loads its scripts, styles and fonts locally. The links to source records take you off the local page. [Newsreader](https://github.com/google/fonts/tree/main/ofl/newsreader) and [Public Sans](https://github.com/google/fonts/tree/main/ofl/publicsans) are bundled under their respective [Newsreader](web/fonts/newsreader-OFL.txt) and [Public Sans](web/fonts/publicsans-OFL.txt) Open Font Licenses.

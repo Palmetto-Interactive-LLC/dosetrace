@@ -18,9 +18,9 @@ Cached in `data/raw/costplus/`.
 
 Cached under `data/raw/study/`.
 
-- [PubMed paper](https://pubmed.ncbi.nlm.nih.gov/35724381/) and [published correction](https://pubmed.ncbi.nlm.nih.gov/35816714/) indexed together in [Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35724381%20OR%20EXT_ID:35816714&format=json&resultType=core) (citations.json).
+- [PubMed paper](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35724381&format=json) and [published correction](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35816714&format=json) indexed together in [Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35724381%20OR%20EXT_ID:35816714&format=json&resultType=core) (citations.json).
 - [OpenAlex methods excerpt](https://api.openalex.org/works/https://doi.org/10.7326/m22-0756) (m22-0756.json) confirms 109 drugs and catalog date. [Correction record](https://api.openalex.org/works/https://doi.org/10.7326/l22-0294) (l22-0294.json) lacks the correction text.
-- [Medical Economics](https://www.medicaleconomics.com/view/medicare-could-save-billions-buying-generics-through-mark-cuban-prescription-drug-company) (coverage.html) describes the 89/109 comparison, exclusions and 2020 data. The publisher restricted access to the [full letter](https://doi.org/10.7326/M22-0756) and [correction](https://doi.org/10.7326/L22-0294). The effect of that correction remains unverified.
+- [Medical Economics](https://www.medicaleconomics.com/view/medicare-could-save-billions-buying-generics-through-mark-cuban-prescription-drug-company) (coverage.html) describes the 89/109 comparison, exclusions and 2020 data. The publisher restricted access to the full letter (DOI 10.7326/M22-0756) and correction (DOI 10.7326/L22-0294). The effect of that correction remains unverified.
 
 # CMS Medicare Part D Spending by Drug
 
@@ -74,7 +74,7 @@ Retrieved 2026-12-25 America/New_York (2026-12-26 UTC). All cached paths below a
 
 - [CMS 2025 dataset](https://data.medicaid.gov/dataset/158a1baa-5506-400a-8ec3-97756f0b0536) and [catalog](https://data.medicaid.gov/data.json) (`catalog.json`). Catalog modified time for 2025 was 2026-11-24T16:28:32Z. The [2026 API](https://data.medicaid.gov/api/1/datastore/query/2957a7f9-9a15-453e-9afd-3bbdcbac8fd3/0?limit=1&sort%5B0%5D%5Bproperty%5D=quarter&sort%5B0%5D%5Border%5D=desc) (`latest.json`) returned Q2 first in descending quarter order. 2025 is the latest full calendar year.
 - [sdud2025_updated11242026.csv](https://download.medicaid.gov/data/sdud2025_updated11242026.csv) matches HTTP Content-Length of 509,785,751 bytes. HTTP Last-Modified was 2026-12-07 17:11:42 UTC (`headers.txt`). SHA-256 `967c142333655e00d53b061ca8728bddc0155305aeb10cc1077fe8e2fce6a88a`.
-- [2025 API](https://data.medicaid.gov/api/1/datastore/query/158a1baa-5506-400a-8ec3-97756f0b0536/0?limit=1) (`count.json`) confirms 5,322,430 records. [CMS field dictionary](https://data.medicaid.gov/api/1/metastore/schemas/data-dictionary/items/6eb01b59-271e-4a58-b9b8-2d17e2cbd34b) (`dictionary.json`) defines reimbursement, units and codes. [CMS FAQ](https://www.medicaid.gov/faq/2020-04-09/91811) identifies XX as national.
+- [2025 API](https://data.medicaid.gov/api/1/datastore/query/158a1baa-5506-400a-8ec3-97756f0b0536/0?limit=1) (`count.json`) confirms 5,322,430 records. [CMS field dictionary](https://data.medicaid.gov/api/1/metastore/schemas/data-dictionary/items/6eb01b59-271e-4a58-b9b8-2d17e2cbd34b) (`dictionary.json`) defines reimbursement, units and codes. CMS FAQ 91811 identifies XX as national.
 
 Recheck from repo root. Live metadata may change. Download the pinned CSV in an empty directory with `curl -fLsS -D headers.txt -O https://download.medicaid.gov/data/sdud2025_updated11242026.csv`.
 
@@ -104,3 +104,7 @@ curl -fsSL -D concept.headers https://rxnav.nlm.nih.gov/REST/rxcui/860975/histor
 ## Bulk analysis and supplemental files
 
 All retrieved 2026-12-25 Eastern. [NLM release list](https://www.nlm.nih.gov/research/umls/rxnorm/docs/rxnormfiles.html) · [December 7 current prescribable content](https://download.nlm.nih.gov/rxnorm/RxNorm_full_prescribe_12072026.zip) saved as `data/raw/3/rx.zip`. Bulk resolution avoids tens of thousands of live calls. [Unit codes and retrieval](UNITS.md) from [CMS MDRP](https://download.medicaid.gov/data/drugproducts-q3-2026.csv) and [weekly bounds](ALIGNED.md) from [2025 NADAC](https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv) supplement the initial profile. [Public posts](../social.md) supply editorial context only.
+
+## Massachusetts package verification
+
+Checked December 25, 2026 Eastern. The DailyMed labels for [Teva 0093-7704-56](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1e4d828-7870-4ea9-a66a-e658487bd859) and [Laurus 42385-953-30](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a7ccbbf-da20-4012-9717-31c411efb3fb) identify 30-tablet bottles of the [same strength](https://rxnav.nlm.nih.gov/REST/rxcui/476556/historystatus.json). Code, dosage and package count are also present in the cached Medicaid product file. The [comparison](../checks/payments.md) uses the same local releases as the main analysis.

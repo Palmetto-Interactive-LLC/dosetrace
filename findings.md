@@ -33,12 +33,12 @@ SELECT count(*),countif(below_before),countif(base+dispensing<floor_rate*quantit
 SELECT count(*),countif(below30),countif(below90),countif(below90 AND NOT below30) FROM 'results/quantities.csv';
 ```
 
-**5. Georgia reported $81.28 versus $3.04 per imatinib tablet** for managed care and fee-for-service in Q2 2025, across 13 and 17 prescriptions. Only eight [state-quarter pairs](checks/paired.md) were visible for that package. Five went in this direction. Gross total reimbursement includes other payers and dispensing, before rebates. The cause is unknown.
+**5. Massachusetts reported $46.01 versus $561.93 per prescription** for the same Teva package in Q2 2025. Average quantities were 61.35 and 61.33 tablets. These are reported gross reimbursements before rebates. [Selection rules](checks/payments.md) · [All eight comparisons](results/massachusetts.csv) · [Other case study in Georgia](checks/paired.md).
 
 ```sql
-SELECT state,quarter,round(mcou_total_usd/mcou_units,2),round(ffsu_total_usd/ffsu_units,2),
- mcou_prescriptions,ffsu_prescriptions,count(*) OVER(),countif(higher='MCOU') OVER()
-FROM 'results/state_pairs.csv' WHERE ndc='59651024130' ORDER BY 1,2;
+SELECT direct_units/direct_rx,plan_units/plan_rx,round(direct_total/direct_rx,2),
+ round(plan_total/plan_rx,2) FROM massachusetts WHERE quarter=2 AND ndc='00093770456';
+SELECT count(*),countif(plan_double),countif(direct_double) FROM sustained;
 ```
 
 [Case-study calculations](checks/cases.sql) reproduce the article examples. [Mapping coverage](results/levels.csv) and [unresolved records](results/attrition.csv) show where identifiers failed.

@@ -1,5 +1,6 @@
 """Export the six article figures from a temporary loopback-only server."""
 
+import csv
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -55,6 +56,40 @@ def capture():
                         path="figures/" + section.get_attribute("id") + ".png"
                     )
             page.close()
+        for width in (390, 1440):
+            offline = browser.new_page(viewport={"width": width, "height": 1000})
+            offline.context.set_offline(True)
+            traffic = []
+            offline.on(
+                "request",
+                lambda r, traffic=traffic: (
+                    traffic.append(r.url) if r.url.startswith("http") else None
+                ),
+            )
+            offline.goto(Path("DoseTrace.html").resolve().as_uri())
+            offline.fill("#search", "00093770456")
+            offline.wait_for_selector("#ledger tbody")
+            assert "$561.93" in offline.inner_text("#ledger")
+            assert "$46.01" in offline.inner_text("#ledger")
+            assert offline.evaluate("document.body.scrollWidth<=innerWidth")
+            offline.select_option("#ledger select", "size")
+            assert "61.35" in offline.inner_text("#ledger")
+            offline.select_option("#ledger select", "unit")
+            assert "$9.16" in offline.inner_text("#ledger")
+            with offline.expect_download() as download:
+                offline.click("#csv")
+            with download.value.path().open() as f:
+                rows = list(csv.DictReader(f))
+                assert len(rows) == 4 and rows[1]["ndc11"] == "00093770456"
+                assert rows[1]["plan_total_usd"] == "293329.71"
+            offline.select_option("#package", "42385095330")
+            assert "$19.24" in offline.inner_text("#breakdown")
+            offline.fill("#search", "imatinib")
+            assert offline.locator("#drug option").count() == 2
+            offline.fill("#search", "unmatched test string")
+            assert offline.is_hidden("#answer")
+            assert not traffic, traffic
+            offline.close()
         browser.close()
         server.shutdown()
 

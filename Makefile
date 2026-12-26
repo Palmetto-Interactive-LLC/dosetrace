@@ -9,6 +9,7 @@ all: $(PY)
 	$(SYNC) --python $(PY) requirements.lock
 	$(PY) data/restore.py --only $(INPUTS)
 	$(PY) run.py
+	$(PY) bundle.py
 	$(MAKE) check
 
 $(PY):
@@ -24,6 +25,7 @@ serve:
 	python3 -m http.server $(PORT) --bind 127.0.0.1 --directory web
 
 capture:
+	python3 bundle.py
 	@test -x work/.capture/bin/python || uv venv --python 3.13 work/.capture
 	$(SYNC) --python work/.capture/bin/python capture.lock
 	work/.capture/bin/python capture.py

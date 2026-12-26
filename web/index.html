@@ -8,14 +8,15 @@
       content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"
     />
     <link rel="icon" href="data:," />
-    <title>DoseTrace · The price of imatinib</title>
+    <title>DoseTrace · Massachusetts Medicaid payments</title>
     <link rel="stylesheet" href="style.css" />
     <script defer src="dashboard.js"></script>
+    <script defer src="search.js"></script>
   </head>
   <body>
     <header>
       <div class="wrap">
-        <a class="logo" href="#cost"
+        <a class="logo" href="#identity"
           ><svg width="36" height="36" viewBox="0 0 40 36" aria-hidden="true">
             <g transform="rotate(-40 20 18)" fill="none" stroke-width="4">
               <rect x="2" y="10" width="36" height="16" rx="8" stroke="currentColor" />
@@ -24,20 +25,139 @@
           >DoseTrace</a
         >
         <nav>
-          <a href="#cost">Price</a><a href="#identity">Drug names</a><a href="#coverage">Matches</a
-          ><a href="#quarters">Medicaid</a><a href="#fees">Fees</a
-          ><a href="#quantity">Order size</a>
+          <a href="#identity">Massachusetts</a><a href="#cost">Cost Plus</a
+          ><a href="#coverage">Methods</a>
         </nav>
+        <label class="searchbox"
+          ><svg
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 7 7" />
+          </svg>
+          <input
+            id="search"
+            type="search"
+            aria-label="Check a med"
+            placeholder="Check a med"
+            autocomplete="off"
+            spellcheck="false"
+            aria-controls="lookup"
+        /></label>
+
         <a href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/article.md"
           >Read the article</a
         >
       </div>
     </header>
+    <div id="lookup" hidden>
+      <div class="wrap">
+        <div class="lookup-title">
+          <h2>Check a med</h2>
+          <button id="close">Close search</button>
+        </div>
+        <p id="matches" role="status"></p>
+        <div id="options">
+          <label>Drug and strength<select id="drug"></select></label>
+          <label>Package code<select id="package"></select></label>
+          <label>Medicaid records<select id="state"></select></label>
+        </div>
+        <div id="answer" hidden>
+          <div class="prices" id="compare"></div>
+          <div id="breakdown"></div>
+          <div id="ledger"></div>
+          <div class="source">
+            <button id="csv">Download comparison CSV</button> ·
+            <a
+              href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/checks/payments.md"
+              >How we matched records</a
+            >
+          </div>
+        </div>
+        <p class="scope">
+          Searches stay on your device. Prices are dated snapshots. Package codes identify possible
+          equivalents. Medicaid reports payments before rebates. These figures cannot predict your
+          insurance price.
+        </p>
+      </div>
+    </div>
     <div id="status" class="wrap" role="status">Loading the six figures…</div>
     <main hidden>
-      <section id="cost">
+      <section id="identity" class="dark">
         <div class="wrap">
-          <h1>What do 30 tablets cost?</h1>
+          <h1>One tablet, two payment rates</h1>
+          <p>
+            Massachusetts Medicaid, 2025. Each row compares the same package. The figures are
+            average dollars per tablet, before rebates.
+          </p>
+          <div class="map">
+            <div class="names">
+              <a
+                href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1e4d828-7870-4ea9-a66a-e658487bd859"
+                ><span>Teva · 30 tablets</span><b id="teva"></b
+              ></a>
+              <a
+                href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a7ccbbf-da20-4012-9717-31c411efb3fb"
+                ><span>Laurus · 30 tablets</span><b id="laurus"></b
+              ></a>
+            </div>
+            <svg viewBox="0 0 240 200" preserveAspectRatio="none" aria-hidden="true">
+              <path
+                d="M0 48H40C110 48 90 100 150 100H232M0 152H40C110 152 90 100 150 100M218 90L232 100 218 110"
+              />
+              <circle cx="5" cy="48" r="4" />
+              <circle cx="5" cy="152" r="4" />
+            </svg>
+            <a class="match" href="https://rxnav.nlm.nih.gov/REST/rxcui/476556/historystatus.json"
+              ><span>Both bottles contain</span><b>Emtricitabine<br />+ tenofovir DF</b
+              ><span>200 mg / 300 mg per tablet</span></a
+            >
+          </div>
+          <div class="source">
+            The amounts include fees to fill prescriptions.
+            <a
+              href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/massachusetts.csv"
+              >See all eight comparisons</a
+            >
+            across both packages.
+          </div>
+        </div>
+      </section>
+      <section id="quarters">
+        <div class="wrap">
+          <h2>The gap lasted all year</h2>
+          <p>
+            For Teva’s tablet, the amount reported through health plans was more than 12 times the
+            direct rate every quarter in Massachusetts.
+          </p>
+          <figure>
+            <figcaption>Dollars per tablet in 2025</figcaption>
+            <div id="quarter-bars"></div>
+          </figure>
+          <div class="source">
+            <span
+              ><a
+                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/massachusetts.csv"
+                >Package <span id="package-code"></span
+              ></a>
+              · 750 direct prescriptions and 1,890 through plans, before rebates.</span
+            >
+            <a
+              href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/checks/payments.md"
+              >How we compared payments</a
+            >
+          </div>
+        </div>
+      </section>
+      <section id="cost" class="dark">
+        <div class="wrap">
+          <h2>What do 30 tablets cost?</h2>
           <p>
             Imatinib, 400 mg. The Cost Plus price includes delivery. The pharmacy benchmark covers
             the drug alone.
@@ -80,89 +200,6 @@
           </details>
         </div>
       </section>
-      <section id="identity" class="dark">
-        <div class="wrap">
-          <h2>Two names. One ingredient.</h2>
-          <p>
-            An exact search misses this match. RxNorm, the national drug dictionary, links both
-            names to imatinib.
-          </p>
-          <div class="map">
-            <div class="names">
-              <a
-                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/benchmark.csv#L66"
-                ><span>Cost Plus</span><b>Imatinib</b></a
-              >
-              <a
-                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/spending.csv#L1488"
-                ><span>Medicare Part D</span><b>Imatinib <em>Mesylate</em></b></a
-              >
-            </div>
-            <svg viewBox="0 0 240 200" preserveAspectRatio="none" aria-hidden="true">
-              <path
-                d="M0 48H40C110 48 90 100 150 100H232M0 152H40C110 152 90 100 150 100M218 90L232 100 218 110"
-              />
-              <circle cx="5" cy="48" r="4" />
-              <circle cx="5" cy="152" r="4" />
-            </svg>
-            <a class="match" href="https://rxnav.nlm.nih.gov/REST/rxcui/282388/properties.json"
-              ><span>Shared ingredient</span><b>Imatinib</b><span>RxNorm 282388</span></a
-            >
-          </div>
-          <div class="source">
-            Medicare groups strengths together. We used the
-            <a href="https://rxnav.nlm.nih.gov/REST/rxcui/403879/historystatus.json"
-              >400 mg tablet</a
-            >
-            and <a href="#quarters">one matching package</a> to check Medicaid records.
-          </div>
-        </div>
-      </section>
-      <section id="coverage">
-        <div class="wrap">
-          <h2>The names we missed</h2>
-          <p>
-            We looked for <b id="total"></b> generic drug names from Cost Plus in Medicare’s 2024
-            spending records.
-          </p>
-          <div id="chart"></div>
-          <div class="source">
-            <span
-              >RxNorm found
-              <a
-                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/recovered.csv"
-                id="new"
-              ></a>
-              the name search missed. It also missed <b id="lost"></b> that matched by name.</span
-            ><button id="export">Download chart</button>
-          </div>
-        </div>
-      </section>
-      <section id="quarters" class="dark">
-        <div class="wrap">
-          <h2>What did Medicaid report?</h2>
-          <p>
-            For this 400 mg imatinib tablet, the amount reported through health plans was higher
-            every quarter of 2025.
-          </p>
-          <figure>
-            <figcaption>National amount per tablet</figcaption>
-            <div id="quarter-bars"></div>
-          </figure>
-          <div class="source">
-            <span
-              ><a
-                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/national.csv#L18-L25"
-                >Package <span id="package-code"></span
-              ></a>
-              · Includes fees and payments from other sources, before rebates.</span
-            ><a
-              href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/state_pairs.csv"
-              >Check state differences</a
-            >
-          </div>
-        </div>
-      </section>
       <section id="fees">
         <div class="wrap">
           <h2>How much do fees matter?</h2>
@@ -201,6 +238,26 @@
               ></a
               >, only the 90-count order came in below the December 2026 benchmark.</span
             >
+          </div>
+        </div>
+      </section>
+      <section id="coverage">
+        <div class="wrap">
+          <h2>How much of the catalog could we connect?</h2>
+          <p>
+            We looked for <b id="total"></b> generic drug names from Cost Plus in Medicare’s 2024
+            spending records.
+          </p>
+          <div id="chart"></div>
+          <div class="source">
+            <span
+              >RxNorm found
+              <a
+                href="https://github.com/Palmetto-Interactive-LLC/dosetrace/blob/main/results/recovered.csv"
+                id="new"
+              ></a>
+              the name search missed. It also missed <b id="lost"></b> that matched by name.</span
+            ><button id="export">Download chart</button>
           </div>
         </div>
       </section>

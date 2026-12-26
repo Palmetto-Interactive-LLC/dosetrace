@@ -89,3 +89,52 @@ class EvidenceTests(unittest.TestCase):
             ),
             289,
         )
+
+
+class PaymentTests(unittest.TestCase):
+    def test_two_packages(self):
+        annual = rows("results/sustained.csv")
+        self.assertEqual(len(annual), len({(r["State"], r["NDC"]) for r in annual}))
+        self.assertEqual(
+            (
+                len(annual),
+                sum(r["plan_double"] == "true" for r in annual),
+                sum(r["direct_double"] == "true" for r in annual),
+            ),
+            (2152, 8, 734),
+        )
+        leaders = sorted(annual, key=lambda r: D(r["min_ratio"]), reverse=True)[:2]
+        self.assertEqual(
+            [(r["State"], r["NDC"], r["scd"]) for r in leaders],
+            [("MA", "00093770456", "476556"), ("MA", "42385095330", "476556")],
+        )
+        self.assertGreater(D(leaders[0]["min_ratio"]), 12)
+        self.assertGreater(D(leaders[1]["min_ratio"]), 5)
+
+    def test_original_claim_totals(self):
+        data = rows("results/massachusetts.csv")
+        self.assertEqual(len(data), 8)
+        expected = {}
+        for r in data:
+            for prefix, program in [("direct", "FFSU"), ("plan", "MCOU")]:
+                expected[r["NDC"], r["quarter"], program] = tuple(
+                    D(r[prefix + "_" + key])
+                    for key in ("rx", "units", "total", "medicaid")
+                )
+        originals = {}
+        with open("data/raw/0/sdud2025_updated11242026.csv") as source:
+            for line in source:
+                if not line.startswith(
+                    (
+                        "FFSU,MA,00093770456,",
+                        "MCOU,MA,00093770456,",
+                        "FFSU,MA,42385095330,",
+                        "MCOU,MA,42385095330,",
+                    )
+                ):
+                    continue
+                r = next(csv.reader([line]))
+                self.assertEqual((r[6], r[8]), ("2025", "false"))
+                originals[r[2], r[7], r[0]] = tuple(D(r[i]) for i in (11, 10, 12, 13))
+        self.assertEqual(len(originals), 16)
+        self.assertEqual(originals, expected)

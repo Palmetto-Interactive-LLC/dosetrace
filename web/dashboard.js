@@ -190,7 +190,20 @@ function render(d) {
     link.click();
     setTimeout(() => URL.revokeObjectURL(url), 30000);
   };
-  byId("package-code").textContent = d.ndc;
+  if (d.packages[0][0] !== "00093770456" || d.packages[1][0] !== "42385095330")
+    throw new Error("Check the Massachusetts package codes.");
+  for (const [i, id] of ["teva", "laurus"].entries()) {
+    const [, direct, plan] = d.packages[i];
+    for (const [label, value] of [
+      ["State pays directly", direct],
+      ["Via health plan", plan],
+    ]) {
+      const cell = add(byId(id), "span");
+      add(cell, "small", label);
+      add(cell, "strong", usd(value));
+    }
+  }
+  byId("package-code").textContent = d.packages[0][0];
   const caption = document.querySelector("#quarters figcaption");
   const title = caption.textContent;
   caption.replaceChildren();
@@ -221,11 +234,14 @@ function render(d) {
   byId("status").hidden = true;
   document.querySelector("main").hidden = false;
 }
-fetch("evidence.json", { cache: "no-store" })
-  .then((response) => {
-    if (!response.ok) throw new Error("Missing web/evidence.json. Restore the file and reload.");
-    return response.json();
-  })
+async function readData(name) {
+  const data = byId("offline-" + name);
+  if (data) return JSON.parse(data.textContent);
+  const response = await fetch(name + ".json", { cache: "no-store" });
+  if (!response.ok) throw new Error("Missing " + name + ".json. Restore the data and reload.");
+  return response.json();
+}
+readData("evidence")
   .then(render)
   .catch((error) => {
     byId("status").textContent =

@@ -13,6 +13,7 @@ import medicaid
 import partd
 import quantities
 import rx
+import search_index
 
 
 def save(db, query, path):
@@ -78,9 +79,12 @@ def main():
     aligned.main()
     db = duckdb.connect("work/a.db")
     db.execute(Path("link.sql").read_text())
+    db.execute(Path("payments.sql").read_text())
     queries = {
         k: "FROM " + k
         for k in (
+            "sustained",
+            "massachusetts",
             "coverage",
             "mapping",
             "audit",
@@ -135,9 +139,14 @@ left join verified v using(sku) where o.category='Generic'""",
         """select clinical as drug,ingredient_names as ingredient,ndc,scd as rx,quantity::int as quantity,'tablets' as unit,base,dispensing,shipping,nadac,medicaid,'2025' as year from prices where scd='403879' and class='G' and medicaid is not null order by units desc,ndc,sku limit 1"""
     )
     evidence.update(dict(zip([c[0] for c in cursor.description], cursor.fetchall()[0])))
+    packages = db.execute("""
+        SELECT ndc, direct_rate, plan_rate, direct_rx, plan_rx FROM sustained
+        WHERE state='MA' AND scd='476556' ORDER BY ndc
+    """).fetchall()
+    evidence["packages"] = packages
     evidence["quarters"] = db.execute(
-        """select quarter,max(rate) filter(program='FFSU'),max(rate) filter(program='MCOU'),max(high) from read_csv('results/national.csv',types={'ndc':'VARCHAR'}) where ndc=? group by quarter order by quarter""",
-        [evidence["ndc"]],
+        """select quarter,direct_rate,plan_rate,high from massachusetts where ndc=? order by quarter""",
+        [packages[0][0]],
     ).fetchall()
     evidence["fees"] = db.execute(
         """select count(*),countif(below_before),countif(base+dispensing<floor_rate*quantity),countif(below_after) from benchmark where quantity=30"""
@@ -149,6 +158,7 @@ left join verified v using(sku) where o.category='Generic'""",
     Path("web/evidence.json").write_text(
         json.dumps(evidence, default=float, indent=2) + "\n"
     )
+    search_index.build(db)
     graph(db)
     db.close()
     subprocess.run([sys.executable, "paired.py"], check=True)

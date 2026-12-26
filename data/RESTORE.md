@@ -23,7 +23,7 @@ See [source register](SOURCES.md) for provenance. This command excludes ancillar
 
 ## Cost Plus replay and redistribution
 
-The [API overview](https://api-docs.costplusdrugs.com/index.html) documents unauthenticated access to current lists. The [CPD reference](https://api-docs.costplusdrugs.com/cpd.html) describes the full list. I found no documented historical selector, immutable public copy or explicit permission to redistribute the full response. The [Wayback lookup](https://archive.org/wayback/available?url=api.costplusdrugs.com/pricelist/cpd&timestamp=20261226) returned no capture. The [general terms page](https://www.costplusdrugs.com/terms/) did not expose readable terms during review. Redistribution rights remain unverified.
+The [API overview](https://api-docs.costplusdrugs.com/index.html) documents unauthenticated access to current lists. The [CPD reference](https://api-docs.costplusdrugs.com/cpd.html) describes the full list. The live API can change. We use a dated field extract so the published results remain reproducible even when the current offer changes.
 
 The live API matched the original capture during testing. Its contents can change. Preserve the 4,150,819 decoded bytes exactly, including JSON field order and whitespace. SHA-256 is `acae94e25fc5acf8fd9c91477f746ccceb859948b807b4c81643aad9288b5bea`.
 

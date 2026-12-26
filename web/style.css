@@ -553,3 +553,234 @@ details p {
     font-size: 12px;
   }
 }
+
+.names a > b {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 6px;
+}
+.names b small {
+  display: block;
+  font-size: clamp(12px, 1.2vw, 16px);
+  font-weight: 450;
+  letter-spacing: 0;
+  color: var(--soft);
+}
+.names b strong {
+  font-size: clamp(26px, 3vw, 46px);
+  font-weight: 600;
+  color: var(--green);
+}
+.names b span + span strong {
+  color: var(--other);
+}
+.names a > span {
+  font-weight: 700;
+  color: var(--paper);
+}
+.match b {
+  font-size: clamp(24px, 2.65vw, 40px);
+}
+#cost .bill b {
+  color: var(--paper);
+}
+#cost .strip {
+  background: #244849;
+}
+#cost .comparison > div + div strong,
+#cost .comparison > div + div a {
+  color: #b7d1e3;
+}
+#nadac-strip:before {
+  background: #b7d1e3;
+}
+@media (max-width: 720px) {
+  .names a {
+    min-height: 106px;
+  }
+  .names:after {
+    top: 211px;
+  }
+  .names a > span {
+    font-size: 14px;
+  }
+  .names b small {
+    font-size: 11px;
+  }
+  .match b {
+    font-size: 30px;
+  }
+}
+.searchbox {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--green);
+  padding: 9px 15px;
+  gap: 8px;
+  border-radius: 25px;
+  color: var(--green);
+  background: white;
+  max-width: 285px;
+}
+.searchbox input {
+  border: 0;
+  font: inherit;
+  width: 100%;
+  color: var(--ink);
+  min-width: 0;
+  background: none;
+}
+.searchbox input::placeholder {
+  color: var(--green);
+}
+.searchbox input:focus {
+  outline: none;
+}
+.searchbox:focus-within {
+  box-shadow: 0 0 0 3px var(--tint);
+}
+#lookup {
+  padding: 36px 0 44px;
+  background: #edf4ee;
+  border-bottom: 1px solid var(--line);
+}
+#lookup h2 {
+  font-size: 44px;
+}
+.lookup-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#lookup p,
+#breakdown,
+#ledger {
+  font-size: 16px;
+  color: var(--soft);
+  max-width: 100%;
+}
+#options:not([hidden]),
+.prices {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 18px;
+  margin: 22px 0;
+}
+#options label {
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+select {
+  display: block;
+  margin-top: 6px;
+  font: inherit;
+  padding: 12px 8px;
+  width: 100%;
+  border: 1px solid #788f84;
+  border-radius: 6px;
+  color: var(--ink);
+  background: white;
+  text-overflow: ellipsis;
+}
+#lookup .prices {
+  grid-template-columns: repeat(3, 1fr);
+  padding: 20px 0;
+  border-block: 1px solid var(--line);
+}
+.prices b {
+  display: block;
+  font-size: clamp(26px, 3.5vw, 48px);
+  font-weight: 550;
+  letter-spacing: -0.03em;
+  line-height: 1.3;
+}
+.prices div:first-child b {
+  color: var(--green);
+}
+#lookup small {
+  font-size: 14px;
+  color: var(--soft);
+}
+#ledger {
+  margin-top: 22px;
+  overflow: auto;
+}
+#ledger table {
+  width: 100%;
+  text-align: right;
+  border-collapse: collapse;
+}
+#ledger td,
+#ledger th {
+  padding: 10px 6px;
+  border-bottom: 1px solid var(--line);
+}
+#ledger tr > :first-child {
+  text-align: left;
+}
+#ledger caption {
+  text-align: left;
+  font-weight: 700;
+  color: var(--ink);
+  padding-bottom: 8px;
+}
+#lookup .scope {
+  margin-top: 18px;
+  font-size: 14px;
+}
+#lookup .source {
+  margin-top: 14px;
+}
+@media (max-width: 1100px) {
+  nav {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  header .wrap {
+    padding: 12px 0;
+    flex-wrap: wrap;
+  }
+  .searchbox {
+    order: 3;
+    max-width: 100%;
+    width: 100%;
+  }
+  #options:not([hidden]),
+  #lookup .prices {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .prices b {
+    display: inline;
+    float: right;
+  }
+  .prices small {
+    display: block;
+  }
+  #lookup h2 {
+    font-size: 34px;
+  }
+  #lookup {
+    padding-top: 24px;
+  }
+  #ledger table {
+    font-size: 13px;
+  }
+}
+
+#ledger caption select {
+  display: inline-block;
+  width: auto;
+  margin: 4px 0 4px 12px;
+  padding: 5px 8px;
+  font-size: 14px;
+}
+@media (max-width: 720px) {
+  #ledger caption select {
+    margin-left: 0;
+    display: block;
+  }
+}
