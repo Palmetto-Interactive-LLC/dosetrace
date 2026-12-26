@@ -1,0 +1,173 @@
+ingredients,ingredient_names,forms,drugs,dosage_forms
+10156,sucralfate,2,2,Oral Suspension | Oral Tablet
+10169,sulfacetamide,2,2,Ophthalmic Solution | Topical Lotion
+10180|10829,sulfamethoxazole | trimethoprim,2,3,Oral Suspension | Oral Tablet
+10600,timolol,2,5,Ophthalmic Gel | Ophthalmic Solution
+10627,tobramycin,2,2,Inhalation Solution | Ophthalmic Solution
+10753,tretinoin,3,7,Oral Capsule | Topical Cream | Topical Gel
+10759,triamcinolone,5,11,Oral Paste | Topical Cream | Topical Lotion | Topical Ointment | Topical Spray
+10759|7597,triamcinolone | nystatin,2,2,Topical Cream | Topical Ointment
+10763|5487,triamterene | hydrochlorothiazide,2,3,Oral Capsule | Oral Tablet
+10811,trihexyphenidyl,2,3,Oral Solution | Oral Tablet
+108118,mometasone,4,4,Metered Dose Nasal Spray | Topical Cream | Topical Lotion | Topical Ointment
+11170,verapamil,3,12,Extended Release Oral Capsule | Extended Release Oral Tablet | Oral Tablet
+114477,levetiracetam,3,7,Extended Release Oral Tablet | Oral Solution | Oral Tablet
+1191,aspirin,2,2,Chewable Tablet | Delayed Release Oral Tablet
+119565,tolterodine,2,4,Extended Release Oral Capsule | Oral Tablet
+135391,olopatadine,2,2,Metered Dose Nasal Spray | Ophthalmic Solution
+135447,donepezil,2,5,Disintegrating Oral Tablet | Oral Tablet
+1357536,tofacitinib,2,3,Extended Release Oral Tablet | Oral Tablet
+135775,zolmitriptan,2,4,Disintegrating Oral Tablet | Oral Tablet
+139462,moxifloxacin,2,2,Ophthalmic Solution | Oral Tablet
+1514,betamethasone,4,10,Topical Cream | Topical Gel | Topical Lotion | Topical Ointment
+1514|2623,betamethasone | clotrimazole,2,2,Topical Cream | Topical Lotion
+1514|29365,betamethasone | calcipotriene,2,2,Topical Ointment | Topical Suspension
+1520,betaxolol,2,2,Ophthalmic Solution | Oral Tablet
+153970,hyoscyamine,3,3,Disintegrating Oral Tablet | Oral Tablet | Sublingual Tablet
+1546438,glycopyrronium,2,3,Oral Solution | Oral Tablet
+15996,mirtazapine,2,7,Disintegrating Oral Tablet | Oral Tablet
+167,acetazolamide,2,3,Extended Release Oral Capsule | Oral Tablet
+17128,lansoprazole,2,4,Delayed Release Oral Capsule | Disintegrating Oral Tablet
+18603,azelastine,2,2,Metered Dose Nasal Spray | Ophthalmic Solution
+1894,calcitriol,2,3,Oral Capsule | Oral Solution
+19831,budesonide,4,4,Delayed Release Oral Capsule | Extended Release Oral Tablet | Inhalation Suspension | Rectal Foam
+2002,carbamazepine,5,9,Chewable Tablet | Extended Release Oral Capsule | Extended Release Oral Tablet | Oral Suspension | Oral Tablet
+2019|6375,carbidopa | levodopa,3,9,Extended Release Oral Capsule | Extended Release Oral Tablet | Oral Tablet
+20352,carvedilol,2,8,Extended Release Oral Capsule | Oral Tablet
+20610,cetirizine,2,3,Oral Solution | Oral Tablet
+21090,ciclopirox,5,5,Medicated Shampoo | Topical Cream | Topical Gel | Topical Lotion | Topical Solution
+21212,clarithromycin,2,3,Extended Release Oral Tablet | Oral Tablet
+214342,calcium acetate,2,2,Oral Capsule | Oral Tablet
+2177,cefadroxil,2,2,Oral Capsule | Oral Tablet
+21949,cyclobenzaprine,2,5,Extended Release Oral Capsule | Oral Tablet
+2231,cephalexin,2,4,Oral Capsule | Oral Tablet
+237159,levalbuterol,2,2,Inhalation Solution | Metered Dose Inhaler
+24605,etodolac,3,7,Extended Release Oral Tablet | Oral Capsule | Oral Tablet
+24812,felbamate,2,3,Oral Suspension | Oral Tablet
+25126,fluocinolone,5,5,Otic Solution | Topical Cream | Topical Oil | Topical Ointment | Topical Solution
+2551,ciprofloxacin,2,4,Ophthalmic Solution | Oral Tablet
+2556,citalopram,2,4,Oral Solution | Oral Tablet
+2582,clindamycin,6,8,Oral Capsule | Topical Foam | Topical Gel | Topical Lotion | Topical Solution | Vaginal Cream
+2590,clobetasol,8,10,Medicated Shampoo | Topical Cream | Topical Foam | Topical Gel | Topical Lotion | Topical Ointment | Topical Solution | Topical Spray
+2599,clonidine,2,4,Extended Release Oral Tablet | Oral Tablet
+26225,ondansetron,3,5,Disintegrating Oral Tablet | Oral Solution | Oral Tablet
+2623,clotrimazole,2,2,Topical Cream | Vaginal Cream
+2685,colestipol,2,2,Granules for Oral Suspension | Oral Tablet
+275635,desloratadine,2,2,Disintegrating Oral Tablet | Oral Tablet
+28031,itraconazole,2,2,Oral Capsule | Oral Solution
+281,acyclovir,4,5,Oral Capsule | Oral Tablet | Topical Cream | Topical Ointment
+28439,lamotrigine,3,14,Disintegrating Oral Tablet | Extended Release Oral Tablet | Oral Tablet
+28889,loratadine,2,2,Oral Solution | Oral Tablet
+29365,calcipotriene,3,3,Topical Cream | Topical Ointment | Topical Solution
+3008,cyclosporine,2,6,Oral Capsule | Oral Solution
+3013,cyproheptadine,2,2,Oral Solution | Oral Tablet
+3108,dapsone,2,4,Oral Tablet | Topical Gel
+321988,escitalopram,2,4,Oral Solution | Oral Tablet
+3251,desmopressin,2,3,Nasal Spray | Oral Tablet
+3254,desonide,3,3,Topical Cream | Topical Lotion | Topical Ointment
+3255,desoximetasone,3,5,Topical Cream | Topical Ointment | Topical Spray
+32624,oxcarbazepine,2,4,Oral Suspension | Oral Tablet
+3264,dexamethasone,3,9,Ophthalmic Solution | Oral Solution | Oral Tablet
+3264|7299|8536,dexamethasone | neomycin | polymyxin B,2,2,Ophthalmic Ointment | Ophthalmic Suspension
+32675,oxybutynin,3,5,Extended Release Oral Tablet | Oral Solution | Oral Tablet
+32937,paroxetine,4,9,Extended Release Oral Tablet | Oral Capsule | Oral Suspension | Oral Tablet
+3355,diclofenac,7,11,Delayed Release Oral Tablet | Extended Release Oral Tablet | Ophthalmic Solution | Oral Capsule | Oral Tablet | Topical Gel | Topical Solution
+3361,dicyclomine,3,3,Oral Capsule | Oral Solution | Oral Tablet
+3407,digoxin,2,4,Oral Solution | Oral Tablet
+3443,diltiazem,3,19,Extended Release Oral Capsule | Extended Release Oral Tablet | Oral Tablet
+35302,sirolimus,2,4,Oral Solution | Oral Tablet
+35636,risperidone,3,13,Disintegrating Oral Tablet | Oral Solution | Oral Tablet
+356887,levocetirizine,2,2,Oral Solution | Oral Tablet
+35827,ketorolac,2,2,Ophthalmic Solution | Oral Tablet
+3638,doxepin,4,10,Oral Capsule | Oral Solution | Oral Tablet | Topical Cream
+3640,doxycycline,4,17,Delayed Release Oral Capsule | Delayed Release Oral Tablet | Oral Capsule | Oral Tablet
+36437,sertraline,3,6,Oral Capsule | Oral Solution | Oral Tablet
+37801,terbinafine,2,2,Oral Tablet | Topical Cream
+3827,enalapril,2,5,Oral Solution | Oral Tablet
+38404,topiramate,3,15,Extended Release Oral Capsule | Oral Capsule | Oral Tablet
+39786,venlafaxine,3,11,Extended Release Oral Capsule | Extended Release Oral Tablet | Oral Tablet
+40114,guanfacine,2,6,Extended Release Oral Tablet | Oral Tablet
+40254,valproate,5,8,Delayed Release Oral Capsule | Delayed Release Oral Tablet | Extended Release Oral Tablet | Oral Capsule | Oral Solution
+4053,erythromycin,5,8,Delayed Release Oral Tablet | Ophthalmic Ointment | Oral Tablet | Topical Gel | Topical Solution
+4083,estradiol,2,4,Oral Tablet | Vaginal Cream
+41126,fluticasone,4,6,Metered Dose Inhaler | Topical Cream | Topical Lotion | Topical Ointment
+41127,fluvastatin,2,2,Extended Release Oral Tablet | Oral Capsule
+41208,halobetasol,2,2,Topical Cream | Topical Ointment
+4135,ethosuximide,2,2,Oral Capsule | Oral Solution
+41493,meloxicam,2,4,Oral Capsule | Oral Tablet
+42316,tacrolimus,2,4,Oral Capsule | Topical Ointment
+42347,bupropion,2,8,Extended Release Oral Tablet | Oral Tablet
+42351,lithium carbonate,3,5,Extended Release Oral Tablet | Oral Capsule | Oral Tablet
+42355,fluvoxamine,2,5,Extended Release Oral Capsule | Oral Tablet
+42372,mupirocin,2,2,Topical Cream | Topical Ointment
+42955,levocarnitine,2,2,Oral Solution | Oral Tablet
+435,albuterol,4,9,Inhalation Solution | Metered Dose Inhaler | Oral Solution | Oral Tablet
+4462,fluocinonide,4,6,Topical Cream | Topical Gel | Topical Ointment | Topical Solution
+4493,fluoxetine,4,8,Delayed Release Oral Capsule | Oral Capsule | Oral Solution | Oral Tablet
+4603,furosemide,2,4,Oral Solution | Oral Tablet
+4637,galantamine,2,6,Extended Release Oral Capsule | Oral Tablet
+48203|723,clavulanate | amoxicillin,2,2,Extended Release Oral Tablet | Oral Tablet
+4821,glipizide,2,5,Extended Release Oral Tablet | Oral Tablet
+5021,griseofulvin,2,4,Oral Suspension | Oral Tablet
+5093,haloperidol,2,7,Oral Solution | Oral Tablet
+51272,quetiapine,2,12,Extended Release Oral Tablet | Oral Tablet
+52177,loteprednol etabonate,2,3,Ophthalmic Gel | Ophthalmic Suspension
+52582,mesalamine,3,4,Delayed Release Oral Capsule | Delayed Release Oral Tablet | Extended Release Oral Capsule
+53654,nevirapine,2,2,Extended Release Oral Tablet | Oral Tablet
+5487,hydrochlorothiazide,2,4,Oral Capsule | Oral Tablet
+5492,hydrocortisone,5,12,Enema | Oral Tablet | Topical Cream | Topical Lotion | Topical Ointment
+5492|7299|8536,hydrocortisone | neomycin | polymyxin B,3,3,Ophthalmic Suspension | Otic Solution | Otic Suspension
+5553,hydroxyzine,2,5,Oral Capsule | Oral Tablet
+5640,ibuprofen,2,5,Oral Suspension | Oral Tablet
+5691,imipramine,2,6,Oral Capsule | Oral Tablet
+57258,tizanidine,2,5,Oral Capsule | Oral Tablet
+5781,indomethacin,2,3,Extended Release Oral Capsule | Oral Capsule
+60223,adapalene,2,2,Topical Cream | Topical Gel
+6057,isosorbide,2,4,Extended Release Oral Tablet | Oral Tablet
+6069,ivermectin,2,2,Oral Tablet | Topical Cream
+6135,ketoconazole,4,4,Medicated Shampoo | Oral Tablet | Topical Cream | Topical Foam
+61381,olanzapine,2,10,Disintegrating Oral Tablet | Oral Tablet
+620,amantadine,3,3,Oral Capsule | Oral Solution | Oral Tablet
+62427,ursodeoxycholate,2,3,Oral Capsule | Oral Tablet
+6387,lidocaine,2,3,Mucous Membrane Topical Solution | Topical Ointment
+6691,medroxyprogesterone,2,4,Injection | Oral Tablet
+6703,megestrol,2,4,Oral Suspension | Oral Tablet
+6719,memantine,3,7,Extended Release Oral Capsule | Oral Solution | Oral Tablet
+6809,metformin,3,10,Extended Release Oral Tablet | Oral Solution | Oral Tablet
+68149,mycophenolate mofetil,2,2,Oral Capsule | Oral Tablet
+68244,lamivudine,2,4,Oral Solution | Oral Tablet
+69036,rufinamide,2,3,Oral Suspension | Oral Tablet
+6915,metoclopramide,2,3,Oral Solution | Oral Tablet
+6918,metoprolol,2,9,Extended Release Oral Tablet | Oral Tablet
+6922,metronidazole,5,7,Oral Capsule | Oral Tablet | Topical Cream | Topical Gel | Vaginal Gel
+6932,miconazole,2,2,Topical Cream | Vaginal Cream
+6980,minocycline,3,5,Extended Release Oral Tablet | Oral Capsule | Oral Tablet
+723,amoxicillin,3,6,Chewable Tablet | Oral Capsule | Oral Tablet
+72302,ropinirole,2,12,Extended Release Oral Tablet | Oral Tablet
+7258,naproxen,4,8,Delayed Release Oral Tablet | Extended Release Oral Tablet | Oral Suspension | Oral Tablet
+7417,nifedipine,2,8,Extended Release Oral Tablet | Oral Capsule
+7454,nitrofurantoin,2,5,Oral Capsule | Oral Suspension
+746741,pramipexole,2,12,Extended Release Oral Tablet | Oral Tablet
+7531,nortriptyline,2,5,Oral Capsule | Oral Solution
+7597,nystatin,5,5,Oral Suspension | Oral Tablet | Topical Cream | Topical Ointment | Topical Powder
+7623,ofloxacin,2,2,Ophthalmic Solution | Otic Solution
+7646,omeprazole,2,4,Delayed Release Oral Capsule | Delayed Release Oral Tablet
+8183,phenytoin,2,2,Extended Release Oral Capsule | Oral Suspension
+82122,levofloxacin,2,4,Oral Solution | Oral Tablet
+8328,pilocarpine,2,5,Ophthalmic Solution | Oral Tablet
+83947,tazarotene,2,3,Topical Cream | Topical Gel
+8591,potassium chloride,3,9,Extended Release Oral Capsule | Extended Release Oral Tablet | Oral Solution
+8638,prednisolone,2,3,Ophthalmic Solution | Oral Solution
+8640,prednisone,2,7,Oral Solution | Oral Tablet
+8703,fenofibrate,3,13,Delayed Release Oral Capsule | Oral Capsule | Oral Tablet
+8754,propafenone,2,6,Extended Release Oral Capsule | Oral Tablet
+8787,propranolol,3,10,Extended Release Oral Capsule | Oral Solution | Oral Tablet
+88014,rizatriptan,2,4,Disintegrating Oral Tablet | Oral Tablet
+88249,montelukast,2,3,Chewable Tablet | Oral Tablet
+89013,aripiprazole,3,9,Disintegrating Oral Tablet | Oral Solution | Oral Tablet
+9000,pyridostigmine,3,3,Extended Release Oral Tablet | Oral Solution | Oral Tablet
+91311,diflorasone,2,2,Topical Cream | Topical Ointment
+9639,selegiline,2,2,Oral Capsule | Oral Tablet
+9873,sodium fluoride,2,4,Chewable Tablet | Oral Solution
+99,6-aminocaproic acid,2,3,Oral Solution | Oral Tablet
+9997,spironolactone,2,4,Oral Suspension | Oral Tablet

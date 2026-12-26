@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>DoseTrace · Drug pricing research</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="dashboard.js"></script>
+<header><div class="wrap">
+<a class="logo" href="#coverage"><svg width="40" height="36" viewBox="0 0 40 36" aria-hidden="true"><g transform="rotate(-40 20 18)" fill="none" stroke-width="4"><rect x="2" y="10" width="36" height="16" rx="8" stroke="currentColor"/><path stroke="#00816d" d="M20 10V26"/></g></svg>DoseTrace</a>
+<nav><a href="#coverage">Coverage</a><a href="#identity">Identity</a><a href="#cost">Costs</a><a href="#quarters">Medicaid</a><a href="#fees">Fees</a></nav>
+<a class="data" href="evidence.json">Evidence JSON ↗</a>
+</div></header>
+<div id="status" class="wrap" role="status">Loading evidence…</div>
+<main hidden>
+<section id="coverage"><div class="wrap">
+<div class="kicker">01 &nbsp; / &nbsp; Match coverage <span>Cost Plus × Medicare Part D</span></div>
+<div class="hero"><div><h1>What’s in a name?</h1>
+<p>Two ways to find Cost Plus generics in Medicare Part D. Each distinct medication name in the generic catalog counts once.</p></div>
+<div class="stat"><strong id="recovered"></strong><span>names recovered<br>by RxNorm</span></div></div>
+<figure><div id="chart"></div></figure>
+<div class="note"><span>Coverage measures identity only. Medicare pools strengths and dosage forms.</span><button id="export">↓ &nbsp; Save chart as SVG</button></div>
+</div></section>
+<section id="identity"><div class="wrap">
+<div class="kicker">02 &nbsp; / &nbsp; Identity map <span>RxNorm × National Drug Code</span></div>
+<h2>Follow one medication.</h2>
+<p>RxNorm connects the ingredient to a clinical drug. A package code links the example to two different public price records.</p>
+<div class="map">
+<div class="group"><div class="node"><small>Ingredient</small><b id="ingredient"></b></div>
+<div class="node"><small>Cost Plus offer</small><b class="drug"></b></div></div>
+<div class="group"><div class="node focus"><small>RxNorm clinical drug</small><b id="rx"></b></div>
+<div class="node"><small>Equivalent NDC</small><b id="ndc"></b></div></div>
+<div class="group"><div class="node"><small>NADAC · Dec 2026</small><b>Acquisition cost</b></div>
+<div class="node"><small>Medicaid · <span class="year"></span></small><b>Reimbursement</b></div></div>
+<svg aria-hidden="true" viewBox="0 0 1000 300" preserveAspectRatio="none"><path d="M230 75H385 M230 225C320 225 295 75 385 75 M500 108V192 M615 225C705 225 680 75 770 75 M615 225H770"/></svg>
+</div>
+<div class="note">The NDC identifies an eligible equivalent. The catalog does not establish which package was shipped.</div>
+</div></section>
+<section id="cost"><div class="wrap">
+<div class="kicker">03 &nbsp; / &nbsp; Price anatomy <span>US dollars · One order</span></div>
+<h2>What reaches the patient?</h2>
+<p><strong class="drug"></strong> &nbsp;·&nbsp; <span id="qty"></span> &nbsp;·&nbsp; Shipped alone at the standard rate</p>
+<div class="costgrid">
+<article><small>Cost Plus cash order · Dec 2026</small>
+<div id="receipt"></div></article>
+<div class="ledger"><small>Per unit &nbsp; / &nbsp; <span id="unit"></span></small>
+<div id="rates"></div></div>
+</div>
+<div class="note">Different years and cost measures. NADAC excludes off-invoice rebates. Medicaid includes dispensing fees before rebates. These figures do not measure savings.</div>
+</div></section>
+<section id="quarters"><div class="wrap">
+<div class="kicker">04 &nbsp; / &nbsp; Medicaid reimbursement <span>National · 2025 · NDC <b id="package-code"></b></span></div>
+<h2>One tablet, two payment models.</h2>
+<p>For imatinib 400 mg, national managed care reimbursement exceeded fee-for-service in every quarter. Both bars show gross total reimbursement per tablet before rebates.</p>
+<figure class="payments">
+<figcaption><span>Fee-for-service</span><span>Managed care</span><span>Highest weekly NADAC in quarter</span></figcaption>
+<div id="quarter-bars"></div>
+</figure>
+<div class="context"><strong>5 of 8</strong><div>Only eight state-quarter pairs across four states had visible data for both models. Managed care was higher in five. The national gap does not establish PBM spread.</div></div>
+</div></section>
+<section id="fees"><div class="wrap">
+<div class="kicker">05 &nbsp; / &nbsp; Cost Plus order fees <span>30 units · Shipped alone · Dec 2026</span></div>
+<h2>What changes at checkout?</h2>
+<p>We compared <strong id="eligible"></strong> eligible Cost Plus generic oral tablet and capsule SKUs. For each 30-count order, the benchmark is 30 times the lowest linked generic NADAC rate on December 23, 2026.</p>
+<figure class="checkout">
+<figcaption><small>Order price below benchmark</small><small>SKUs &nbsp; / &nbsp; Share of eligible</small></figcaption>
+<div id="fee-bars"></div>
+</figure>
+<div class="context"><strong>NADAC</strong><div>NADAC is a pharmacy acquisition cost benchmark, not a retail price. Each order includes one SKU, with its own dispensing fee and standard shipping charge applied in stages.</div></div>
+</div></section>
+<section id="quantity"><div class="wrap">
+<div class="kicker">06 &nbsp; / &nbsp; Quantity comparison <span>December 2026 · Standard delivery</span></div>
+<h2>Same drug. Different order size.</h2>
+<p>How often does the delivered price per unit fall below the lowest linked generic NADAC? We checked the same <b id="paired"></b> offers at both published quantities.</p>
+<div id="duo"></div>
+<div class="context"><strong id="crossed"></strong><div>offers crossed below the benchmark at 90 units. Each order carries one dispensing fee and one shipping charge. Quantities are catalog examples, not prescribing guidance.</div></div>
+</div></section>
+<footer class="wrap"><span>DoseTrace &nbsp; / &nbsp; <a href="https://palmettointeractive.com">Palmetto Interactive ↗</a></span><a href="https://github.com/Palmetto-Interactive-LLC/dosetrace">GitHub repository ↗</a><a href="evidence.json">View underlying evidence ↗</a></footer>
+</main>
+</html>

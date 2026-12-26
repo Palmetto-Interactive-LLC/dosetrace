@@ -1,0 +1,839 @@
+medication_name,brand,name,ingredients,ingredient_names,baseline,ontology
+Abacavir / Lamivudine,Abacavir-Lamivudine,Abacavir Sulfate/Lamivudine,190521|68244,abacavir | lamivudine,false,true
+Abacavir / Lamivudine,Epzicom,Abacavir Sulfate/Lamivudine,190521|68244,abacavir | lamivudine,false,true
+Acetazolamide ER,Acetazolamide,Acetazolamide,167,acetazolamide,false,true
+Acetazolamide ER,Acetazolamide ER,Acetazolamide,167,acetazolamide,false,true
+Albuterol HFA,Albuterol Sulfate HFA,Albuterol Sulfate,435,albuterol,false,true
+Albuterol HFA,Albuterol Sulfate*,Albuterol Sulfate,435,albuterol,false,true
+Albuterol HFA,Proair Digihaler,Albuterol Sulfate,435,albuterol,false,true
+Albuterol HFA,Proair HFA,Albuterol Sulfate,435,albuterol,false,true
+Albuterol HFA,Proair Respiclick,Albuterol Sulfate,435,albuterol,false,true
+Albuterol HFA,Proventil HFA,Albuterol Sulfate,435,albuterol,false,true
+Albuterol HFA,Ventolin HFA,Albuterol Sulfate,435,albuterol,false,true
+Alfuzosin HCl ER,Alfuzosin HCl ER,Alfuzosin HCl,17300,alfuzosin,false,true
+Alfuzosin HCl ER,Uroxatral,Alfuzosin HCl,17300,alfuzosin,false,true
+Aliskiren Fumarate,Aliskiren,Aliskiren Hemifumarate,325646,aliskiren,false,true
+Aliskiren Fumarate,Tekturna,Aliskiren Hemifumarate,325646,aliskiren,false,true
+Amitriptyline,Amitriptyline HCl,Amitriptyline HCl,704,amitriptyline,false,true
+Amlodipine,Amlodipine Besylate,Amlodipine Besylate,17767,amlodipine,false,true
+Amlodipine,Katerzia,Amlodipine Benzoate,17767,amlodipine,false,true
+Amlodipine,Norliqva,Amlodipine Besylate,17767,amlodipine,false,true
+Amlodipine,Norvasc,Amlodipine Besylate,17767,amlodipine,false,true
+Amlodipine Besylate-Benazepril HCl,Amlodipine Besylate-Benazepril,Amlodipine Besylate/Benazepril,17767|18867,amlodipine | benazepril,false,true
+Amlodipine Besylate-Benazepril HCl,Lotrel,Amlodipine Besylate/Benazepril,17767|18867,amlodipine | benazepril,false,true
+Amlodipine-Olmesartan,Amlodipine-Olmesartan,Amlodipine Bes/Olmesartan Med,17767|321064,amlodipine | olmesartan,false,true
+Amlodipine-Olmesartan,Azor,Amlodipine Bes/Olmesartan Med,17767|321064,amlodipine | olmesartan,false,true
+Amlodipine-Valsartan-HCTZ,Amlodipine-Valsartan-HCTZ,Amlodipine/Valsartan/HCThiazid,17767|5487|69749,amlodipine | hydrochlorothiazide | valsartan,false,true
+Amlodipine-Valsartan-HCTZ,Exforge HCT,Amlodipine/Valsartan/HCThiazid,17767|5487|69749,amlodipine | hydrochlorothiazide | valsartan,false,true
+Amoxicillin (Trihydrate),Amoxicillin,Amoxicillin,723,amoxicillin,false,true
+Amoxicillin-Pot Clavulanate,Amoxicillin-Clavulanate Pot ER,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin,false,true
+Amoxicillin-Pot Clavulanate,Amoxicillin-Clavulanate Potass,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin,false,true
+Amoxicillin-Pot Clavulanate,Augmentin,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin,false,true
+Amoxicillin-Pot Clavulanate ER,Amoxicillin-Clavulanate Pot ER,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin,false,true
+Amoxicillin-Pot Clavulanate ER,Amoxicillin-Clavulanate Potass,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin,false,true
+Amoxicillin-Pot Clavulanate ER,Augmentin,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin,false,true
+Ampicillin,Ampicillin Sodium*,Ampicillin Sodium,733,ampicillin,false,true
+Ampicillin,Ampicillin Trihydrate,Ampicillin Trihydrate,733,ampicillin,false,true
+Aspirin-Dipyridamole ER,Aspirin-Dipyridamole ER,Aspirin/Dipyridamole,1191|3521,aspirin | dipyridamole,false,true
+Atorvastatin,Atorvaliq,Atorvastatin Calcium,83367,atorvastatin,false,true
+Atorvastatin,Atorvastatin Calcium,Atorvastatin Calcium,83367,atorvastatin,false,true
+Atorvastatin,Lipitor,Atorvastatin Calcium,83367,atorvastatin,false,true
+Bacitracin-Polymyxin B,Ak-Poly-Bac,Bacitracin/Polymyxin B Sulfate,1291|8536,bacitracin | polymyxin B,false,true
+Bacitracin-Polymyxin B,Bacitracin-Polymyxin,Bacitracin/Polymyxin B Sulfate,1291|8536,bacitracin | polymyxin B,false,true
+Bacitracin-Polymyxin B,Polycin,Bacitracin/Polymyxin B Sulfate,1291|8536,bacitracin | polymyxin B,false,true
+Betamethasone Dipropionate Augmented,Betamethasone Diprop Augmented,Betamethasone Dipropionate,1514,betamethasone,false,true
+Betamethasone Dipropionate Augmented,Betamethasone Dipropionate,Betamethasone Dipropionate,1514,betamethasone,false,true
+Betamethasone Dipropionate Augmented,Betamethasone Valerate,Betamethasone Valerate,1514,betamethasone,false,true
+Bromfenac Sodium (Once-Daily),Bromfenac Sodium,Bromfenac Sodium,19737,bromfenac,false,true
+Bromfenac Sodium (Once-Daily),Bromsite,Bromfenac Sodium,19737,bromfenac,false,true
+Bromfenac Sodium (Once-Daily),Prolensa,Bromfenac Sodium,19737,bromfenac,false,true
+Bromfenac Sodium (Ophth),Bromfenac Sodium,Bromfenac Sodium,19737,bromfenac,false,true
+Bromfenac Sodium (Ophth),Bromsite,Bromfenac Sodium,19737,bromfenac,false,true
+Bromfenac Sodium (Ophth),Prolensa,Bromfenac Sodium,19737,bromfenac,false,true
+Budesonide DR,Budesonide Dr,Budesonide,19831,budesonide,false,true
+Budesonide DR,Budesonide EC,Budesonide,19831,budesonide,false,true
+Budesonide DR,Budesonide ER,Budesonide,19831,budesonide,false,true
+Budesonide DR,Budesonide*,Budesonide,19831,budesonide,false,true
+Budesonide DR,Eohilia,Budesonide,19831,budesonide,false,true
+Budesonide DR,Pulmicort,Budesonide,19831,budesonide,false,true
+Budesonide DR,Pulmicort Flexhaler,Budesonide,19831,budesonide,false,true
+Budesonide DR,Tarpeyo,Budesonide,19831,budesonide,false,true
+Budesonide DR,Uceris*,Budesonide,19831,budesonide,false,true
+Bupropion HCl ER,Aplenzin,Bupropion HBr,42347,bupropion,false,true
+Bupropion HCl ER,Bupropion HCl,Bupropion HCl,42347,bupropion,false,true
+Bupropion HCl ER,Bupropion HCl SR,Bupropion HCl,42347,bupropion,false,true
+Bupropion HCl ER,Bupropion XL,Bupropion HCl,42347,bupropion,false,true
+Bupropion HCl ER,Forfivo XL,Bupropion HCl,42347,bupropion,false,true
+Bupropion HCl ER,Wellbutrin SR,Bupropion HCl,42347,bupropion,false,true
+Bupropion HCl ER,Wellbutrin XL,Bupropion HCl,42347,bupropion,false,true
+Bupropion SR,Aplenzin,Bupropion HBr,42347,bupropion,false,true
+Bupropion SR,Bupropion HCl,Bupropion HCl,42347,bupropion,false,true
+Bupropion SR,Bupropion HCl SR,Bupropion HCl,42347,bupropion,false,true
+Bupropion SR,Bupropion XL,Bupropion HCl,42347,bupropion,false,true
+Bupropion SR,Forfivo XL,Bupropion HCl,42347,bupropion,false,true
+Bupropion SR,Wellbutrin SR,Bupropion HCl,42347,bupropion,false,true
+Bupropion SR,Wellbutrin XL,Bupropion HCl,42347,bupropion,false,true
+Bupropion XL,Aplenzin,Bupropion HBr,42347,bupropion,false,true
+Bupropion XL,Bupropion HCl,Bupropion HCl,42347,bupropion,false,true
+Bupropion XL,Bupropion HCl SR,Bupropion HCl,42347,bupropion,false,true
+Bupropion XL,Bupropion XL,Bupropion HCl,42347,bupropion,false,true
+Bupropion XL,Forfivo XL,Bupropion HCl,42347,bupropion,false,true
+Bupropion XL,Wellbutrin SR,Bupropion HCl,42347,bupropion,false,true
+Bupropion XL,Wellbutrin XL,Bupropion HCl,42347,bupropion,false,true
+Calcipotriene-Betameth Diprop,Calcipotriene-Betamethasone,Calcipotriene/Betamethasone,1514|29365,betamethasone | calcipotriene,false,true
+Calcipotriene-Betameth Diprop,Enstilar,Calcipotriene/Betamethasone,1514|29365,betamethasone | calcipotriene,false,true
+Calcipotriene-Betameth Diprop,Taclonex,Calcipotriene/Betamethasone,1514|29365,betamethasone | calcipotriene,false,true
+Calcitonin (Salmon),Calcitonin-Salmon*,"Calcitonin,Salmon,Synthetic",36118,salmon calcitonin,false,true
+Calcitonin (Salmon),Miacalcin,"Calcitonin,Salmon,Synthetic",36118,salmon calcitonin,false,true
+Calcium Acetate (Phos Binder),Calcium Acetate,Calcium Acetate,214342,calcium acetate,false,true
+Candesartan Cilexetil-HCTZ,Atacand HCT,Candesartan/Hydrochlorothiazid,214354|5487,candesartan | hydrochlorothiazide,false,true
+Candesartan Cilexetil-HCTZ,Candesartan-Hydrochlorothiazid,Candesartan/Hydrochlorothiazid,214354|5487,candesartan | hydrochlorothiazide,false,true
+Carbamazepine ER,Carbamazepine,Carbamazepine,2002,carbamazepine,false,true
+Carbamazepine ER,Carbamazepine ER,Carbamazepine,2002,carbamazepine,false,true
+Carbamazepine ER,Carbatrol,Carbamazepine,2002,carbamazepine,false,true
+Carbamazepine ER,Epitol,Carbamazepine,2002,carbamazepine,false,true
+Carbamazepine ER,Equetro,Carbamazepine,2002,carbamazepine,false,true
+Carbamazepine ER,Tegretol,Carbamazepine,2002,carbamazepine,false,true
+Carbamazepine ER,Tegretol XR,Carbamazepine,2002,carbamazepine,false,true
+Carbidopa & Levodopa ER,Carbidopa-Levodopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa & Levodopa ER,Carbidopa-Levodopa ER,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa & Levodopa ER,Crexont,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa & Levodopa ER,Dhivy,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa & Levodopa ER,Duopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa & Levodopa ER,Rytary,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa & Levodopa ER,Sinemet,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa-Levodopa ER,Carbidopa-Levodopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa-Levodopa ER,Carbidopa-Levodopa ER,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa-Levodopa ER,Crexont,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa-Levodopa ER,Dhivy,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa-Levodopa ER,Duopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa-Levodopa ER,Rytary,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+Carbidopa-Levodopa ER,Sinemet,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa,false,true
+CaroSpir (Spironolactone),Aldactone,Spironolactone,9997,spironolactone,false,true
+CaroSpir (Spironolactone),Carospir,Spironolactone,9997,spironolactone,false,true
+CaroSpir (Spironolactone),Spironolactone,Spironolactone,9997,spironolactone,false,true
+Carvedilol Phosphate ER,Carvedilol,Carvedilol,20352,carvedilol,false,true
+Carvedilol Phosphate ER,Carvedilol ER,Carvedilol Phosphate,20352,carvedilol,false,true
+Carvedilol Phosphate ER,Coreg,Carvedilol,20352,carvedilol,false,true
+Carvedilol Phosphate ER,Coreg Cr,Carvedilol Phosphate,20352,carvedilol,false,true
+Cefaclor ER,Cefaclor,Cefaclor,2176,cefaclor,false,true
+Cefaclor ER,Cefaclor ER,Cefaclor,2176,cefaclor,false,true
+Cholestyramine Light,Cholestyramine Light,Cholestyramine,2447,cholestyramine resin,false,true
+Cholestyramine Light,Prevalite,Cholestyramine,2447,cholestyramine resin,false,true
+Choline Fenofibrate,Fenofibrate,Fenofibrate,8703,fenofibrate,false,true
+Choline Fenofibrate,Lipofen,Fenofibrate,8703,fenofibrate,false,true
+Clarithromycin ER,Clarithromycin,Clarithromycin,21212,clarithromycin,false,true
+Clarithromycin ER,Clarithromycin ER,Clarithromycin,21212,clarithromycin,false,true
+Clindamycin,Cleocin,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin,Cleocin HCl,Clindamycin HCl,2582,clindamycin,false,true
+Clindamycin,Cleocin Phosphate,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin,Cleocin T,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin,Clindacin,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin,Clindacin Etz,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin,Clindacin P,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin,Clindagel,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin,Clindamycin (Pediatric),Clindamycin Palmitate HCl,2582,clindamycin,false,true
+Clindamycin,Clindamycin HCl,Clindamycin HCl,2582,clindamycin,false,true
+Clindamycin,Clindamycin Phosphate*,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin,Clindesse,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin,Xaciato,Clindamycin Phosphate,2582,clindamycin,false,true
+Clindamycin Phosphate Benzoyl Peroxide,Acanya,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin,false,true
+Clindamycin Phosphate Benzoyl Peroxide,Clindamycin Phos-Benzoyl Perox,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin,false,true
+Clindamycin Phosphate Benzoyl Peroxide,Clindamycin-Benzoyl Peroxide,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin,false,true
+Clindamycin Phosphate Benzoyl Peroxide,Neuac,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin,false,true
+Clindamycin Phosphate Benzoyl Peroxide,Onexton,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin,false,true
+Clobetasol Propionate Emollient,Clobetasol Propionate,Clobetasol Propionate,2590,clobetasol,false,true
+Clobetasol Propionate Emollient,Clobex,Clobetasol Propionate,2590,clobetasol,false,true
+Clobetasol Propionate Emollient,Clodan,Clobetasol Propionate,2590,clobetasol,false,true
+Clobetasol Propionate Emulsion,Clobetasol Propionate,Clobetasol Propionate,2590,clobetasol,false,true
+Clobetasol Propionate Emulsion,Clobex,Clobetasol Propionate,2590,clobetasol,false,true
+Clobetasol Propionate Emulsion,Clodan,Clobetasol Propionate,2590,clobetasol,false,true
+Clonidine Extended Release (ER),Clonidine,Clonidine,2599,clonidine,false,true
+Clonidine Extended Release (ER),Clonidine HCl,Clonidine HCl,2599,clonidine,false,true
+Clonidine Extended Release (ER),Clonidine HCl ER,Clonidine HCl,2599,clonidine,false,true
+Clopidogrel,Clopidogrel,Clopidogrel Bisulfate,32968,clopidogrel,false,true
+Clopidogrel,Plavix,Clopidogrel Bisulfate,32968,clopidogrel,false,true
+Colchicine-Probenecid,Probenecid-Colchicine,Probenecid/Colchicine,2683|8698,colchicine | probenecid,false,true
+Cyclobenzaprine,Amrix,Cyclobenzaprine HCl,21949,cyclobenzaprine,false,true
+Cyclobenzaprine,Cyclobenzaprine HCl,Cyclobenzaprine HCl,21949,cyclobenzaprine,false,true
+Cyclobenzaprine,Cyclobenzaprine HCl ER,Cyclobenzaprine HCl,21949,cyclobenzaprine,false,true
+Cyclobenzaprine Extended Release (ER),Amrix,Cyclobenzaprine HCl,21949,cyclobenzaprine,false,true
+Cyclobenzaprine Extended Release (ER),Cyclobenzaprine HCl,Cyclobenzaprine HCl,21949,cyclobenzaprine,false,true
+Cyclobenzaprine Extended Release (ER),Cyclobenzaprine HCl ER,Cyclobenzaprine HCl,21949,cyclobenzaprine,false,true
+Dalfampridine ER,Ampyra,Dalfampridine,897018,dalfampridine,false,true
+Dalfampridine ER,Dalfampridine ER,Dalfampridine,897018,dalfampridine,false,true
+Darifenacin Hydrobromide ER,Darifenacin ER,Darifenacin Hydrobromide,136198,darifenacin,false,true
+Desmopressin Ace Spray Refrig,Ddavp*,Desmopressin Acetate,3251,desmopressin,false,true
+Desmopressin Ace Spray Refrig,Desmopressin Acetate*,Desmopressin Acetate,3251,desmopressin,false,true
+Desmopressin Ace Spray Refrig,Nocdurna,Desmopressin Acetate,3251,desmopressin,false,true
+Desvenlafaxine Succinate Extended Release (ER),Desvenlafaxine ER,Desvenlafaxine,734064,desvenlafaxine,false,true
+Desvenlafaxine Succinate Extended Release (ER),Desvenlafaxine Succinate ER,Desvenlafaxine Succinate,734064,desvenlafaxine,false,true
+Desvenlafaxine Succinate Extended Release (ER),Pristiq,Desvenlafaxine Succinate,734064,desvenlafaxine,false,true
+Dextromethorphan HBr-Quinidine Sulfate,Nuedexta,Dextromethorphan HBr/Quinidine,3289|9068,dextromethorphan | quinidine,false,true
+Diclofenac Potassium(Migraine),Cambia,Diclofenac Potassium,3355,diclofenac,false,true
+Diclofenac Potassium(Migraine),Diclofenac Epolamine,Diclofenac Epolamine,3355,diclofenac,false,true
+Diclofenac Potassium(Migraine),Diclofenac Potassium,Diclofenac Potassium,3355,diclofenac,false,true
+Diclofenac Potassium(Migraine),Diclofenac Sodium ER,Diclofenac Sodium,3355,diclofenac,false,true
+Diclofenac Potassium(Migraine),Diclofenac Sodium*,Diclofenac Sodium,3355,diclofenac,false,true
+Diclofenac Potassium(Migraine),Flector,Diclofenac Epolamine,3355,diclofenac,false,true
+Diclofenac Potassium(Migraine),Licart,Diclofenac Epolamine,3355,diclofenac,false,true
+Diclofenac Potassium(Migraine),Lofena,Diclofenac Potassium,3355,diclofenac,false,true
+Diclofenac Potassium(Migraine),Pennsaid,Diclofenac Sodium,3355,diclofenac,false,true
+Diclofenac Potassium(Migraine),Zipsor,Diclofenac Potassium,3355,diclofenac,false,true
+Diclofenac Sodium ER,Cambia,Diclofenac Potassium,3355,diclofenac,false,true
+Diclofenac Sodium ER,Diclofenac Epolamine,Diclofenac Epolamine,3355,diclofenac,false,true
+Diclofenac Sodium ER,Diclofenac Potassium,Diclofenac Potassium,3355,diclofenac,false,true
+Diclofenac Sodium ER,Diclofenac Sodium ER,Diclofenac Sodium,3355,diclofenac,false,true
+Diclofenac Sodium ER,Diclofenac Sodium*,Diclofenac Sodium,3355,diclofenac,false,true
+Diclofenac Sodium ER,Flector,Diclofenac Epolamine,3355,diclofenac,false,true
+Diclofenac Sodium ER,Licart,Diclofenac Epolamine,3355,diclofenac,false,true
+Diclofenac Sodium ER,Lofena,Diclofenac Potassium,3355,diclofenac,false,true
+Diclofenac Sodium ER,Pennsaid,Diclofenac Sodium,3355,diclofenac,false,true
+Diclofenac Sodium ER,Zipsor,Diclofenac Potassium,3355,diclofenac,false,true
+Diclofenac-Misoprostol,Arthrotec 50,Diclofenac Sodium/Misoprostol,3355|42331,diclofenac | misoprostol,false,true
+Diclofenac-Misoprostol,Arthrotec 75,Diclofenac Sodium/Misoprostol,3355|42331,diclofenac | misoprostol,false,true
+Diclofenac-Misoprostol,Diclofenac Sodium-Misoprostol,Diclofenac Sodium/Misoprostol,3355|42331,diclofenac | misoprostol,false,true
+Diltiazem HCl ER,Cardizem,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Cardizem CD,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Cardizem La,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Cartia Xt,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Dilt-XR,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Diltiazem 12hr ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Diltiazem 24hr ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Diltiazem 24hr ER (Cd),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Diltiazem 24hr ER (La),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Diltiazem 24hr ER (XR),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Diltiazem HCl*,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Matzim La,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Taztia Xt,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Tiadylt ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER,Tiazac,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Cardizem,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Cardizem CD,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Cardizem La,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Cartia Xt,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Dilt-XR,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Diltiazem 12hr ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Diltiazem 24hr ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Diltiazem 24hr ER (Cd),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Diltiazem 24hr ER (La),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Diltiazem 24hr ER (XR),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Diltiazem HCl*,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Matzim La,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Taztia Xt,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Tiadylt ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl ER Coated Beads,Tiazac,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Cardizem,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Cardizem CD,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Cardizem La,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Cartia Xt,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Dilt-XR,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Diltiazem 12hr ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Diltiazem 24hr ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Diltiazem 24hr ER (Cd),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Diltiazem 24hr ER (La),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Diltiazem 24hr ER (XR),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Diltiazem HCl*,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Matzim La,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Taztia Xt,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Tiadylt ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl Extended Release,Tiazac,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Cardizem,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Cardizem CD,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Cardizem La,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Cartia Xt,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Dilt-XR,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Diltiazem 12hr ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Diltiazem 24hr ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Diltiazem 24hr ER (Cd),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Diltiazem 24hr ER (La),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Diltiazem 24hr ER (XR),Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Diltiazem HCl*,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Matzim La,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Taztia Xt,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Tiadylt ER,Diltiazem HCl,3443,diltiazem,false,true
+Diltiazem HCl LA,Tiazac,Diltiazem HCl,3443,diltiazem,false,true
+Divalproex Sodium Delayed Release (DR),Depakote,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Delayed Release (DR),Depakote ER,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Delayed Release (DR),Depakote Sprinkle,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Delayed Release (DR),Divalproex Sodium,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Delayed Release (DR),Divalproex Sodium ER,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Delayed Release (DR),Valproic Acid,Valproic Acid,40254,valproate,false,true
+Divalproex Sodium Extended Release (ER),Depakote,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Extended Release (ER),Depakote ER,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Extended Release (ER),Depakote Sprinkle,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Extended Release (ER),Divalproex Sodium,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Extended Release (ER),Divalproex Sodium ER,Divalproex Sodium,40254,valproate,false,true
+Divalproex Sodium Extended Release (ER),Valproic Acid,Valproic Acid,40254,valproate,false,true
+Donepezil,Adlarity,Donepezil HCl,135447,donepezil,false,true
+Donepezil,Aricept,Donepezil HCl,135447,donepezil,false,true
+Donepezil,Donepezil HCl,Donepezil HCl,135447,donepezil,false,true
+Donepezil,Donepezil HCl ODT,Donepezil HCl,135447,donepezil,false,true
+Doxycycline (Rosacea),Doryx Mpc,Doxycycline Hyclate,3640,doxycycline,false,true
+Doxycycline (Rosacea),Doxy 100,Doxycycline Hyclate,3640,doxycycline,false,true
+Doxycycline (Rosacea),Doxycycline Hyclate*,Doxycycline Hyclate,3640,doxycycline,false,true
+Doxycycline (Rosacea),Doxycycline Ir-Dr,Doxycycline Monohydrate,3640,doxycycline,false,true
+Doxycycline (Rosacea),Doxycycline Monohydrate,Doxycycline Monohydrate,3640,doxycycline,false,true
+Doxycycline (Rosacea),Oracea,Doxycycline Monohydrate,3640,doxycycline,false,true
+Doxycycline (Rosacea),Targadox,Doxycycline Hyclate,3640,doxycycline,false,true
+Doxycycline (Rosacea),Vibramycin,Doxycycline Hyclate,3640,doxycycline,false,true
+Duloxetine Delayed Release (DR),Cymbalta,Duloxetine HCl,72625,duloxetine,false,true
+Duloxetine Delayed Release (DR),Drizalma Sprinkle,Duloxetine HCl,72625,duloxetine,false,true
+Duloxetine Delayed Release (DR),Duloxetine HCl,Duloxetine HCl,72625,duloxetine,false,true
+Enoby,Prolia,Denosumab,993449,denosumab,false,true
+Enoby,Xgeva,Denosumab,993449,denosumab,false,true
+Erythromycin,E.E.S. 200,Erythromycin Ethylsuccinate,4053,erythromycin,false,true
+Erythromycin,E.E.S. 400,Erythromycin Ethylsuccinate,4053,erythromycin,false,true
+Erythromycin,Eryped 400,Erythromycin Ethylsuccinate,4053,erythromycin,false,true
+Erythromycin,Erythrocin Lactobionate,Erythromycin Lactobionate,4053,erythromycin,false,true
+Erythromycin,Erythromycin Ethylsuccinate,Erythromycin Ethylsuccinate,4053,erythromycin,false,true
+Estradiol (Twice Weekly),Climara,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Delestrogen,Estradiol Valerate,4083,estradiol,false,true
+Estradiol (Twice Weekly),Depo-Estradiol,Estradiol Cypionate,4083,estradiol,false,true
+Estradiol (Twice Weekly),Divigel,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Dotti,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Elestrin,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Estrace*,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Estradiol (Once Weekly),Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Estradiol (Twice Weekly),Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Estradiol Valerate,Estradiol Valerate,4083,estradiol,false,true
+Estradiol (Twice Weekly),Estradiol*,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Estring,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Estrogel,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Evamist,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Femring,Estradiol Acetate,4083,estradiol,false,true
+Estradiol (Twice Weekly),Imvexxy,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Lyllana,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Menostar,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Minivelle,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Vagifem,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Vivelle-Dot,Estradiol,4083,estradiol,false,true
+Estradiol (Twice Weekly),Yuvafem,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Climara,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Delestrogen,Estradiol Valerate,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Depo-Estradiol,Estradiol Cypionate,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Divigel,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Dotti,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Elestrin,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Estrace*,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Estradiol (Once Weekly),Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Estradiol (Twice Weekly),Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Estradiol Valerate,Estradiol Valerate,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Estradiol*,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Estring,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Estrogel,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Evamist,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Femring,Estradiol Acetate,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Imvexxy,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Lyllana,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Menostar,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Minivelle,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Vagifem,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Vivelle-Dot,Estradiol,4083,estradiol,false,true
+Estradiol Oral Estrogen Tablet,Yuvafem,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Climara,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Delestrogen,Estradiol Valerate,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Depo-Estradiol,Estradiol Cypionate,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Divigel,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Dotti,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Elestrin,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Estrace*,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Estradiol (Once Weekly),Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Estradiol (Twice Weekly),Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Estradiol Valerate,Estradiol Valerate,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Estradiol*,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Estring,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Estrogel,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Evamist,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Femring,Estradiol Acetate,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Imvexxy,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Lyllana,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Menostar,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Minivelle,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Vagifem,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Vivelle-Dot,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Cream,Yuvafem,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Climara,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Delestrogen,Estradiol Valerate,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Depo-Estradiol,Estradiol Cypionate,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Divigel,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Dotti,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Elestrin,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Estrace*,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Estradiol (Once Weekly),Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Estradiol (Twice Weekly),Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Estradiol Valerate,Estradiol Valerate,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Estradiol*,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Estring,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Estrogel,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Evamist,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Femring,Estradiol Acetate,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Imvexxy,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Lyllana,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Menostar,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Minivelle,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Vagifem,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Vivelle-Dot,Estradiol,4083,estradiol,false,true
+Estradiol Vaginal Estrogen Tablet Insert,Yuvafem,Estradiol,4083,estradiol,false,true
+Etodolac ER,Etodolac,Etodolac,24605,etodolac,false,true
+Etodolac ER,Etodolac ER,Etodolac,24605,etodolac,false,true
+Felodipine ER,Felodipine ER,Felodipine,4316,felodipine,false,true
+Fesoterodine Fumarate ER,Fesoterodine Fumarate ER,Fesoterodine Fumarate,797195,fesoterodine,false,true
+Fesoterodine Fumarate ER,Toviaz,Fesoterodine Fumarate,797195,fesoterodine,false,true
+Fluocinolone Acetonide Body,Derma-Smoothe-FS,Fluocinolone Acetonide,25126,fluocinolone,false,true
+Fluocinolone Acetonide Body,Fluocinolone Acetonide,Fluocinolone Acetonide,25126,fluocinolone,false,true
+Fluocinolone Acetonide Scalp,Derma-Smoothe-FS,Fluocinolone Acetonide,25126,fluocinolone,false,true
+Fluocinolone Acetonide Scalp,Fluocinolone Acetonide,Fluocinolone Acetonide,25126,fluocinolone,false,true
+Fluocinonide Emulsified Base,Fluocinonide,Fluocinonide,4462,fluocinonide,false,true
+Fluocinonide Emulsified Base,Vanos,Fluocinonide,4462,fluocinonide,false,true
+Fluoxetine,Fluoxetine Dr,Fluoxetine HCl,4493,fluoxetine,false,true
+Fluoxetine,Fluoxetine HCl,Fluoxetine HCl,4493,fluoxetine,false,true
+Fluoxetine,Prozac,Fluoxetine HCl,4493,fluoxetine,false,true
+Fluticasone Furoate-Vilanterol,Breo Ellipta,Fluticasone/Vilanterol,1424884|41126,vilanterol | fluticasone,false,true
+Fluticasone Furoate-Vilanterol,Fluticasone-Vilanterol,Fluticasone/Vilanterol,1424884|41126,vilanterol | fluticasone,false,true
+Fluticasone Propionate (Inhalation),Armonair Digihaler,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate (Inhalation),Arnuity Ellipta,Fluticasone Furoate,41126,fluticasone,false,true
+Fluticasone Propionate (Inhalation),Flovent Diskus,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate (Inhalation),Flovent HFA,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate (Inhalation),Fluticasone Propionate HFA,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate (Inhalation),Fluticasone Propionate*,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate (Inhalation),Xhance,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate HFA,Armonair Digihaler,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate HFA,Arnuity Ellipta,Fluticasone Furoate,41126,fluticasone,false,true
+Fluticasone Propionate HFA,Flovent Diskus,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate HFA,Flovent HFA,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate HFA,Fluticasone Propionate HFA,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate HFA,Fluticasone Propionate*,Fluticasone Propionate,41126,fluticasone,false,true
+Fluticasone Propionate HFA,Xhance,Fluticasone Propionate,41126,fluticasone,false,true
+Fluvastatin Sodium ER,Fluvastatin ER,Fluvastatin Sodium,41127,fluvastatin,false,true
+Fluvastatin Sodium ER,Fluvastatin Sodium,Fluvastatin Sodium,41127,fluvastatin,false,true
+Fluvastatin Sodium ER,Lescol XL,Fluvastatin Sodium,41127,fluvastatin,false,true
+Fluvoxamine Maleate ER,Fluvoxamine Maleate,Fluvoxamine Maleate,42355,fluvoxamine,false,true
+Fluvoxamine Maleate ER,Fluvoxamine Maleate ER,Fluvoxamine Maleate,42355,fluvoxamine,false,true
+Fosinopril Sodium-HCTZ,Fosinopril-Hydrochlorothiazide,Fosinopril/Hydrochlorothiazide,50166|5487,fosinopril | hydrochlorothiazide,false,true
+Galantamine Hydrobromide,Galantamine ER,Galantamine HBr,4637,galantamine,false,true
+Galantamine Hydrobromide,Galantamine HBr,Galantamine HBr,4637,galantamine,false,true
+Galantamine Hydrobromide,Galantamine Hydrobromide,Galantamine HBr,4637,galantamine,false,true
+Galantamine Hydrobromide ER,Galantamine ER,Galantamine HBr,4637,galantamine,false,true
+Galantamine Hydrobromide ER,Galantamine HBr,Galantamine HBr,4637,galantamine,false,true
+Galantamine Hydrobromide ER,Galantamine Hydrobromide,Galantamine HBr,4637,galantamine,false,true
+Glatopa (Glatiramer Acetate),Copaxone,Glatiramer Acetate,214582,glatiramer,false,true
+Glatopa (Glatiramer Acetate),Glatiramer Acetate,Glatiramer Acetate,214582,glatiramer,false,true
+Glatopa (Glatiramer Acetate),Glatopa,Glatiramer Acetate,214582,glatiramer,false,true
+Glipizide Extended Release (ER),Glipizide,Glipizide,4821,glipizide,false,true
+Glipizide Extended Release (ER),Glipizide ER,Glipizide,4821,glipizide,false,true
+Glipizide Extended Release (ER),Glipizide XL,Glipizide,4821,glipizide,false,true
+Glipizide Extended Release (ER),Glucotrol XL,Glipizide,4821,glipizide,false,true
+Glyburide-Metformin,Glyburide-Metformin HCl,Glyburide/Metformin HCl,4815|6809,glyburide | metformin,false,true
+Guanfacine HCl Extended Release (ER),Guanfacine HCl,Guanfacine HCl,40114,guanfacine,false,true
+Guanfacine HCl Extended Release (ER),Guanfacine HCl ER,Guanfacine HCl,40114,guanfacine,false,true
+Guanfacine HCl Extended Release (ER),Intuniv,Guanfacine HCl,40114,guanfacine,false,true
+Hydralazine,Hydralazine HCl*,Hydralazine HCl,5470,hydralazine,false,true
+Hydrocortisone (Perianal),Ala-Cort,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Ala-Scalp,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Anusol-HC,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Cortef,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Cortenema,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Cortifoam,Hydrocortisone Acetate,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Hydrocortisone Acetate,Hydrocortisone Acetate,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Hydrocortisone Butyrate,Hydrocortisone Butyrate,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Hydrocortisone Valerate,Hydrocortisone Valerate,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Hydrocortisone*,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Pandel,Hydrocortisone Probutate,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Procto-Med HC,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Proctocort,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Proctosol-HC,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Proctozone-HC,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone (Perianal),Texacort,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Ace-Pramoxine,Analpram HC*,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone,false,true
+Hydrocortisone Ace-Pramoxine,Epifoam,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone,false,true
+Hydrocortisone Ace-Pramoxine,Hydrocortisone-Pramoxine,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone,false,true
+Hydrocortisone Ace-Pramoxine,Pramosone,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone,false,true
+Hydrocortisone Ace-Pramoxine,Proctofoam-HC,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone,false,true
+Hydrocortisone Perianal,Ala-Cort,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Ala-Scalp,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Anusol-HC,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Cortef,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Cortenema,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Cortifoam,Hydrocortisone Acetate,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Hydrocortisone Acetate,Hydrocortisone Acetate,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Hydrocortisone Butyrate,Hydrocortisone Butyrate,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Hydrocortisone Valerate,Hydrocortisone Valerate,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Hydrocortisone*,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Pandel,Hydrocortisone Probutate,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Procto-Med HC,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Proctocort,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Proctosol-HC,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Proctozone-HC,Hydrocortisone,5492,hydrocortisone,false,true
+Hydrocortisone Perianal,Texacort,Hydrocortisone,5492,hydrocortisone,false,true
+Imatinib,Gleevec,Imatinib Mesylate,282388,imatinib,false,true
+Imatinib,Imatinib Mesylate,Imatinib Mesylate,282388,imatinib,false,true
+Imiquimod Pump,Imiquimod,Imiquimod,59943,imiquimod,false,true
+Imiquimod Pump,Zyclara,Imiquimod,59943,imiquimod,false,true
+Indomethacin Extended Release (ER),Indocin*,Indomethacin,5781,indomethacin,false,true
+Indomethacin Extended Release (ER),Indomethacin ER,Indomethacin,5781,indomethacin,false,true
+Indomethacin Extended Release (ER),Indomethacin*,Indomethacin,5781,indomethacin,false,true
+Ipratropium-Albuterol,Combivent Respimat,Ipratropium/Albuterol Sulfate,435|7213,albuterol | ipratropium,false,true
+Ipratropium-Albuterol,Ipratropium-Albuterol,Ipratropium/Albuterol Sulfate,435|7213,albuterol | ipratropium,false,true
+Isosorbide Mononitrate Extended Release (ER),Isosorbide Mononitrate,Isosorbide Mononitrate,6057,isosorbide,false,true
+Isosorbide Mononitrate Extended Release (ER),Isosorbide Mononitrate ER,Isosorbide Mononitrate,6057,isosorbide,false,true
+Lactic Acid (Ammonium Lactate),Ammonium Lactate,Ammonium Lactate,114202,lactate,false,true
+Lamotrigine Extended Release (ER),Lamictal,Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamictal (Orange),Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamictal ODT,Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamictal XR,Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamotrigine,Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamotrigine (Blue),Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamotrigine (Green),Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamotrigine (Orange),Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamotrigine ER,Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamotrigine ODT,Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Lamotrigine ODT (Orange),Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Subvenite,Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Subvenite (Blue),Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Subvenite (Green),Lamotrigine,28439,lamotrigine,false,true
+Lamotrigine Extended Release (ER),Subvenite (Orange),Lamotrigine,28439,lamotrigine,false,true
+Lansoprazole DR Orally Disintegrating Tablets (ODT),Lansoprazole,Lansoprazole,17128,lansoprazole,false,true
+Lansoprazole DR Orally Disintegrating Tablets (ODT),Prevacid,Lansoprazole,17128,lansoprazole,false,true
+Lansoprazole Delayed Release (DR),Lansoprazole,Lansoprazole,17128,lansoprazole,false,true
+Lansoprazole Delayed Release (DR),Prevacid,Lansoprazole,17128,lansoprazole,false,true
+Levetiracetam Extended Release (ER),Keppra XR,Levetiracetam,114477,levetiracetam,false,true
+Levetiracetam Extended Release (ER),Keppra*,Levetiracetam,114477,levetiracetam,false,true
+Levetiracetam Extended Release (ER),Levetiracetam ER,Levetiracetam,114477,levetiracetam,false,true
+Levetiracetam Extended Release (ER),Levetiracetam*,Levetiracetam,114477,levetiracetam,false,true
+Levetiracetam Extended Release (ER),Roweepra,Levetiracetam,114477,levetiracetam,false,true
+Levetiracetam Extended Release (ER),Spritam,Levetiracetam,114477,levetiracetam,false,true
+Levothyroxine,Ermeza,Levothyroxine Sodium,10582,levothyroxine,false,true
+Levothyroxine,Euthyrox,Levothyroxine Sodium,10582,levothyroxine,false,true
+Levothyroxine,Levo-T,Levothyroxine Sodium,10582,levothyroxine,false,true
+Levothyroxine,Levothyroxine Sodium*,Levothyroxine Sodium,10582,levothyroxine,false,true
+Levothyroxine,Levoxyl,Levothyroxine Sodium,10582,levothyroxine,false,true
+Levothyroxine,Synthroid,Levothyroxine Sodium,10582,levothyroxine,false,true
+Levothyroxine,Thyquidity,Levothyroxine Sodium,10582,levothyroxine,false,true
+Levothyroxine,Tirosint,Levothyroxine Sodium,10582,levothyroxine,false,true
+Levothyroxine,Tirosint-Sol,Levothyroxine Sodium,10582,levothyroxine,false,true
+Levothyroxine,Unithroid,Levothyroxine Sodium,10582,levothyroxine,false,true
+Liraglutide -Weight Management,Liraglutide,Liraglutide,475968,liraglutide,false,true
+Liraglutide -Weight Management,Victoza 2-Pak,Liraglutide,475968,liraglutide,false,true
+Liraglutide -Weight Management,Victoza 3-Pak,Liraglutide,475968,liraglutide,false,true
+Lisinopril / HCTZ,Lisinopril-Hydrochlorothiazide,Lisinopril/Hydrochlorothiazide,29046|5487,lisinopril | hydrochlorothiazide,false,true
+Lisinopril / HCTZ,Zestoretic,Lisinopril/Hydrochlorothiazide,29046|5487,lisinopril | hydrochlorothiazide,false,true
+Lithium Carbonate ER,Lithium Carbonate,Lithium Carbonate,42351,lithium carbonate,false,true
+Lithium Carbonate ER,Lithium Carbonate ER,Lithium Carbonate,42351,lithium carbonate,false,true
+Lithium Carbonate ER,Lithobid,Lithium Carbonate,42351,lithium carbonate,false,true
+Lithium Carbonate Extended Release (ER),Lithium Carbonate,Lithium Carbonate,42351,lithium carbonate,false,true
+Lithium Carbonate Extended Release (ER),Lithium Carbonate ER,Lithium Carbonate,42351,lithium carbonate,false,true
+Lithium Carbonate Extended Release (ER),Lithobid,Lithium Carbonate,42351,lithium carbonate,false,true
+Losartan,Cozaar,Losartan Potassium,52175,losartan,false,true
+Losartan,Losartan Potassium,Losartan Potassium,52175,losartan,false,true
+Losartan / HCTZ,Hyzaar,Losartan/Hydrochlorothiazide,52175|5487,losartan | hydrochlorothiazide,false,true
+Losartan / HCTZ,Losartan-Hydrochlorothiazide,Losartan/Hydrochlorothiazide,52175|5487,losartan | hydrochlorothiazide,false,true
+Memantine,Memantine HCl,Memantine HCl,6719,memantine,false,true
+Memantine,Memantine HCl ER,Memantine HCl,6719,memantine,false,true
+Memantine,Namenda,Memantine HCl,6719,memantine,false,true
+Memantine,Namenda XR,Memantine HCl,6719,memantine,false,true
+Memantine Extended Release (ER),Memantine HCl,Memantine HCl,6719,memantine,false,true
+Memantine Extended Release (ER),Memantine HCl ER,Memantine HCl,6719,memantine,false,true
+Memantine Extended Release (ER),Namenda,Memantine HCl,6719,memantine,false,true
+Memantine Extended Release (ER),Namenda XR,Memantine HCl,6719,memantine,false,true
+Mesalamine DR,Apriso,Mesalamine,52582,mesalamine,false,true
+Mesalamine DR,Canasa,Mesalamine,52582,mesalamine,false,true
+Mesalamine DR,Delzicol,Mesalamine,52582,mesalamine,false,true
+Mesalamine DR,Lialda,Mesalamine,52582,mesalamine,false,true
+Mesalamine DR,Mesalamine Dr,Mesalamine,52582,mesalamine,false,true
+Mesalamine DR,Mesalamine ER,Mesalamine,52582,mesalamine,false,true
+Mesalamine DR,Mesalamine*,Mesalamine,52582,mesalamine,false,true
+Mesalamine DR,Pentasa,Mesalamine,52582,mesalamine,false,true
+Mesalamine DR,Sfrowasa,Mesalamine,52582,mesalamine,false,true
+Mesalamine Extended Release (ER),Apriso,Mesalamine,52582,mesalamine,false,true
+Mesalamine Extended Release (ER),Canasa,Mesalamine,52582,mesalamine,false,true
+Mesalamine Extended Release (ER),Delzicol,Mesalamine,52582,mesalamine,false,true
+Mesalamine Extended Release (ER),Lialda,Mesalamine,52582,mesalamine,false,true
+Mesalamine Extended Release (ER),Mesalamine Dr,Mesalamine,52582,mesalamine,false,true
+Mesalamine Extended Release (ER),Mesalamine ER,Mesalamine,52582,mesalamine,false,true
+Mesalamine Extended Release (ER),Mesalamine*,Mesalamine,52582,mesalamine,false,true
+Mesalamine Extended Release (ER),Pentasa,Mesalamine,52582,mesalamine,false,true
+Mesalamine Extended Release (ER),Sfrowasa,Mesalamine,52582,mesalamine,false,true
+Metformin,Glumetza,Metformin HCl,6809,metformin,false,true
+Metformin,Metformin ER Gastric,Metformin HCl,6809,metformin,false,true
+Metformin,Metformin ER Osmotic,Metformin HCl,6809,metformin,false,true
+Metformin,Metformin HCl,Metformin HCl,6809,metformin,false,true
+Metformin,Metformin HCl ER,Metformin HCl,6809,metformin,false,true
+Metformin Extended Release (ER),Glumetza,Metformin HCl,6809,metformin,false,true
+Metformin Extended Release (ER),Metformin ER Gastric,Metformin HCl,6809,metformin,false,true
+Metformin Extended Release (ER),Metformin ER Osmotic,Metformin HCl,6809,metformin,false,true
+Metformin Extended Release (ER),Metformin HCl,Metformin HCl,6809,metformin,false,true
+Metformin Extended Release (ER),Metformin HCl ER,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Mod),Glumetza,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Mod),Metformin ER Gastric,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Mod),Metformin ER Osmotic,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Mod),Metformin HCl,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Mod),Metformin HCl ER,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Osm),Glumetza,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Osm),Metformin ER Gastric,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Osm),Metformin ER Osmotic,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Osm),Metformin HCl,Metformin HCl,6809,metformin,false,true
+Metformin HCl ER (Osm),Metformin HCl ER,Metformin HCl,6809,metformin,false,true
+Methoxsalen Rapid,Methoxsalen,Methoxsalen,6854,methoxsalen,false,true
+Metoprolol Extended Release (ER),Kapspargo Sprinkle,Metoprolol Succinate,6918,metoprolol,false,true
+Metoprolol Extended Release (ER),Lopressor,Metoprolol Tartrate,6918,metoprolol,false,true
+Metoprolol Extended Release (ER),Metoprolol Succinate,Metoprolol Succinate,6918,metoprolol,false,true
+Metoprolol Extended Release (ER),Metoprolol Tartrate*,Metoprolol Tartrate,6918,metoprolol,false,true
+Metoprolol Extended Release (ER),Toprol XL,Metoprolol Succinate,6918,metoprolol,false,true
+Miconazole 3,Miconazole 3,Miconazole Nitrate,6932,miconazole,false,true
+Miconazole Antifungal,Miconazole 3,Miconazole Nitrate,6932,miconazole,false,true
+Minocycline HCl ER,Amzeeq,Minocycline HCl,6980,minocycline,false,true
+Minocycline HCl ER,Minocin*,Minocycline HCl,6980,minocycline,false,true
+Minocycline HCl ER,Minocycline HCl,Minocycline HCl,6980,minocycline,false,true
+Minocycline HCl ER,Minocycline HCl ER,Minocycline HCl,6980,minocycline,false,true
+Minocycline HCl ER,Zilxi,Minocycline HCl,6980,minocycline,false,true
+Mirabegron ER,Mirabegron ER,Mirabegron,1300786,mirabegron,false,true
+Mirabegron ER,Myrbetriq,Mirabegron,1300786,mirabegron,false,true
+Mirtazapine ODT,Mirtazapine,Mirtazapine,15996,mirtazapine,false,true
+Mirtazapine ODT,Remeron,Mirtazapine,15996,mirtazapine,false,true
+Montelukast,Montelukast Sodium,Montelukast Sodium,88249,montelukast,false,true
+Montelukast,Singulair,Montelukast Sodium,88249,montelukast,false,true
+Moxifloxacin HCl (2X Day),Moxifloxacin,Moxifloxacin HCl,139462,moxifloxacin,false,true
+Moxifloxacin HCl (2X Day),Moxifloxacin HCl,Moxifloxacin HCl,139462,moxifloxacin,false,true
+Moxifloxacin HCl (2X Day),Vigamox,Moxifloxacin HCl,139462,moxifloxacin,false,true
+Naproxen EC,Ec-Naproxen,Naproxen,7258,naproxen,false,true
+Naproxen EC,Naprelan,Naproxen Sodium,7258,naproxen,false,true
+Naproxen EC,Naproxen,Naproxen,7258,naproxen,false,true
+Naproxen EC,Naproxen Sodium,Naproxen Sodium,7258,naproxen,false,true
+Naproxen EC,Naproxen Sodium Cr,Naproxen Sodium,7258,naproxen,false,true
+Naproxen EC,Naproxen Sodium ER,Naproxen Sodium,7258,naproxen,false,true
+Naproxen Sodium ER,Ec-Naproxen,Naproxen,7258,naproxen,false,true
+Naproxen Sodium ER,Naprelan,Naproxen Sodium,7258,naproxen,false,true
+Naproxen Sodium ER,Naproxen,Naproxen,7258,naproxen,false,true
+Naproxen Sodium ER,Naproxen Sodium,Naproxen Sodium,7258,naproxen,false,true
+Naproxen Sodium ER,Naproxen Sodium Cr,Naproxen Sodium,7258,naproxen,false,true
+Naproxen Sodium ER,Naproxen Sodium ER,Naproxen Sodium,7258,naproxen,false,true
+Nevirapine ER,Nevirapine,Nevirapine,53654,nevirapine,false,true
+Nevirapine ER,Nevirapine ER,Nevirapine,53654,nevirapine,false,true
+Niacin ER (Antihyperlipidemic),Niacin,Niacin,7393,niacin,false,true
+Niacin ER (Antihyperlipidemic),Niacin ER,Niacin,7393,niacin,false,true
+Niacin ER (Antihyperlipidemic),Niacor,Niacin,7393,niacin,false,true
+Nicotine Polacrilex,Nicotrol,Nicotine,7407,nicotine,false,true
+Nicotine Polacrilex,Nicotrol Ns,Nicotine,7407,nicotine,false,true
+Nicotine TD,Nicotrol,Nicotine,7407,nicotine,false,true
+Nicotine TD,Nicotrol Ns,Nicotine,7407,nicotine,false,true
+Nifedipine ER,Nifedipine,Nifedipine,7417,nifedipine,false,true
+Nifedipine ER,Nifedipine ER,Nifedipine,7417,nifedipine,false,true
+Nifedipine ER,Procardia XL,Nifedipine,7417,nifedipine,false,true
+Nifedipine Extended Release (ER),Nifedipine,Nifedipine,7417,nifedipine,false,true
+Nifedipine Extended Release (ER),Nifedipine ER,Nifedipine,7417,nifedipine,false,true
+Nifedipine Extended Release (ER),Procardia XL,Nifedipine,7417,nifedipine,false,true
+Nisoldipine ER,Nisoldipine,Nisoldipine,7435,nisoldipine,false,true
+Nisoldipine ER,Sular,Nisoldipine,7435,nisoldipine,false,true
+Nitrofurantoin Mono/Macro,Nitrofurantoin,Nitrofurantoin,7454,nitrofurantoin,false,true
+Nitroglycerin SL,Nitro-Bid,Nitroglycerin,4917,nitroglycerin,false,true
+Nitroglycerin SL,Nitro-Dur,Nitroglycerin,4917,nitroglycerin,false,true
+Nitroglycerin SL,Nitroglycerin Patch,Nitroglycerin,4917,nitroglycerin,false,true
+Nitroglycerin SL,Nitroglycerin*,Nitroglycerin,4917,nitroglycerin,false,true
+Nitroglycerin SL,Nitrolingual,Nitroglycerin,4917,nitroglycerin,false,true
+Nitroglycerin SL,Nitrostat,Nitroglycerin,4917,nitroglycerin,false,true
+Nitroglycerin SL,Rectiv,Nitroglycerin,4917,nitroglycerin,false,true
+Norelgestromin-Ethinyl Estradiol,Norelgestromin-Eth Estradiol,Norelgestromin/Ethin.Estradiol,326374|4124,norelgestromin | ethinyl estradiol,false,true
+Norelgestromin-Ethinyl Estradiol,Xulane,Norelgestromin/Ethin.Estradiol,326374|4124,norelgestromin | ethinyl estradiol,false,true
+Norelgestromin-Ethinyl Estradiol,Zafemy,Norelgestromin/Ethin.Estradiol,326374|4124,norelgestromin | ethinyl estradiol,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Alyacen,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Aranelle,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Aurovela,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Balziva,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Briellyn,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Dasetta,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Fyavolv,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Hailey,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Jinteli,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Junel,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Larin,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Loestrin,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Microgestin,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Necon,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Norethindron-Ethinyl Estradiol,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Nortrel,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Nylia,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Philith,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Vyfemla,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Norethindrone Acetate-Ethinyl Estradiol,Wera,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone,false,true
+Ofloxacin Otic,Ocuflox,Ofloxacin,7623,ofloxacin,false,true
+Ofloxacin Otic,Ofloxacin*,Ofloxacin,7623,ofloxacin,false,true
+Olmesartan Medoxomil/HCTZ,Benicar HCT,Olmesartan/Hydrochlorothiazide,321064|5487,olmesartan | hydrochlorothiazide,false,true
+Olmesartan Medoxomil/HCTZ,Olmesartan-Hydrochlorothiazide,Olmesartan/Hydrochlorothiazide,321064|5487,olmesartan | hydrochlorothiazide,false,true
+Omeprazole Delayed Release (DR),Omeprazole,Omeprazole,7646,omeprazole,false,true
+Omeprazole Delayed Release (DR),Prilosec,Omeprazole Magnesium,7646,omeprazole,false,true
+Omeprazole Magnesium Delayed Release (DR),Omeprazole,Omeprazole,7646,omeprazole,false,true
+Omeprazole Magnesium Delayed Release (DR),Prilosec,Omeprazole Magnesium,7646,omeprazole,false,true
+Orphenadrine Citrate ER,Orphenadrine Citrate,Orphenadrine Citrate,7715,orphenadrine,false,true
+Orphenadrine Citrate ER,Orphenadrine Citrate ER,Orphenadrine Citrate,7715,orphenadrine,false,true
+Oseltamivir,Oseltamivir Phosphate,Oseltamivir Phosphate,260101,oseltamivir,false,true
+Oseltamivir,Tamiflu,Oseltamivir Phosphate,260101,oseltamivir,false,true
+Oxybutynin Extended Release (ER),Gelnique,Oxybutynin Chloride,32675,oxybutynin,false,true
+Oxybutynin Extended Release (ER),Oxybutynin Chloride,Oxybutynin Chloride,32675,oxybutynin,false,true
+Oxybutynin Extended Release (ER),Oxybutynin Chloride ER,Oxybutynin Chloride,32675,oxybutynin,false,true
+Oxybutynin Extended Release (ER),Oxytrol,Oxybutynin,32675,oxybutynin,false,true
+Paliperidone ER,Invega,Paliperidone,679314,paliperidone,false,true
+Paliperidone ER,Invega Hafyera,Paliperidone Palmitate,679314,paliperidone,false,true
+Paliperidone ER,Invega Sustenna,Paliperidone Palmitate,679314,paliperidone,false,true
+Paliperidone ER,Invega Trinza,Paliperidone Palmitate,679314,paliperidone,false,true
+Paliperidone ER,Paliperidone ER,Paliperidone,679314,paliperidone,false,true
+Paroxetine,Paroxetine Cr,Paroxetine HCl,32937,paroxetine,false,true
+Paroxetine,Paroxetine ER,Paroxetine HCl,32937,paroxetine,false,true
+Paroxetine,Paroxetine HCl,Paroxetine HCl,32937,paroxetine,false,true
+Paroxetine,Paroxetine Mesylate,Paroxetine Mesylate,32937,paroxetine,false,true
+Paroxetine,Paxil,Paroxetine HCl,32937,paroxetine,false,true
+Paroxetine,Paxil Cr,Paroxetine HCl,32937,paroxetine,false,true
+Paroxetine Extended Release (ER),Paroxetine Cr,Paroxetine HCl,32937,paroxetine,false,true
+Paroxetine Extended Release (ER),Paroxetine ER,Paroxetine HCl,32937,paroxetine,false,true
+Paroxetine Extended Release (ER),Paroxetine HCl,Paroxetine HCl,32937,paroxetine,false,true
+Paroxetine Extended Release (ER),Paroxetine Mesylate,Paroxetine Mesylate,32937,paroxetine,false,true
+Paroxetine Extended Release (ER),Paxil,Paroxetine HCl,32937,paroxetine,false,true
+Paroxetine Extended Release (ER),Paxil Cr,Paroxetine HCl,32937,paroxetine,false,true
+Pentoxifylline ER,Pentoxifylline,Pentoxifylline,8013,pentoxifylline,false,true
+Perphenazine-Amitriptyline,Perphenazine-Amitriptyline,Perphenazine/Amitriptyline HCl,704|8076,amitriptyline | perphenazine,false,true
+Pioglitazone,Actos,Pioglitazone HCl,33738,pioglitazone,false,true
+Pioglitazone,Pioglitazone HCl,Pioglitazone HCl,33738,pioglitazone,false,true
+Pioglitazone-Metformin,Actoplus Met,Pioglitazone HCl/Metformin HCl,33738|6809,pioglitazone | metformin,false,true
+Pioglitazone-Metformin,Pioglitazone-Metformin,Pioglitazone HCl/Metformin HCl,33738|6809,pioglitazone | metformin,false,true
+Polymyxin B Trimethoprim,Polymyxin B Sul-Trimethoprim,Polymyxin B Sulf/Trimethoprim,10829|8536,trimethoprim | polymyxin B,false,true
+Potassium Chloride ER,K-Tab ER,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride ER,Klor-Con,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride ER,Klor-Con 10,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride ER,Klor-Con 8,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride ER,Klor-Con M10,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride ER,Klor-Con M15,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride ER,Klor-Con M20,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride ER,Potassium Chloride*,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride Extended Release (ER),K-Tab ER,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride Extended Release (ER),Klor-Con,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride Extended Release (ER),Klor-Con 10,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride Extended Release (ER),Klor-Con 8,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride Extended Release (ER),Klor-Con M10,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride Extended Release (ER),Klor-Con M15,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride Extended Release (ER),Klor-Con M20,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Chloride Extended Release (ER),Potassium Chloride*,Potassium Chloride,8591,potassium chloride,false,true
+Potassium Citrate ER,Potassium Citrate ER,Potassium Citrate,54993,potassium citrate,false,true
+Potassium Citrate ER,Urocit-K,Potassium Citrate,54993,potassium citrate,false,true
+Pravastatin,Pravastatin Sodium,Pravastatin Sodium,42463,pravastatin,false,true
+Promethazine-DM,Promethazine-DM,Promethazine/Dextromethorphan,3289|8745,dextromethorphan | promethazine,false,true
+Propafenone HCl ER,Propafenone HCl,Propafenone HCl,8754,propafenone,false,true
+Propafenone HCl ER,Propafenone HCl ER,Propafenone HCl,8754,propafenone,false,true
+Propranolol HCl ER,Inderal La,Propranolol HCl,8787,propranolol,false,true
+Propranolol HCl ER,Inderal XL,Propranolol HCl,8787,propranolol,false,true
+Propranolol HCl ER,Innopran XL,Propranolol HCl,8787,propranolol,false,true
+Propranolol HCl ER,Propranolol HCl ER,Propranolol HCl,8787,propranolol,false,true
+Propranolol HCl ER,Propranolol HCl*,Propranolol HCl,8787,propranolol,false,true
+Quetiapine Fumarate ER,Quetiapine Fumarate,Quetiapine Fumarate,51272,quetiapine,false,true
+Quetiapine Fumarate ER,Quetiapine Fumarate ER,Quetiapine Fumarate,51272,quetiapine,false,true
+Quetiapine Fumarate ER,Seroquel,Quetiapine Fumarate,51272,quetiapine,false,true
+Quetiapine Fumarate ER,Seroquel XR,Quetiapine Fumarate,51272,quetiapine,false,true
+Quinidine Gluconate ER,Quinidine Gluconate,Quinidine Gluconate,9068,quinidine,false,true
+Quinidine Gluconate ER,Quinidine Sulfate,Quinidine Sulfate,9068,quinidine,false,true
+Rabeprazole Sodium DR,Aciphex,Rabeprazole Sodium,114979,rabeprazole,false,true
+Rabeprazole Sodium DR,Rabeprazole Sodium,Rabeprazole Sodium,114979,rabeprazole,false,true
+Ranolazine Extended Release (ER),Aspruzyo Sprinkle,Ranolazine,35829,ranolazine,false,true
+Ranolazine Extended Release (ER),Ranolazine ER,Ranolazine,35829,ranolazine,false,true
+Ropinirole,Ropinirole ER,Ropinirole HCl,72302,ropinirole,false,true
+Ropinirole,Ropinirole HCl,Ropinirole HCl,72302,ropinirole,false,true
+Ropinirole Extended Release (ER),Ropinirole ER,Ropinirole HCl,72302,ropinirole,false,true
+Ropinirole Extended Release (ER),Ropinirole HCl,Ropinirole HCl,72302,ropinirole,false,true
+Rosuvastatin,Crestor,Rosuvastatin Calcium,301542,rosuvastatin,false,true
+Rosuvastatin,Ezallor Sprinkle,Rosuvastatin Calcium,301542,rosuvastatin,false,true
+Rosuvastatin,Rosuvastatin Calcium,Rosuvastatin Calcium,301542,rosuvastatin,false,true
+Saxagliptin-Metformin ER,Kombiglyze XR,Saxagliptin HCl/Metformin HCl,6809|857974,metformin | saxagliptin,false,true
+Saxagliptin-Metformin ER,Saxagliptin-Metformin ER,Saxagliptin HCl/Metformin HCl,6809|857974,metformin | saxagliptin,false,true
+Sertraline,Sertraline HCl,Sertraline HCl,36437,sertraline,false,true
+Sertraline,Zoloft,Sertraline HCl,36437,sertraline,false,true
+Sirolimus Oral Solution,Hyftor,Sirolimus,35302,sirolimus,false,true
+Sirolimus Oral Solution,Rapamune,Sirolimus,35302,sirolimus,false,true
+Sirolimus Oral Solution,Sirolimus,Sirolimus,35302,sirolimus,false,true
+Sitagliptin Free Base-Metformin HCl,Janumet,Sitagliptin Phos/Metformin HCl,593411|6809,sitagliptin | metformin,false,true
+Sitagliptin Free Base-Metformin HCl,Janumet XR,Sitagliptin Phos/Metformin HCl,593411|6809,sitagliptin | metformin,false,true
+Sitagliptin Free Base-Metformin HCl,Sitagliptin-Metformin,Sitagliptin/Metformin HCl,593411|6809,sitagliptin | metformin,false,true
+Sitagliptin Phosphate-Metformin HCl,Janumet,Sitagliptin Phos/Metformin HCl,593411|6809,sitagliptin | metformin,false,true
+Sitagliptin Phosphate-Metformin HCl,Janumet XR,Sitagliptin Phos/Metformin HCl,593411|6809,sitagliptin | metformin,false,true
+Sitagliptin Phosphate-Metformin HCl,Sitagliptin-Metformin,Sitagliptin/Metformin HCl,593411|6809,sitagliptin | metformin,false,true
+Sotalol HCl (AF),Betapace,Sotalol HCl,9947,sotalol,false,true
+Sotalol HCl (AF),Betapace Af,Sotalol HCl,9947,sotalol,false,true
+Sotalol HCl (AF),Sotalol,Sotalol HCl,9947,sotalol,false,true
+Sotalol HCl (AF),Sotalol Af,Sotalol HCl,9947,sotalol,false,true
+Sotalol HCl (AF),Sotylize,Sotalol HCl,9947,sotalol,false,true
+Sulfacetamide Sodium (Acne),Sulfacetamide Sodium*,Sulfacetamide Sodium,10169,sulfacetamide,false,true
+Sumatriptan-Naproxen Sodium,Sumatriptan Succ-Naproxen Sod,Sumatriptan Succ/Naproxen Sod,37418|7258,sumatriptan | naproxen,false,true
+Sumatriptan-Naproxen Sodium,Treximet,Sumatriptan Succ/Naproxen Sod,37418|7258,sumatriptan | naproxen,false,true
+Tadalafil (PAH),Adcirca,Tadalafil,358263,tadalafil,false,true
+Tadalafil (PAH),Alyq,Tadalafil,358263,tadalafil,false,true
+Tadalafil (PAH),Cialis,Tadalafil,358263,tadalafil,false,true
+Tadalafil (PAH),Tadalafil,Tadalafil,358263,tadalafil,false,true
+Tadalafil (PAH),Tadliq,Tadalafil,358263,tadalafil,false,true
+Tamsulosin,Flomax,Tamsulosin HCl,77492,tamsulosin,false,true
+Tamsulosin,Tamsulosin HCl,Tamsulosin HCl,77492,tamsulosin,false,true
+Telmisartan/HCTZ,Micardis HCT,Telmisartan/Hydrochlorothiazid,5487|73494,hydrochlorothiazide | telmisartan,false,true
+Telmisartan/HCTZ,Telmisartan-Hydrochlorothiazid,Telmisartan/Hydrochlorothiazid,5487|73494,hydrochlorothiazide | telmisartan,false,true
+Theophylline,Theo-24,Theophylline Anhydrous,10438,theophylline,false,true
+Theophylline,Theophylline,Theophylline Anhydrous,10438,theophylline,false,true
+Theophylline,Theophylline ER,Theophylline Anhydrous,10438,theophylline,false,true
+Theophylline ER,Theo-24,Theophylline Anhydrous,10438,theophylline,false,true
+Theophylline ER,Theophylline,Theophylline Anhydrous,10438,theophylline,false,true
+Theophylline ER,Theophylline ER,Theophylline Anhydrous,10438,theophylline,false,true
+Timolol Maleate (Once-Daily),Betimol,Timolol,10600,timolol,false,true
+Timolol Maleate (Once-Daily),Istalol,Timolol Maleate,10600,timolol,false,true
+Timolol Maleate (Once-Daily),Timolol Maleate*,Timolol Maleate,10600,timolol,false,true
+Timolol Maleate Ocudose,Betimol,Timolol,10600,timolol,false,true
+Timolol Maleate Ocudose,Istalol,Timolol Maleate,10600,timolol,false,true
+Timolol Maleate Ocudose,Timolol Maleate*,Timolol Maleate,10600,timolol,false,true
+Tiopronin DR,Thiola,Tiopronin,6765,tiopronin,false,true
+Tiopronin DR,Thiola EC,Tiopronin,6765,tiopronin,false,true
+Tiopronin DR,Tiopronin,Tiopronin,6765,tiopronin,false,true
+Tofacitinib Citrate ER,Xeljanz,Tofacitinib Citrate,1357536,tofacitinib,false,true
+Tofacitinib Citrate ER,Xeljanz XR,Tofacitinib Citrate,1357536,tofacitinib,false,true
+Tolterodine Tartrate ER,Detrol,Tolterodine Tartrate,119565,tolterodine,false,true
+Tolterodine Tartrate ER,Detrol La,Tolterodine Tartrate,119565,tolterodine,false,true
+Tolterodine Tartrate ER,Tolterodine Tartrate,Tolterodine Tartrate,119565,tolterodine,false,true
+Tolterodine Tartrate ER,Tolterodine Tartrate ER,Tolterodine Tartrate,119565,tolterodine,false,true
+Topiramate ER,Eprontia,Topiramate,38404,topiramate,false,true
+Topiramate ER,Qudexy XR,Topiramate,38404,topiramate,false,true
+Topiramate ER,Topamax,Topiramate,38404,topiramate,false,true
+Topiramate ER,Topiramate,Topiramate,38404,topiramate,false,true
+Topiramate ER,Topiramate ER,Topiramate,38404,topiramate,false,true
+Topiramate ER,Trokendi XR,Topiramate,38404,topiramate,false,true
+Trandolapril-Verapamil HCl ER,Trandolapril-Verapamil ER,Trandolapril/Verapamil HCl,11170|38454,verapamil | trandolapril,false,true
+Travoprost (BAK Free),Travatan Z,Travoprost,283809,travoprost,false,true
+Travoprost (BAK Free),Travoprost,Travoprost,283809,travoprost,false,true
+Trazodone,Trazodone HCl,Trazodone HCl,10737,trazodone,false,true
+Triamterene & Hydrochlorothiazide,Triamterene-Hydrochlorothiazid,Triamterene/Hydrochlorothiazid,10763|5487,triamterene | hydrochlorothiazide,false,true
+Triamterene-HCTZ,Triamterene-Hydrochlorothiazid,Triamterene/Hydrochlorothiazid,10763|5487,triamterene | hydrochlorothiazide,false,true
+Trospium Chloride ER,Trospium Chloride,Trospium Chloride,236778,trospium,false,true
+Trospium Chloride ER,Trospium Chloride ER,Trospium Chloride,236778,trospium,false,true
+Valacyclovir,Valacyclovir,Valacyclovir HCl,73645,valacyclovir,false,true
+Valacyclovir,Valtrex,Valacyclovir HCl,73645,valacyclovir,false,true
+Valproate Sodium,Depakote,Divalproex Sodium,40254,valproate,false,true
+Valproate Sodium,Depakote ER,Divalproex Sodium,40254,valproate,false,true
+Valproate Sodium,Depakote Sprinkle,Divalproex Sodium,40254,valproate,false,true
+Valproate Sodium,Divalproex Sodium,Divalproex Sodium,40254,valproate,false,true
+Valproate Sodium,Divalproex Sodium ER,Divalproex Sodium,40254,valproate,false,true
+Valproate Sodium,Valproic Acid,Valproic Acid,40254,valproate,false,true
+Vancomycin,Firvanq,Vancomycin HCl,11124,vancomycin,false,true
+Vancomycin,Vancocin HCl,Vancomycin HCl,11124,vancomycin,false,true
+Vancomycin,Vancomycin HCl*,Vancomycin HCl,11124,vancomycin,false,true
+Vardenafil HCl Orally Disintegrating Tablet,Vardenafil HCl,Vardenafil HCl,306674,vardenafil,false,true
+Venlafaxine,Effexor XR,Venlafaxine HCl,39786,venlafaxine,false,true
+Venlafaxine,Venlafaxine HCl,Venlafaxine HCl,39786,venlafaxine,false,true
+Venlafaxine,Venlafaxine HCl ER,Venlafaxine HCl,39786,venlafaxine,false,true
+Venlafaxine HCl ER,Effexor XR,Venlafaxine HCl,39786,venlafaxine,false,true
+Venlafaxine HCl ER,Venlafaxine HCl,Venlafaxine HCl,39786,venlafaxine,false,true
+Venlafaxine HCl ER,Venlafaxine HCl ER,Venlafaxine HCl,39786,venlafaxine,false,true
+Verapamil HCl ER,Verapamil ER,Verapamil HCl,11170,verapamil,false,true
+Verapamil HCl ER,Verapamil ER PM,Verapamil HCl,11170,verapamil,false,true
+Verapamil HCl ER,Verapamil HCl*,Verapamil HCl,11170,verapamil,false,true
+Verapamil HCl ER,Verapamil SR,Verapamil HCl,11170,verapamil,false,true
+Verapamil HCl ER,Verelan PM,Verapamil HCl,11170,verapamil,false,true
+Verapamil HCl ER/SR,Verapamil ER,Verapamil HCl,11170,verapamil,false,true
+Verapamil HCl ER/SR,Verapamil ER PM,Verapamil HCl,11170,verapamil,false,true
+Verapamil HCl ER/SR,Verapamil HCl*,Verapamil HCl,11170,verapamil,false,true
+Verapamil HCl ER/SR,Verapamil SR,Verapamil HCl,11170,verapamil,false,true
+Verapamil HCl ER/SR,Verelan PM,Verapamil HCl,11170,verapamil,false,true
+Warfarin,Jantoven,Warfarin Sodium,11289,warfarin,false,true
+Warfarin,Warfarin Sodium,Warfarin Sodium,11289,warfarin,false,true
+Zileuton ER,Zileuton ER,Zileuton,40575,zileuton,false,true
+Zileuton ER,Zyflo,Zileuton,40575,zileuton,false,true

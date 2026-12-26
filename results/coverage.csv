@@ -1,0 +1,851 @@
+medication_name,baseline,ontology
+Abacavir / Lamivudine,false,true
+Abacavir Sulfate,true,true
+Abiraterone Acetate,true,true
+Acamprosate Calcium,true,true
+Acarbose,true,true
+Acebutolol HCl,true,true
+Acetazolamide,true,true
+Acetazolamide ER,false,true
+Acetic Acid,true,true
+Acitretin,true,true
+Acyclovir,true,true
+Adalimumab-aacf,true,true
+Adalimumab-fkjp,true,true
+Adapalene,true,true
+Adapalene-Benzoyl Peroxide,true,true
+Adefovir Dipivoxil,true,true
+Albendazole,true,true
+Albuterol HFA,false,true
+Albuterol Sulfate,true,true
+Alclometasone Dipropionate,true,true
+Alendronate Sodium,true,true
+Alfuzosin HCl ER,false,true
+Aliskiren Fumarate,false,true
+Allopurinol,true,true
+Almotriptan Malate,true,true
+Alosetron HCl,true,true
+Amantadine HCl,true,true
+Amiloride HCl,true,true
+Amiloride-Hydrochlorothiazide,true,true
+Aminocaproic Acid,true,true
+Amiodarone HCl,true,true
+Amitriptyline,false,true
+Amlodipine,false,true
+Amlodipine Besylate-Benazepril HCl,false,true
+Amlodipine Besylate-Valsartan,true,true
+Amlodipine-Atorvastatin,true,true
+Amlodipine-Olmesartan,false,true
+Amlodipine-Valsartan-HCTZ,false,true
+Ammonium Lactate,true,true
+Amoxapine,true,true
+Amoxicillin (Trihydrate),false,true
+Amoxicillin-Pot Clavulanate,false,true
+Amoxicillin-Pot Clavulanate ER,false,true
+Ampicillin,false,true
+Anagrelide HCl,true,true
+Anastrozole,true,true
+Apraclonidine HCl,true,true
+Aprepitant,true,true
+Arformoterol Tartrate,true,true
+Aripiprazole,true,true
+Asenapine Maleate,true,true
+Aspirin,false,false
+Aspirin Low Dose,false,false
+Aspirin-Dipyridamole ER,false,true
+Atazanavir Sulfate,true,true
+Atenolol,true,true
+Atenolol-Chlorthalidone,true,true
+Atomoxetine HCl,true,true
+Atorvastatin,false,true
+Atovaquone,true,true
+Atovaquone-Proguanil HCl,true,true
+Atropine Sulfate,true,true
+Azathioprine,true,true
+Azelaic Acid,true,true
+Azelastine HCl,true,true
+Azelastine-Fluticasone,true,true
+Azithromycin,true,true
+B-Complex W/C & Folic Acid,false,false
+Bacitra-Neomycin-Polymyxin-HC,false,false
+Bacitracin,true,true
+Bacitracin-Polymyxin B,false,true
+Baclofen,true,true
+Balsalazide Disodium,true,true
+Benazepril HCl,true,true
+Benazepril-Hydrochlorothiazide,true,true
+Benzonatate,true,true
+Benztropine Mesylate,true,true
+Bepotastine Besilate,true,true
+Betamethasone Dipropionate,true,true
+Betamethasone Dipropionate Augmented,false,true
+Betamethasone Valerate,true,true
+Betaxolol HCl,true,true
+Bethanechol Chloride,true,true
+Bexarotene,true,true
+Bicalutamide,true,true
+Bimatoprost,true,true
+Bismuth Subcitrate Potassium/Metronidaz/Tetracyclin,false,false
+Bisoprolol Fumarate,true,true
+Bisoprolol-Hydrochlorothiazide,true,true
+Bosutinib,true,true
+Brimonidine Tartrate,true,true
+Brimonidine Tartrate-Timolol,true,true
+Brinzolamide,true,true
+Bromfenac Sodium (Once-Daily),false,true
+Bromfenac Sodium (Ophth),false,true
+Bromocriptine Mesylate,true,true
+Budesonide,true,true
+Budesonide DR,false,true
+Budesonide-Formoterol Fumarate,true,true
+Bumetanide,true,true
+Bupropion HCl,true,true
+Bupropion HCl ER,false,true
+Bupropion SR,false,true
+Bupropion XL,false,true
+Buspirone HCl,true,true
+Cabergoline,true,true
+Calcipotriene,true,true
+Calcipotriene-Betameth Diprop,false,true
+Calcitonin (Salmon),false,true
+Calcitriol,true,true
+Calcium Acetate,true,true
+Calcium Acetate (Phos Binder),false,true
+Candesartan Cilexetil,true,true
+Candesartan Cilexetil-HCTZ,false,true
+Capecitabine,true,true
+Captopril,true,true
+Captopril-Hydrochlorothiazide,true,true
+Carbamazepine,true,true
+Carbamazepine ER,false,true
+Carbidopa,true,true
+Carbidopa & Levodopa ER,false,true
+Carbidopa-Levodopa,true,true
+Carbidopa-Levodopa ER,false,true
+Carbidopa-Levodopa-Entacapone,true,true
+Carbinoxamine Maleate,true,true
+CaroSpir (Spironolactone),false,true
+Carteolol HCl,true,true
+Carvedilol,true,true
+Carvedilol Phosphate ER,false,true
+Cefaclor,true,true
+Cefaclor ER,false,true
+Cefadroxil,true,true
+Cefdinir,true,true
+Cefixime,true,true
+Cefpodoxime Proxetil,true,true
+Cefprozil,true,true
+Cefuroxime Axetil,true,true
+Celecoxib,true,true
+Cephalexin,true,true
+Cetirizine HCl,true,true
+Cetrorelix Acetate,false,false
+Cevimeline HCl,true,true
+Chlorhexidine Gluconate,true,true
+Chloroquine Phosphate,true,true
+Chlorpromazine HCl,true,true
+Chlorthalidone,true,true
+Chlorzoxazone,true,true
+Cholestyramine,true,true
+Cholestyramine Light,false,true
+Choline Fenofibrate,false,true
+Ciclopirox,true,true
+Cilostazol,true,true
+Cimetidine,true,true
+Cinacalcet HCl,true,true
+Ciprofloxacin,true,true
+Ciprofloxacin HCl,true,true
+Ciprofloxacin-Dexamethasone,false,false
+Citalopram Hydrobromide,true,true
+Cladribine (Multiple Sclerosis),false,false
+Clarithromycin,true,true
+Clarithromycin ER,false,true
+Clindamycin,false,true
+Clindamycin Phos-Benzoyl Perox,true,true
+Clindamycin Phosphate,true,true
+Clindamycin Phosphate Benzoyl Peroxide,false,true
+Clindamycin-Tretinoin,true,true
+Clobetasol Propionate,true,true
+Clobetasol Propionate Emollient,false,true
+Clobetasol Propionate Emulsion,false,true
+Clocortolone Pivalate,true,true
+Clomipramine HCl,true,true
+Clonidine,true,true
+Clonidine Extended Release (ER),false,true
+Clopidogrel,false,true
+Clotrimazole,true,true
+Clotrimazole-Betamethasone,false,false
+Colchicine,true,true
+Colchicine-Probenecid,false,true
+Colesevelam HCl,true,true
+Colestipol HCl,true,true
+Cromolyn Sodium,true,true
+Cyclobenzaprine,false,true
+Cyclobenzaprine Extended Release (ER),false,true
+Cyclopentolate HCl,true,true
+Cyclophosphamide,true,true
+Cyclosporine,true,true
+Cyclosporine Modified,true,true
+Cyproheptadine HCl,true,true
+Dabigatran Etexilate Mesylate,true,true
+Dalfampridine ER,false,true
+Danazol,true,true
+Dantrolene Sodium,true,true
+Dapagliflozin Propanediol,true,true
+Dapagliflozin-Metformin HCl ER,false,false
+Dapsone,true,true
+Darifenacin Hydrobromide ER,false,true
+Darunavir,true,true
+Dasatinib,true,true
+Deferasirox,true,true
+Deferiprone,true,true
+Demeclocycline HCl,true,true
+Desipramine HCl,true,true
+Desloratadine,true,true
+Desmopressin Ace Spray Refrig,false,true
+Desmopressin Acetate,true,true
+Desogestrel & Ethinyl Estradiol,true,false
+Desogestrel Ethinyl Estradiol & Ethinyl Estradiol,false,false
+Desonide,true,true
+Desoximetasone,true,true
+Desvenlafaxine Succinate Extended Release (ER),false,true
+Dexamethasone,true,true
+Dexlansoprazole,true,true
+Dextromethorphan HBr-Quinidine Sulfate,false,true
+Diazoxide,true,true
+Diclofenac Potassium,true,true
+Diclofenac Potassium(Migraine),false,true
+Diclofenac Sodium,true,true
+Diclofenac Sodium ER,false,true
+Diclofenac-Misoprostol,false,true
+Dicloxacillin Sodium,true,true
+Dicyclomine HCl,true,true
+Diflorasone Diacetate,true,true
+Diflunisal,true,true
+Difluprednate,true,true
+Digoxin,true,true
+Dihydroergotamine Mesylate,true,true
+Diltiazem HCl,true,true
+Diltiazem HCl ER,false,true
+Diltiazem HCl ER Coated Beads,false,true
+Diltiazem HCl Extended Release,false,true
+Diltiazem HCl LA,false,true
+Dimethyl Fumarate,true,true
+Diphenhydramine HCl,true,true
+Dipyridamole,true,true
+Disopyramide Phosphate,true,true
+Disulfiram,true,true
+Divalproex Sodium Delayed Release (DR),false,true
+Divalproex Sodium Extended Release (ER),false,true
+Dofetilide,true,true
+Donepezil,false,true
+Donepezil HCl,true,true
+Dorzolamide HCl,true,true
+Dorzolamide HCl Timolol Maleate,false,false
+Dorzolamide HCl-Timolol Mal PF,false,false
+Doxazosin Mesylate,true,true
+Doxepin HCl,true,true
+Doxercalciferol,true,true
+Doxycycline (Rosacea),false,true
+Doxycycline Hyclate,true,true
+Doxycycline Monohydrate,true,true
+Doxylamine-Pyridoxine,false,false
+Drospiren-Eth Estrad-Levomefol,false,false
+Drospirenone Ethinyl Estradiol,false,false
+Drospirenone-Ethinyl Estrad-Levomefolate,false,false
+Drospirenone-Ethinyl Estradiol,false,false
+Droxidopa,true,true
+Duloxetine Delayed Release (DR),false,true
+Dutasteride,true,true
+Dutasteride-Tamsulosin HCl,true,true
+Econazole Nitrate,true,true
+Efavirenz,true,true
+Efavirenz-Emtricitab-Tenofo DF,false,false
+Efavirenz-Lamivudine-Tenofovir,false,false
+Eletriptan Hydrobromide,true,true
+Eltrombopag Olamine,true,true
+Emtricitabine,true,true
+Emtricitabine-Tenofovir DF,false,false
+Enalapril Maleate,true,true
+Enalapril-Hydrochlorothiazide,true,true
+Enoby,false,true
+Entacapone,true,true
+Entecavir,true,true
+Epinastine HCl,true,true
+Eplerenone,true,true
+Ergocalciferol,false,false
+Erlotinib HCl,true,true
+Erythromycin,false,true
+Erythromycin Base,true,true
+Escitalopram Oxalate,true,true
+Eslicarbazepine Acetate,true,true
+Esomeprazole Magnesium,true,true
+Estradiol,true,true
+Estradiol (Twice Weekly),false,true
+Estradiol / Norethrindrone Acetate,false,false
+Estradiol Oral Estrogen Tablet,false,true
+Estradiol Vaginal Estrogen Cream,false,true
+Estradiol Vaginal Estrogen Tablet Insert,false,true
+"Estrogens, Conjugated",true,true
+Ethacrynic Acid,true,true
+Ethambutol HCl,true,true
+Ethosuximide,true,true
+Ethynodiol Diacetate & Ethinyl Estradiol,false,false
+Etodolac,true,true
+Etodolac ER,false,true
+Etonogestrel-Ethinyl Estradiol,true,true
+Etravirine,true,true
+Everolimus,true,true
+Exemestane,true,true
+Exenatide,true,true
+Ezetimibe,true,true
+Ezetimibe-Simvastatin,true,true
+Famciclovir,true,true
+Famotidine,true,true
+Febuxostat,true,true
+Felbamate,true,true
+Felodipine ER,false,true
+Fenofibrate,true,true
+Fenofibrate Micronized,true,true
+Fesoterodine Fumarate ER,false,true
+Fexofenadine HCl,false,false
+Fidaxomicin,true,true
+Finasteride,true,true
+Fingolimod HCl,true,true
+Flavoxate HCl,true,true
+Flecainide Acetate,true,true
+Fluconazole,true,true
+Flucytosine,true,true
+Fludrocortisone Acetate,true,true
+Flunisolide,true,true
+Fluocinolone Acetonide,true,true
+Fluocinolone Acetonide Body,false,true
+Fluocinolone Acetonide Scalp,false,true
+Fluocinonide,true,true
+Fluocinonide Emulsified Base,false,true
+Fluorouracil,true,true
+Fluoxetine,false,true
+Fluoxetine HCl,true,true
+Fluphenazine HCl,true,true
+Flurandrenolide,true,true
+Flurbiprofen,true,true
+Flurbiprofen Sodium,true,true
+Fluticasone Furoate-Vilanterol,false,true
+Fluticasone Propionate,true,true
+Fluticasone Propionate (Inhalation),false,true
+Fluticasone Propionate HFA,false,true
+Fluticasone-Salmeterol,false,false
+Fluvastatin Sodium,true,true
+Fluvastatin Sodium ER,false,true
+Fluvoxamine Maleate,true,true
+Fluvoxamine Maleate ER,false,true
+Folic Acid,true,true
+Formoterol Fumarate,true,true
+Fosamprenavir Calcium,true,true
+Fosfomycin Tromethamine,true,true
+Fosinopril Sodium,true,true
+Fosinopril Sodium-HCTZ,false,true
+Frovatriptan Succinate,true,true
+Furosemide,true,true
+Galantamine Hydrobromide,false,true
+Galantamine Hydrobromide ER,false,true
+Ganirelix Acetate,false,false
+Gatifloxacin,true,true
+Gefitinib,true,true
+Gemfibrozil,true,true
+Gentamicin Sulfate,true,true
+Glatopa (Glatiramer Acetate),false,true
+Glimepiride,true,true
+Glipizide,true,true
+Glipizide Extended Release (ER),false,true
+Glipizide-Metformin HCl,true,true
+Glucagon,true,true
+Glyburide,true,true
+Glyburide Micronized,true,true
+Glyburide-Metformin,false,true
+Glycopyrrolate,true,true
+Granisetron HCl,true,true
+Griseofulvin Microsize,true,false
+Griseofulvin Ultramicrosize,true,false
+Guaifenesin,false,false
+Guaifenesin ER,false,false
+Guanfacine HCl,true,true
+Guanfacine HCl Extended Release (ER),false,true
+Halobetasol Propionate,true,true
+Haloperidol,true,true
+Hydralazine,false,true
+Hydrochlorothiazide,true,true
+Hydrocortisone,true,true
+Hydrocortisone (Perianal),false,true
+Hydrocortisone Ace-Pramoxine,false,true
+Hydrocortisone Butyrate,true,true
+Hydrocortisone Butyrate Lipid,false,false
+Hydrocortisone Perianal,false,true
+Hydrocortisone Valerate,true,true
+Hydrocortisone-Acetic Acid,true,true
+Hydroquinone,false,false
+Hydroxychloroquine Sulfate,true,true
+Hydroxyurea,true,true
+Hydroxyzine HCl,true,true
+Hydroxyzine Pamoate,true,true
+Hyoscyamine Sulfate,true,true
+Ibandronate Sodium,true,true
+Ibuprofen,true,true
+Ibuprofen-Famotidine,true,true
+Icosapent Ethyl,true,true
+Imatinib,false,true
+Imipramine HCl,true,true
+Imipramine Pamoate,true,true
+Imiquimod,true,true
+Imiquimod Pump,false,true
+Indapamide,true,true
+Indomethacin,true,true
+Indomethacin Extended Release (ER),false,true
+Insulin Pen Needle,false,false
+Ipratropium Bromide,true,true
+Ipratropium-Albuterol,false,true
+Irbesartan,true,true
+Irbesartan-Hydrochlorothiazide,true,true
+Isoniazid,true,true
+Isosorb Dinitrate-Hydralazine,false,false
+Isosorbide Dinitrate,true,true
+Isosorbide Mononitrate,true,true
+Isosorbide Mononitrate Extended Release (ER),false,true
+Isradipine,true,true
+Itraconazole,true,true
+Ivabradine HCl,true,true
+Ivermectin,true,true
+Ketoconazole,true,true
+Ketoprofen,true,true
+Ketorolac Tromethamine,true,true
+Ketotifen Fumarate,false,false
+Labetalol HCl,true,true
+Lactic Acid (Ammonium Lactate),false,true
+Lactulose,true,true
+Lamivudine,true,true
+Lamivudine-Zidovudine,true,true
+Lamotrigine,true,true
+Lamotrigine Extended Release (ER),false,true
+Lamotrigine Starter Kit-Blue,false,false
+Lamotrigine Starter Kit-Green,false,false
+Lamotrigine Starter Kit-Orange,false,false
+Lansoprazole DR Orally Disintegrating Tablets (ODT),false,true
+Lansoprazole Delayed Release (DR),false,true
+Lanthanum Carbonate,true,true
+Lapatinib Ditosylate,true,true
+Latanoprost,true,true
+Leflunomide,true,true
+Letrozole,true,true
+Leucovorin Calcium,true,true
+Leuprolide Acetate,true,true
+Levalbuterol HCl,true,true
+Levalbuterol Tartrate,true,true
+Levetiracetam,true,true
+Levetiracetam Extended Release (ER),false,true
+Levobunolol HCl,true,true
+Levocarnitine,true,true
+Levocetirizine Dihydrochloride,true,true
+Levofloxacin,true,true
+Levonor-Eth Est,false,false
+Levonorgestrel,true,true
+Levonorgestrel & Ethinyl Estradiol,false,false
+Levonorgestrel & Ethinyl Estradiol (91-day),false,false
+Levonorgestrel & Ethinyl Estradiol-Ethinyl Estradiol,false,false
+Levonorgestrel + EE,false,false
+Levonorgestrel and Ethinyl Estradiol,false,false
+Levothyroxine,false,true
+Lidocaine,true,true
+Lidocaine HCl,true,true
+Lidocaine Prilocaine,true,true
+Linezolid,true,true
+Liothyronine Sodium,true,true
+Liraglutide,true,true
+Liraglutide -Weight Management,false,true
+Lisinopril,true,true
+Lisinopril / HCTZ,false,true
+Lithium Carbonate,true,true
+Lithium Carbonate ER,false,true
+Lithium Carbonate Extended Release (ER),false,true
+Loperamide HCl,true,true
+Lopinavir-Ritonavir,true,true
+Loratadine,false,false
+Losartan,false,true
+Losartan / HCTZ,false,true
+Loteprednol Etabonate,true,true
+Lovastatin,true,true
+Loxapine Succinate,true,true
+Lubiprostone,true,true
+Lurasidone HCl,true,true
+Macitentan,true,true
+Malathion,true,true
+Maraviroc,true,true
+Meclizine HCl,true,true
+Medroxyprogesterone Acetate,true,true
+Mefenamic Acid,true,true
+Mefloquine HCl,true,true
+Megestrol Acetate,true,true
+Meloxicam,true,true
+Memantine,false,true
+Memantine Extended Release (ER),false,true
+Mercaptopurine,true,true
+Mesalamine,true,true
+Mesalamine DR,false,true
+Mesalamine Extended Release (ER),false,true
+Metaxalone,true,true
+Metformin,false,true
+Metformin Extended Release (ER),false,true
+Metformin HCl,true,true
+Metformin HCl ER (Mod),false,true
+Metformin HCl ER (Osm),false,true
+Methazolamide,true,true
+Methenamine Hippurate,true,true
+Methimazole,true,true
+Methocarbamol,true,true
+Methotrexate,true,true
+Methoxsalen Rapid,false,true
+Methscopolamine Bromide,true,true
+Methylergonovine Maleate,true,true
+Methylprednisolone,true,true
+Metoclopramide HCl,true,true
+Metolazone,true,true
+Metoprolol Extended Release (ER),false,true
+Metoprolol Tartrate,true,true
+Metoprolol-Hydrochlorothiazide,true,true
+Metronidazole,true,true
+Metyrosine,true,true
+Mexiletine HCl,true,true
+Miconazole 3,false,true
+Miconazole Antifungal,false,true
+Miconazole Nitrate,true,true
+Midodrine HCl,true,true
+Miglitol,true,true
+Miglustat,true,true
+Milnacipran HCl,true,true
+Minocycline HCl,true,true
+Minocycline HCl ER,false,true
+Minoxidil,true,true
+Mirabegron ER,false,true
+Mirtazapine,true,true
+Mirtazapine ODT,false,true
+Misoprostol,true,true
+Moexipril HCl,true,true
+Molindone HCl,true,true
+Mometasone Furoate,true,true
+Montelukast,false,true
+Moxifloxacin HCl,true,true
+Moxifloxacin HCl (2X Day),false,true
+Mupirocin,true,true
+Mycophenolate Mofetil,true,true
+Mycophenolate Sodium DR,false,false
+Na Sulfate-K Sulfate-Mg Sulf,false,false
+Nabumetone,true,true
+Nadolol,true,true
+Naftifine HCl,true,true
+Naloxone HCl,true,true
+Naltrexone HCl,true,true
+Naproxen,true,true
+Naproxen EC,false,true
+Naproxen Sodium ER,false,true
+Naproxen-Esomeprazole Mg,false,false
+Naratriptan HCl,true,true
+Nateglinide,true,true
+Nebivolol HCl,true,true
+Nefazodone HCl,true,true
+Neomycin Polymyxin Dexamethasone,false,false
+Neomycin Polymyxin Hydrocortisone,false,false
+Neomycin Sulfate,true,true
+Neomycin-Bacitracin Zn-Polymyx,false,false
+Neomycin-Polymyxin-Dexameth,false,false
+Neomycin-Polymyxin-Gramicidin,false,false
+Nevirapine,true,true
+Nevirapine ER,false,true
+Niacin ER (Antihyperlipidemic),false,true
+Nicardipine HCl,true,true
+Nicotine Polacrilex,false,true
+Nicotine TD,false,true
+Nifedipine,true,true
+Nifedipine ER,false,true
+Nifedipine Extended Release (ER),false,true
+Nilotinib HCl,true,false
+Nimodipine,true,true
+Nintedanib Esylate,true,true
+Nisoldipine ER,false,true
+Nitazoxanide,true,true
+Nitisinone,true,true
+Nitrofurantoin,true,true
+Nitrofurantoin Macrocrystal,true,true
+Nitrofurantoin Mono/Macro,false,true
+Nitroglycerin,true,true
+Nitroglycerin SL,false,true
+Nizatidine,true,true
+Norelgestromin-Ethinyl Estradiol,false,true
+Norethindrone,true,false
+Norethindrone & Ethinyl Estradiol,false,false
+Norethindrone & Ethinyl Estradiol-Fe,false,false
+Norethindrone (Contraceptive),false,false
+Norethindrone Ac-Ethinyl Estrad-Fe,false,false
+Norethindrone Ace-Eth Estradiol-FE,false,false
+Norethindrone Ace-Ethinyl Estradiol-FE,false,false
+Norethindrone Acetate,true,true
+Norethindrone Acetate & Ethinyl Estradiol,false,false
+Norethindrone Acetate-Ethinyl Estradiol,false,true
+Norethindrone-Eth Estradiol,false,false
+Norgestimate & Ethinyl Estradiol,true,false
+Norgestimate / Ethinyl Estradiol,true,false
+Norgestimate-Eth Estradiol,false,false
+Norgestrel & Ethinyl Estradiol,true,false
+Nortriptyline HCl,true,true
+Nystatin,true,true
+Nystatin-Triamcinolone,false,false
+Ofloxacin,true,true
+Ofloxacin Otic,false,true
+Olanzapine,true,true
+Olanzapine-Fluoxetine HCl,true,true
+Olmesartan Medoxomil,true,true
+Olmesartan Medoxomil/HCTZ,false,true
+Olmesartan-Amlodipine-HCTZ,false,false
+Olopatadine HCl,true,true
+Omega 3 Acid Ethyl Esters,true,true
+Omeprazole Delayed Release (DR),false,true
+Omeprazole Magnesium Delayed Release (DR),false,true
+Omeprazole-Sodium Bicarbonate,true,true
+Ondansetron,true,true
+Ondansetron HCl,true,true
+Orphenadrine Citrate ER,false,true
+Oseltamivir,false,true
+Oxaprozin,true,true
+Oxcarbazepine,true,true
+Oxiconazole Nitrate,true,true
+Oxybutynin Chloride,true,true
+Oxybutynin Extended Release (ER),false,true
+PEG 3350-KCl-Na Bicarb-NaCl,false,false
+PEG 3350-KCl-Na Bicarb-NaCl-Na Sulfate,false,false
+PEG-KCl-NaCl-NaSulf-Na Asc-C,false,false
+Paliperidone ER,false,true
+Pantoprazole Sodium,true,true
+Paricalcitol,true,true
+Paroxetine,false,true
+Paroxetine Extended Release (ER),false,true
+Paroxetine Mesylate,true,true
+Pazopanib HCl,true,true
+Penciclovir,true,true
+Penicillamine,true,true
+Penicillin V Potassium,true,true
+Pentoxifylline ER,false,true
+Perindopril Erbumine,true,true
+Permethrin,true,true
+Perphenazine,true,true
+Perphenazine-Amitriptyline,false,true
+Phenelzine Sulfate,true,true
+Phenoxybenzamine HCl,true,true
+Phenytoin,true,true
+Phytonadione,false,false
+Pilocarpine HCl,true,true
+Pimecrolimus,true,true
+Pimozide,true,true
+Pindolol,true,true
+Pioglitazone,false,true
+Pioglitazone HCl-Glimepiride,true,true
+Pioglitazone-Metformin,false,true
+Pirfenidone,true,true
+Piroxicam,true,true
+Pitavastatin Calcium,true,true
+Podofilox,true,true
+Polymyxin B Trimethoprim,false,true
+Posaconazole,true,true
+Potassium Chloride,true,true
+Potassium Chloride ER,false,true
+Potassium Chloride Extended Release (ER),false,true
+Potassium Citrate ER,false,true
+Pramipexole Dihydrochloride,false,false
+Pramipexole Dihydrochloride ER,false,false
+Prasugrel HCl,true,true
+Pravastatin,false,true
+Praziquantel,true,true
+Prazosin HCl,true,true
+Prednisolone,true,true
+Prednisolone Sodium Phosphate,true,true
+Prednisone,true,true
+Prenatal Vitamin W/FE Fumarate-FA,false,false
+Primidone,true,true
+Probenecid,true,true
+Prochlorperazine,true,true
+Prochlorperazine Maleate,true,true
+Progesterone,true,true
+Promethazine HCl,true,true
+Promethazine VC,false,false
+Promethazine-DM,false,true
+Propafenone HCl,true,true
+Propafenone HCl ER,false,true
+Proparacaine HCl,true,true
+Propranolol HCl,true,true
+Propranolol HCl ER,false,true
+Propylthiouracil,true,true
+Protriptyline HCl,true,true
+Prucalopride Succinate,true,true
+Pyridostigmine Bromide,true,true
+Pyrimethamine,true,true
+Quetiapine Fumarate,true,true
+Quetiapine Fumarate ER,false,true
+Quinidine Gluconate ER,false,true
+Quinidine Sulfate,true,true
+Quinine Sulfate,true,true
+Rabeprazole Sodium DR,false,true
+Raloxifene HCl,true,true
+Raltegravir Potassium,true,true
+Ramelteon,true,true
+Ramipril,true,true
+Ranolazine Extended Release (ER),false,true
+Rasagiline Mesylate,true,true
+Repaglinide,true,true
+Ribavirin,true,true
+Rifabutin,true,true
+Rifampin,true,true
+Riluzole,true,true
+Rimantadine HCl,true,true
+Risedronate Sodium,true,true
+Risperidone,true,true
+Ritonavir,true,true
+Rivaroxaban,true,true
+Rivastigmine,true,true
+Rizatriptan Benzoate,true,true
+Roflumilast,true,true
+Ropinirole,false,true
+Ropinirole Extended Release (ER),false,true
+Rosuvastatin,false,true
+Rufinamide,true,true
+Sacubitril-Valsartan,true,true
+Sapropterin Dihydrochloride,true,true
+Saxagliptin HCl,true,true
+Saxagliptin-Metformin ER,false,true
+Scopolamine,true,true
+Selegiline HCl,true,true
+Selenium Sulfide,true,true
+Sertraline,false,true
+Sevelamer Carbonate,true,true
+Sevelamer HCl,true,true
+Sildenafil Citrate,true,true
+Silodosin,true,true
+Silver Sulfadiazine,true,true
+Simvastatin,true,true
+Sirolimus,true,true
+Sirolimus Oral Solution,false,true
+Sitagliptin,true,true
+Sitagliptin Free Base-Metformin HCl,false,true
+Sitagliptin Phosphate,true,false
+Sitagliptin Phosphate-Metformin HCl,false,true
+Sodium Fluoride,false,false
+Sodium Phenylbutyrate,true,true
+Sodium Polystyrene Sulfonate,true,true
+Solifenacin Succinate,true,true
+Sorafenib Tosylate,true,true
+Sotalol HCl,true,true
+Sotalol HCl (AF),false,true
+Spironolactone,true,true
+Spironolactone-HCTZ,false,false
+Sucralfate,true,true
+Sulfacetamide Sodium,true,true
+Sulfacetamide Sodium (Acne),false,true
+Sulfacetamide-Prednisolone,false,false
+Sulfamethoxazole / Trimethoprim,true,true
+Sulfamethoxazole-Trimethoprim,true,true
+Sulfasalazine,true,true
+Sulindac,true,true
+Sumatriptan,true,true
+Sumatriptan Succinate,true,true
+Sumatriptan-Naproxen Sodium,false,true
+Sunitinib Malate,true,true
+Tacrolimus,true,true
+Tadalafil,true,true
+Tadalafil (PAH),false,true
+Tafluprost (PF),true,false
+Tamoxifen Citrate,true,true
+Tamsulosin,false,true
+Tasimelteon,true,true
+Tavaborole,true,true
+Tazarotene,true,true
+Telmisartan,true,true
+Telmisartan/HCTZ,false,true
+Temozolomide,true,true
+Tenofovir Disoproxil Fumarate,true,true
+Terazosin HCl,true,true
+Terbinafine HCl,true,true
+Terbutaline Sulfate,true,true
+Terconazole,true,true
+Teriflunomide,true,true
+Teriparatide,true,true
+Tetrabenazine,true,true
+Tetracycline HCl,true,true
+Theophylline,false,true
+Theophylline ER,false,true
+Thioridazine HCl,true,true
+Thiothixene,true,true
+Tiagabine HCl,true,true
+Ticagrelor,true,true
+Timolol Maleate,true,true
+Timolol Maleate (Once-Daily),false,true
+Timolol Maleate Ocudose,false,true
+Tinidazole,true,true
+Tiopronin,true,true
+Tiopronin DR,false,true
+Tiotropium Bromide Inhalation Powder,false,false
+Tizanidine HCl,true,true
+Tobramycin,true,true
+Tobramycin-Dexamethasone,true,true
+Tofacitinib Citrate,true,true
+Tofacitinib Citrate ER,false,true
+Tolcapone,true,true
+Tolmetin Sodium,true,true
+Tolterodine Tartrate,true,true
+Tolterodine Tartrate ER,false,true
+Tolvaptan,true,true
+Topiramate,true,true
+Topiramate ER,false,true
+Toremifene Citrate,true,true
+Torsemide,true,true
+Trandolapril,true,true
+Trandolapril-Verapamil HCl ER,false,true
+Tranexamic Acid,true,true
+Tranylcypromine Sulfate,true,true
+Travoprost (BAK Free),false,true
+Trazodone,false,true
+Tretinoin,true,true
+Triamcinolone Acetonide,true,true
+Triamterene,true,true
+Triamterene & Hydrochlorothiazide,false,true
+Triamterene-HCTZ,false,true
+Trientine HCl,true,true
+Trifluoperazine HCl,true,true
+Trifluridine,true,true
+Trihexyphenidyl HCl,true,true
+Trimethoprim,true,true
+Trimipramine Maleate,true,true
+Tropicamide,true,true
+Trospium Chloride,true,true
+Trospium Chloride ER,false,true
+Umeclidinium-Vilanterol,false,false
+Ursodiol,true,true
+Valacyclovir,false,true
+Valganciclovir HCl,true,true
+Valproate Sodium,false,true
+Valproic Acid,true,true
+Valsartan,true,true
+Valsartan-Hydrochlorothiazide,true,true
+Vancomycin,false,true
+Vardenafil HCl,true,true
+Vardenafil HCl Orally Disintegrating Tablet,false,true
+Varenicline Tartrate,true,true
+Venlafaxine,false,true
+Venlafaxine HCl ER,false,true
+Verapamil HCl,true,true
+Verapamil HCl ER,false,true
+Verapamil HCl ER/SR,false,true
+Vilazodone HCl,true,true
+Voriconazole,true,true
+Warfarin,false,true
+Zafirlukast,true,true
+Zidovudine,true,true
+Zileuton ER,false,true
+Ziprasidone HCl,true,true
+Zolmitriptan,true,true
+Zonisamide,true,true

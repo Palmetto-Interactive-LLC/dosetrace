@@ -1,0 +1,2371 @@
+medication_name,brand,name,ingredients,ingredient_names
+Abacavir / Lamivudine,Abacavir-Lamivudine,Abacavir Sulfate/Lamivudine,190521|68244,abacavir | lamivudine
+Abacavir / Lamivudine,Epzicom,Abacavir Sulfate/Lamivudine,190521|68244,abacavir | lamivudine
+Abacavir Sulfate,Abacavir,Abacavir Sulfate,190521,abacavir
+Abacavir Sulfate,Ziagen,Abacavir Sulfate,190521,abacavir
+Abiraterone Acetate,Abiraterone Acetate,Abiraterone Acetate,1100072,abiraterone
+Abiraterone Acetate,Zytiga,Abiraterone Acetate,1100072,abiraterone
+Acamprosate Calcium,Acamprosate Calcium,Acamprosate Calcium,82819,acamprosate
+Acarbose,Acarbose,Acarbose,16681,acarbose
+Acebutolol HCl,Acebutolol HCl,Acebutolol HCl,149,acebutolol
+Acetazolamide,Acetazolamide,Acetazolamide,167,acetazolamide
+Acetazolamide,Acetazolamide ER,Acetazolamide,167,acetazolamide
+Acetazolamide ER,Acetazolamide,Acetazolamide,167,acetazolamide
+Acetazolamide ER,Acetazolamide ER,Acetazolamide,167,acetazolamide
+Acetic Acid,Acetic Acid*,Acetic Acid,168,acetic acid
+Acitretin,Acitretin,Acitretin,16818,acitretin
+Acyclovir,Acyclovir Sodium,Acyclovir Sodium,281,acyclovir
+Acyclovir,Acyclovir*,Acyclovir,281,acyclovir
+Acyclovir,Zovirax*,Acyclovir,281,acyclovir
+Adalimumab-aacf,Adalimumab-Aacf(Cf) Pen (2 Pk),Adalimumab-Aacf,327361,adalimumab
+Adalimumab-aacf,Adalimumab-Aaty(Cf) Autoinj(2),Adalimumab-Aaty,327361,adalimumab
+Adalimumab-aacf,Adalimumab-Adaz(Cf),Adalimumab-Adaz,327361,adalimumab
+Adalimumab-aacf,Adalimumab-Adaz(Cf) Pen,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-aacf,Adalimumab-Adbm(Cf),Adalimumab-Adbm,327361,adalimumab
+Adalimumab-aacf,Adalimumab-Adbm(Cf) Pen,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-aacf,Adalimumab-Adbm(Cf)pen,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-aacf,Adalimumab-Fkjp(Cf),Adalimumab-Fkjp,327361,adalimumab
+Adalimumab-aacf,Adalimumab-Fkjp(Cf) Pen,Adalimumab-Fkjp,327361,adalimumab
+Adalimumab-aacf,Adalimumab-Ryvk(Cf) Autoinject,Adalimumab-Ryvk,327361,adalimumab
+Adalimumab-aacf,Amjevita(Cf),Adalimumab-Atto,327361,adalimumab
+Adalimumab-aacf,Amjevita(Cf) Autoinjector,Adalimumab-Atto,327361,adalimumab
+Adalimumab-aacf,Cyltezo(Cf),Adalimumab-Adbm,327361,adalimumab
+Adalimumab-aacf,Cyltezo(Cf) Pen,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-aacf,Cyltezo(Cf) Pen Crohn'S-Uc-Hs,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-aacf,Cyltezo(Cf) Pen Psoriasis-Uv,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-aacf,Hadlima,Adalimumab-Bwwd,327361,adalimumab
+Adalimumab-aacf,Hadlima Pushtouch,Adalimumab-Bwwd,327361,adalimumab
+Adalimumab-aacf,Hadlima(Cf),Adalimumab-Bwwd,327361,adalimumab
+Adalimumab-aacf,Hadlima(Cf) Pushtouch,Adalimumab-Bwwd,327361,adalimumab
+Adalimumab-aacf,Hulio(Cf),Adalimumab-Fkjp,327361,adalimumab
+Adalimumab-aacf,Hulio(Cf) Pen,Adalimumab-Fkjp,327361,adalimumab
+Adalimumab-aacf,Humira,Adalimumab,327361,adalimumab
+Adalimumab-aacf,Humira Pen,Adalimumab,327361,adalimumab
+Adalimumab-aacf,Humira(Cf),Adalimumab,327361,adalimumab
+Adalimumab-aacf,Humira(Cf) Pen,Adalimumab,327361,adalimumab
+Adalimumab-aacf,Humira(Cf) Pen Crohn'S-Uc-Hs,Adalimumab,327361,adalimumab
+Adalimumab-aacf,Humira(Cf) Pen Psor-Uv-Adol Hs,Adalimumab,327361,adalimumab
+Adalimumab-aacf,Hyrimoz Pen,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-aacf,Hyrimoz(Cf),Adalimumab-Adaz,327361,adalimumab
+Adalimumab-aacf,Hyrimoz(Cf) Pen,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-aacf,Hyrimoz(Cf) Pen Crohn-Uc Start,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-aacf,Hyrimoz(Cf) Pen Psoriasis,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-aacf,Idacio(Cf) (2 Pack),Adalimumab-Aacf,327361,adalimumab
+Adalimumab-aacf,Idacio(Cf) Pen (2 Pack),Adalimumab-Aacf,327361,adalimumab
+Adalimumab-aacf,Simlandi(Cf) Autoinjector,Adalimumab-Ryvk,327361,adalimumab
+Adalimumab-aacf,Yuflyma(Cf) (2 Pack),Adalimumab-Aaty,327361,adalimumab
+Adalimumab-aacf,Yuflyma(Cf) Ai Crohn'S-Uc-Hs,Adalimumab-Aaty,327361,adalimumab
+Adalimumab-aacf,Yuflyma(Cf) Autoinject (2 Pck),Adalimumab-Aaty,327361,adalimumab
+Adalimumab-aacf,Yuflyma(Cf) Autoinjector,Adalimumab-Aaty,327361,adalimumab
+Adalimumab-aacf,Yusimry(Cf) Pen,Adalimumab-Aqvh,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Aacf(Cf) Pen (2 Pk),Adalimumab-Aacf,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Aaty(Cf) Autoinj(2),Adalimumab-Aaty,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Adaz(Cf),Adalimumab-Adaz,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Adaz(Cf) Pen,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Adbm(Cf),Adalimumab-Adbm,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Adbm(Cf) Pen,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Adbm(Cf)pen,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Fkjp(Cf),Adalimumab-Fkjp,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Fkjp(Cf) Pen,Adalimumab-Fkjp,327361,adalimumab
+Adalimumab-fkjp,Adalimumab-Ryvk(Cf) Autoinject,Adalimumab-Ryvk,327361,adalimumab
+Adalimumab-fkjp,Amjevita(Cf),Adalimumab-Atto,327361,adalimumab
+Adalimumab-fkjp,Amjevita(Cf) Autoinjector,Adalimumab-Atto,327361,adalimumab
+Adalimumab-fkjp,Cyltezo(Cf),Adalimumab-Adbm,327361,adalimumab
+Adalimumab-fkjp,Cyltezo(Cf) Pen,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-fkjp,Cyltezo(Cf) Pen Crohn'S-Uc-Hs,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-fkjp,Cyltezo(Cf) Pen Psoriasis-Uv,Adalimumab-Adbm,327361,adalimumab
+Adalimumab-fkjp,Hadlima,Adalimumab-Bwwd,327361,adalimumab
+Adalimumab-fkjp,Hadlima Pushtouch,Adalimumab-Bwwd,327361,adalimumab
+Adalimumab-fkjp,Hadlima(Cf),Adalimumab-Bwwd,327361,adalimumab
+Adalimumab-fkjp,Hadlima(Cf) Pushtouch,Adalimumab-Bwwd,327361,adalimumab
+Adalimumab-fkjp,Hulio(Cf),Adalimumab-Fkjp,327361,adalimumab
+Adalimumab-fkjp,Hulio(Cf) Pen,Adalimumab-Fkjp,327361,adalimumab
+Adalimumab-fkjp,Humira,Adalimumab,327361,adalimumab
+Adalimumab-fkjp,Humira Pen,Adalimumab,327361,adalimumab
+Adalimumab-fkjp,Humira(Cf),Adalimumab,327361,adalimumab
+Adalimumab-fkjp,Humira(Cf) Pen,Adalimumab,327361,adalimumab
+Adalimumab-fkjp,Humira(Cf) Pen Crohn'S-Uc-Hs,Adalimumab,327361,adalimumab
+Adalimumab-fkjp,Humira(Cf) Pen Psor-Uv-Adol Hs,Adalimumab,327361,adalimumab
+Adalimumab-fkjp,Hyrimoz Pen,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-fkjp,Hyrimoz(Cf),Adalimumab-Adaz,327361,adalimumab
+Adalimumab-fkjp,Hyrimoz(Cf) Pen,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-fkjp,Hyrimoz(Cf) Pen Crohn-Uc Start,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-fkjp,Hyrimoz(Cf) Pen Psoriasis,Adalimumab-Adaz,327361,adalimumab
+Adalimumab-fkjp,Idacio(Cf) (2 Pack),Adalimumab-Aacf,327361,adalimumab
+Adalimumab-fkjp,Idacio(Cf) Pen (2 Pack),Adalimumab-Aacf,327361,adalimumab
+Adalimumab-fkjp,Simlandi(Cf) Autoinjector,Adalimumab-Ryvk,327361,adalimumab
+Adalimumab-fkjp,Yuflyma(Cf) (2 Pack),Adalimumab-Aaty,327361,adalimumab
+Adalimumab-fkjp,Yuflyma(Cf) Ai Crohn'S-Uc-Hs,Adalimumab-Aaty,327361,adalimumab
+Adalimumab-fkjp,Yuflyma(Cf) Autoinject (2 Pck),Adalimumab-Aaty,327361,adalimumab
+Adalimumab-fkjp,Yuflyma(Cf) Autoinjector,Adalimumab-Aaty,327361,adalimumab
+Adalimumab-fkjp,Yusimry(Cf) Pen,Adalimumab-Aqvh,327361,adalimumab
+Adapalene,Adapalene,Adapalene,60223,adapalene
+Adapalene,Differin,Adapalene,60223,adapalene
+Adapalene-Benzoyl Peroxide,Adapalene-Benzoyl Peroxide,Adapalene/Benzoyl Peroxide,1418|60223,benzoyl peroxide | adapalene
+Adapalene-Benzoyl Peroxide,Epiduo Forte,Adapalene/Benzoyl Peroxide,1418|60223,benzoyl peroxide | adapalene
+Adefovir Dipivoxil,Adefovir Dipivoxil,Adefovir Dipivoxil,16521,adefovir
+Albendazole,Albendazole,Albendazole,430,albendazole
+Albuterol HFA,Albuterol Sulfate HFA,Albuterol Sulfate,435,albuterol
+Albuterol HFA,Albuterol Sulfate*,Albuterol Sulfate,435,albuterol
+Albuterol HFA,Proair Digihaler,Albuterol Sulfate,435,albuterol
+Albuterol HFA,Proair HFA,Albuterol Sulfate,435,albuterol
+Albuterol HFA,Proair Respiclick,Albuterol Sulfate,435,albuterol
+Albuterol HFA,Proventil HFA,Albuterol Sulfate,435,albuterol
+Albuterol HFA,Ventolin HFA,Albuterol Sulfate,435,albuterol
+Albuterol Sulfate,Albuterol Sulfate HFA,Albuterol Sulfate,435,albuterol
+Albuterol Sulfate,Albuterol Sulfate*,Albuterol Sulfate,435,albuterol
+Albuterol Sulfate,Proair Digihaler,Albuterol Sulfate,435,albuterol
+Albuterol Sulfate,Proair HFA,Albuterol Sulfate,435,albuterol
+Albuterol Sulfate,Proair Respiclick,Albuterol Sulfate,435,albuterol
+Albuterol Sulfate,Proventil HFA,Albuterol Sulfate,435,albuterol
+Albuterol Sulfate,Ventolin HFA,Albuterol Sulfate,435,albuterol
+Alclometasone Dipropionate,Alclometasone Dipropionate,Alclometasone Dipropionate,108088,alclometasone
+Alendronate Sodium,Alendronate Sodium,Alendronate Sodium,46041,alendronate
+Alendronate Sodium,Binosto,Alendronate Sodium,46041,alendronate
+Alendronate Sodium,Fosamax,Alendronate Sodium,46041,alendronate
+Alfuzosin HCl ER,Alfuzosin HCl ER,Alfuzosin HCl,17300,alfuzosin
+Alfuzosin HCl ER,Uroxatral,Alfuzosin HCl,17300,alfuzosin
+Aliskiren Fumarate,Aliskiren,Aliskiren Hemifumarate,325646,aliskiren
+Aliskiren Fumarate,Tekturna,Aliskiren Hemifumarate,325646,aliskiren
+Allopurinol,Allopurinol,Allopurinol,519,allopurinol
+Almotriptan Malate,Almotriptan Malate,Almotriptan Malate,279645,almotriptan
+Alosetron HCl,Alosetron HCl,Alosetron HCl,85248,alosetron
+Alosetron HCl,Lotronex,Alosetron HCl,85248,alosetron
+Amantadine HCl,Amantadine,Amantadine HCl,620,amantadine
+Amantadine HCl,Gocovri,Amantadine HCl,620,amantadine
+Amantadine HCl,Osmolex ER,Amantadine HCl,620,amantadine
+Amiloride HCl,Amiloride HCl,Amiloride HCl,644,amiloride
+Amiloride-Hydrochlorothiazide,Amiloride-Hydrochlorothiazide,Amiloride/Hydrochlorothiazide,5487|644,hydrochlorothiazide | amiloride
+Aminocaproic Acid,Aminocaproic Acid*,Aminocaproic Acid,99,6-aminocaproic acid
+Amiodarone HCl,Amiodarone HCl*,Amiodarone HCl,703,amiodarone
+Amiodarone HCl,Pacerone,Amiodarone HCl,703,amiodarone
+Amitriptyline,Amitriptyline HCl,Amitriptyline HCl,704,amitriptyline
+Amlodipine,Amlodipine Besylate,Amlodipine Besylate,17767,amlodipine
+Amlodipine,Katerzia,Amlodipine Benzoate,17767,amlodipine
+Amlodipine,Norliqva,Amlodipine Besylate,17767,amlodipine
+Amlodipine,Norvasc,Amlodipine Besylate,17767,amlodipine
+Amlodipine Besylate-Benazepril HCl,Amlodipine Besylate-Benazepril,Amlodipine Besylate/Benazepril,17767|18867,amlodipine | benazepril
+Amlodipine Besylate-Benazepril HCl,Lotrel,Amlodipine Besylate/Benazepril,17767|18867,amlodipine | benazepril
+Amlodipine Besylate-Valsartan,Amlodipine-Valsartan,Amlodipine Besylate/Valsartan,17767|69749,amlodipine | valsartan
+Amlodipine Besylate-Valsartan,Exforge,Amlodipine Besylate/Valsartan,17767|69749,amlodipine | valsartan
+Amlodipine-Atorvastatin,Amlodipine-Atorvastatin,Amlodipine/Atorvastatin,17767|83367,amlodipine | atorvastatin
+Amlodipine-Atorvastatin,Caduet,Amlodipine/Atorvastatin,17767|83367,amlodipine | atorvastatin
+Amlodipine-Olmesartan,Amlodipine-Olmesartan,Amlodipine Bes/Olmesartan Med,17767|321064,amlodipine | olmesartan
+Amlodipine-Olmesartan,Azor,Amlodipine Bes/Olmesartan Med,17767|321064,amlodipine | olmesartan
+Amlodipine-Valsartan-HCTZ,Amlodipine-Valsartan-HCTZ,Amlodipine/Valsartan/HCThiazid,17767|5487|69749,amlodipine | hydrochlorothiazide | valsartan
+Amlodipine-Valsartan-HCTZ,Exforge HCT,Amlodipine/Valsartan/HCThiazid,17767|5487|69749,amlodipine | hydrochlorothiazide | valsartan
+Ammonium Lactate,Ammonium Lactate,Ammonium Lactate,114202,lactate
+Amoxapine,Amoxapine,Amoxapine,722,amoxapine
+Amoxicillin (Trihydrate),Amoxicillin,Amoxicillin,723,amoxicillin
+Amoxicillin-Pot Clavulanate,Amoxicillin-Clavulanate Pot ER,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin
+Amoxicillin-Pot Clavulanate,Amoxicillin-Clavulanate Potass,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin
+Amoxicillin-Pot Clavulanate,Augmentin,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin
+Amoxicillin-Pot Clavulanate ER,Amoxicillin-Clavulanate Pot ER,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin
+Amoxicillin-Pot Clavulanate ER,Amoxicillin-Clavulanate Potass,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin
+Amoxicillin-Pot Clavulanate ER,Augmentin,Amoxicillin/Potassium Clav,48203|723,clavulanate | amoxicillin
+Ampicillin,Ampicillin Sodium*,Ampicillin Sodium,733,ampicillin
+Ampicillin,Ampicillin Trihydrate,Ampicillin Trihydrate,733,ampicillin
+Anagrelide HCl,Agrylin,Anagrelide HCl,596724,anagrelide
+Anagrelide HCl,Anagrelide HCl,Anagrelide HCl,596724,anagrelide
+Anastrozole,Anastrozole,Anastrozole,84857,anastrozole
+Anastrozole,Arimidex,Anastrozole,84857,anastrozole
+Apraclonidine HCl,Apraclonidine HCl,Apraclonidine HCl,14845,apraclonidine
+Apraclonidine HCl,Iopidine,Apraclonidine HCl,14845,apraclonidine
+Aprepitant,Aprepitant,Aprepitant,358255,aprepitant
+Aprepitant,Cinvanti,Aprepitant,358255,aprepitant
+Aprepitant,Emend,Aprepitant,358255,aprepitant
+Arformoterol Tartrate,Arformoterol Tartrate,Arformoterol Tartrate,304962,arformoterol
+Arformoterol Tartrate,Brovana,Arformoterol Tartrate,304962,arformoterol
+Aripiprazole,Abilify,Aripiprazole,89013,aripiprazole
+Aripiprazole,Abilify Asimtufii,Aripiprazole,89013,aripiprazole
+Aripiprazole,Abilify Maintena,Aripiprazole,89013,aripiprazole
+Aripiprazole,Abilify Mycite,Aripiprazole,89013,aripiprazole
+Aripiprazole,Aripiprazole,Aripiprazole,89013,aripiprazole
+Aripiprazole,Aripiprazole ODT,Aripiprazole,89013,aripiprazole
+Asenapine Maleate,Asenapine Maleate,Asenapine Maleate,784649,asenapine
+Asenapine Maleate,Saphris,Asenapine Maleate,784649,asenapine
+Asenapine Maleate,Secuado,Asenapine,784649,asenapine
+Aspirin-Dipyridamole ER,Aspirin-Dipyridamole ER,Aspirin/Dipyridamole,1191|3521,aspirin | dipyridamole
+Atazanavir Sulfate,Atazanavir Sulfate,Atazanavir Sulfate,343047,atazanavir
+Atazanavir Sulfate,Reyataz,Atazanavir Sulfate,343047,atazanavir
+Atenolol,Atenolol,Atenolol,1202,atenolol
+Atenolol,Tenormin,Atenolol,1202,atenolol
+Atenolol-Chlorthalidone,Atenolol-Chlorthalidone,Atenolol/Chlorthalidone,1202|2409,atenolol | chlorthalidone
+Atenolol-Chlorthalidone,Tenoretic 50,Atenolol/Chlorthalidone,1202|2409,atenolol | chlorthalidone
+Atomoxetine HCl,Atomoxetine HCl,Atomoxetine HCl,38400,atomoxetine
+Atomoxetine HCl,Strattera,Atomoxetine HCl,38400,atomoxetine
+Atorvastatin,Atorvaliq,Atorvastatin Calcium,83367,atorvastatin
+Atorvastatin,Atorvastatin Calcium,Atorvastatin Calcium,83367,atorvastatin
+Atorvastatin,Lipitor,Atorvastatin Calcium,83367,atorvastatin
+Atovaquone,Atovaquone,Atovaquone,60212,atovaquone
+Atovaquone,Mepron,Atovaquone,60212,atovaquone
+Atovaquone-Proguanil HCl,Atovaquone-Proguanil HCl,Atovaquone/Proguanil HCl,2382|60212,proguanil | atovaquone
+Atovaquone-Proguanil HCl,Malarone,Atovaquone/Proguanil HCl,2382|60212,proguanil | atovaquone
+Atropine Sulfate,Atropine Sulfate*,Atropine Sulfate,1223,atropine
+Azathioprine,Azasan,Azathioprine,1256,azathioprine
+Azathioprine,Azathioprine,Azathioprine,1256,azathioprine
+Azathioprine,Azathioprine Sodium,Azathioprine Sodium,1256,azathioprine
+Azathioprine,Imuran,Azathioprine,1256,azathioprine
+Azelaic Acid,Azelaic Acid,Azelaic Acid,618278,azelate
+Azelaic Acid,Azelex,Azelaic Acid,618278,azelate
+Azelaic Acid,Finacea,Azelaic Acid,618278,azelate
+Azelastine HCl,Azelastine HCl*,Azelastine HCl,18603,azelastine
+Azelastine-Fluticasone,Azelastine-Fluticasone,Azelastine/Fluticasone,18603|41126,azelastine | fluticasone
+Azelastine-Fluticasone,Dymista,Azelastine/Fluticasone,18603|41126,azelastine | fluticasone
+Azithromycin,Azasite,Azithromycin,18631,azithromycin
+Azithromycin,Azithromycin*,Azithromycin,18631,azithromycin
+Azithromycin,Zithromax*,Azithromycin,18631,azithromycin
+Bacitracin,Bacitracin*,Bacitracin,1291,bacitracin
+Bacitracin-Polymyxin B,Ak-Poly-Bac,Bacitracin/Polymyxin B Sulfate,1291|8536,bacitracin | polymyxin B
+Bacitracin-Polymyxin B,Bacitracin-Polymyxin,Bacitracin/Polymyxin B Sulfate,1291|8536,bacitracin | polymyxin B
+Bacitracin-Polymyxin B,Polycin,Bacitracin/Polymyxin B Sulfate,1291|8536,bacitracin | polymyxin B
+Baclofen,Baclofen*,Baclofen,1292,baclofen
+Baclofen,Fleqsuvy,Baclofen,1292,baclofen
+Baclofen,Gablofen,Baclofen,1292,baclofen
+Baclofen,Lioresal Intrathecal,Baclofen,1292,baclofen
+Baclofen,Lyvispah,Baclofen,1292,baclofen
+Baclofen,Ozobax Ds,Baclofen,1292,baclofen
+Balsalazide Disodium,Balsalazide Disodium,Balsalazide Disodium,18747,balsalazide
+Balsalazide Disodium,Colazal,Balsalazide Disodium,18747,balsalazide
+Benazepril HCl,Benazepril HCl,Benazepril HCl,18867,benazepril
+Benazepril-Hydrochlorothiazide,Benazepril-Hydrochlorothiazide,Benazepril/Hydrochlorothiazide,18867|5487,benazepril | hydrochlorothiazide
+Benazepril-Hydrochlorothiazide,Lotensin HCT,Benazepril/Hydrochlorothiazide,18867|5487,benazepril | hydrochlorothiazide
+Benzonatate,Benzonatate,Benzonatate,18993,benzonatate
+Benztropine Mesylate,Benztropine Mesylate*,Benztropine Mesylate,1424,benztropine
+Bepotastine Besilate,Bepotastine Besilate,Bepotastine Besilate,863035,bepotastine
+Bepotastine Besilate,Bepreve,Bepotastine Besilate,863035,bepotastine
+Betamethasone Dipropionate,Betamethasone Diprop Augmented,Betamethasone Dipropionate,1514,betamethasone
+Betamethasone Dipropionate,Betamethasone Dipropionate,Betamethasone Dipropionate,1514,betamethasone
+Betamethasone Dipropionate,Betamethasone Valerate,Betamethasone Valerate,1514,betamethasone
+Betamethasone Dipropionate Augmented,Betamethasone Diprop Augmented,Betamethasone Dipropionate,1514,betamethasone
+Betamethasone Dipropionate Augmented,Betamethasone Dipropionate,Betamethasone Dipropionate,1514,betamethasone
+Betamethasone Dipropionate Augmented,Betamethasone Valerate,Betamethasone Valerate,1514,betamethasone
+Betamethasone Valerate,Betamethasone Diprop Augmented,Betamethasone Dipropionate,1514,betamethasone
+Betamethasone Valerate,Betamethasone Dipropionate,Betamethasone Dipropionate,1514,betamethasone
+Betamethasone Valerate,Betamethasone Valerate,Betamethasone Valerate,1514,betamethasone
+Betaxolol HCl,Betaxolol HCl*,Betaxolol HCl,1520,betaxolol
+Betaxolol HCl,Betoptic S,Betaxolol HCl,1520,betaxolol
+Bethanechol Chloride,Bethanechol Chloride,Bethanechol Chloride,19257,bethanechol
+Bexarotene,Bexarotene*,Bexarotene,233272,bexarotene
+Bexarotene,Targretin*,Bexarotene,233272,bexarotene
+Bicalutamide,Bicalutamide,Bicalutamide,83008,bicalutamide
+Bicalutamide,Casodex,Bicalutamide,83008,bicalutamide
+Bimatoprost,Bimatoprost*,Bimatoprost,283810,bimatoprost
+Bimatoprost,Durysta,Bimatoprost,283810,bimatoprost
+Bimatoprost,Lumigan,Bimatoprost,283810,bimatoprost
+Bisoprolol Fumarate,Bisoprolol Fumarate,Bisoprolol Fumarate,19484,bisoprolol
+Bisoprolol-Hydrochlorothiazide,Bisoprolol-Hydrochlorothiazide,Bisoprolol/Hydrochlorothiazide,19484|5487,bisoprolol | hydrochlorothiazide
+Bisoprolol-Hydrochlorothiazide,Ziac,Bisoprolol/Hydrochlorothiazide,19484|5487,bisoprolol | hydrochlorothiazide
+Bosutinib,Bosulif,Bosutinib,1307619,bosutinib
+Brimonidine Tartrate,Alphagan P,Brimonidine Tartrate,134615,brimonidine
+Brimonidine Tartrate,Brimonidine Tartrate*,Brimonidine Tartrate,134615,brimonidine
+Brimonidine Tartrate,Mirvaso,Brimonidine Tartrate,134615,brimonidine
+Brimonidine Tartrate-Timolol,Brimonidine Tartrate-Timolol,Brimonidine Tartrate/Timolol,10600|134615,timolol | brimonidine
+Brimonidine Tartrate-Timolol,Combigan,Brimonidine Tartrate/Timolol,10600|134615,timolol | brimonidine
+Brinzolamide,Azopt,Brinzolamide,194881,brinzolamide
+Brinzolamide,Brinzolamide,Brinzolamide,194881,brinzolamide
+Bromfenac Sodium (Once-Daily),Bromfenac Sodium,Bromfenac Sodium,19737,bromfenac
+Bromfenac Sodium (Once-Daily),Bromsite,Bromfenac Sodium,19737,bromfenac
+Bromfenac Sodium (Once-Daily),Prolensa,Bromfenac Sodium,19737,bromfenac
+Bromfenac Sodium (Ophth),Bromfenac Sodium,Bromfenac Sodium,19737,bromfenac
+Bromfenac Sodium (Ophth),Bromsite,Bromfenac Sodium,19737,bromfenac
+Bromfenac Sodium (Ophth),Prolensa,Bromfenac Sodium,19737,bromfenac
+Bromocriptine Mesylate,Bromocriptine Mesylate,Bromocriptine Mesylate,1760,bromocriptine
+Bromocriptine Mesylate,Cycloset,Bromocriptine Mesylate,1760,bromocriptine
+Budesonide,Budesonide Dr,Budesonide,19831,budesonide
+Budesonide,Budesonide EC,Budesonide,19831,budesonide
+Budesonide,Budesonide ER,Budesonide,19831,budesonide
+Budesonide,Budesonide*,Budesonide,19831,budesonide
+Budesonide,Eohilia,Budesonide,19831,budesonide
+Budesonide,Pulmicort,Budesonide,19831,budesonide
+Budesonide,Pulmicort Flexhaler,Budesonide,19831,budesonide
+Budesonide,Tarpeyo,Budesonide,19831,budesonide
+Budesonide,Uceris*,Budesonide,19831,budesonide
+Budesonide DR,Budesonide Dr,Budesonide,19831,budesonide
+Budesonide DR,Budesonide EC,Budesonide,19831,budesonide
+Budesonide DR,Budesonide ER,Budesonide,19831,budesonide
+Budesonide DR,Budesonide*,Budesonide,19831,budesonide
+Budesonide DR,Eohilia,Budesonide,19831,budesonide
+Budesonide DR,Pulmicort,Budesonide,19831,budesonide
+Budesonide DR,Pulmicort Flexhaler,Budesonide,19831,budesonide
+Budesonide DR,Tarpeyo,Budesonide,19831,budesonide
+Budesonide DR,Uceris*,Budesonide,19831,budesonide
+Budesonide-Formoterol Fumarate,Breyna,Budesonide/Formoterol Fumarate,19831|25255,budesonide | formoterol
+Budesonide-Formoterol Fumarate,Budesonide-Formoterol Fumarate,Budesonide/Formoterol Fumarate,19831|25255,budesonide | formoterol
+Budesonide-Formoterol Fumarate,Symbicort,Budesonide/Formoterol Fumarate,19831|25255,budesonide | formoterol
+Bumetanide,Bumetanide*,Bumetanide,1808,bumetanide
+Bupropion HCl,Aplenzin,Bupropion HBr,42347,bupropion
+Bupropion HCl,Bupropion HCl,Bupropion HCl,42347,bupropion
+Bupropion HCl,Bupropion HCl SR,Bupropion HCl,42347,bupropion
+Bupropion HCl,Bupropion XL,Bupropion HCl,42347,bupropion
+Bupropion HCl,Forfivo XL,Bupropion HCl,42347,bupropion
+Bupropion HCl,Wellbutrin SR,Bupropion HCl,42347,bupropion
+Bupropion HCl,Wellbutrin XL,Bupropion HCl,42347,bupropion
+Bupropion HCl ER,Aplenzin,Bupropion HBr,42347,bupropion
+Bupropion HCl ER,Bupropion HCl,Bupropion HCl,42347,bupropion
+Bupropion HCl ER,Bupropion HCl SR,Bupropion HCl,42347,bupropion
+Bupropion HCl ER,Bupropion XL,Bupropion HCl,42347,bupropion
+Bupropion HCl ER,Forfivo XL,Bupropion HCl,42347,bupropion
+Bupropion HCl ER,Wellbutrin SR,Bupropion HCl,42347,bupropion
+Bupropion HCl ER,Wellbutrin XL,Bupropion HCl,42347,bupropion
+Bupropion SR,Aplenzin,Bupropion HBr,42347,bupropion
+Bupropion SR,Bupropion HCl,Bupropion HCl,42347,bupropion
+Bupropion SR,Bupropion HCl SR,Bupropion HCl,42347,bupropion
+Bupropion SR,Bupropion XL,Bupropion HCl,42347,bupropion
+Bupropion SR,Forfivo XL,Bupropion HCl,42347,bupropion
+Bupropion SR,Wellbutrin SR,Bupropion HCl,42347,bupropion
+Bupropion SR,Wellbutrin XL,Bupropion HCl,42347,bupropion
+Bupropion XL,Aplenzin,Bupropion HBr,42347,bupropion
+Bupropion XL,Bupropion HCl,Bupropion HCl,42347,bupropion
+Bupropion XL,Bupropion HCl SR,Bupropion HCl,42347,bupropion
+Bupropion XL,Bupropion XL,Bupropion HCl,42347,bupropion
+Bupropion XL,Forfivo XL,Bupropion HCl,42347,bupropion
+Bupropion XL,Wellbutrin SR,Bupropion HCl,42347,bupropion
+Bupropion XL,Wellbutrin XL,Bupropion HCl,42347,bupropion
+Buspirone HCl,Buspirone HCl,Buspirone HCl,1827,buspirone
+Cabergoline,Cabergoline,Cabergoline,47579,cabergoline
+Calcipotriene,Calcipotriene,Calcipotriene,29365,calcipotriene
+Calcipotriene,Sorilux,Calcipotriene,29365,calcipotriene
+Calcipotriene-Betameth Diprop,Calcipotriene-Betamethasone,Calcipotriene/Betamethasone,1514|29365,betamethasone | calcipotriene
+Calcipotriene-Betameth Diprop,Enstilar,Calcipotriene/Betamethasone,1514|29365,betamethasone | calcipotriene
+Calcipotriene-Betameth Diprop,Taclonex,Calcipotriene/Betamethasone,1514|29365,betamethasone | calcipotriene
+Calcitonin (Salmon),Calcitonin-Salmon*,"Calcitonin,Salmon,Synthetic",36118,salmon calcitonin
+Calcitonin (Salmon),Miacalcin,"Calcitonin,Salmon,Synthetic",36118,salmon calcitonin
+Calcitriol,Calcitriol*,Calcitriol,1894,calcitriol
+Calcitriol,Rocaltrol,Calcitriol,1894,calcitriol
+Calcitriol,Vectical,Calcitriol,1894,calcitriol
+Calcium Acetate,Calcium Acetate,Calcium Acetate,214342,calcium acetate
+Calcium Acetate (Phos Binder),Calcium Acetate,Calcium Acetate,214342,calcium acetate
+Candesartan Cilexetil,Atacand,Candesartan Cilexetil,214354,candesartan
+Candesartan Cilexetil,Candesartan Cilexetil,Candesartan Cilexetil,214354,candesartan
+Candesartan Cilexetil-HCTZ,Atacand HCT,Candesartan/Hydrochlorothiazid,214354|5487,candesartan | hydrochlorothiazide
+Candesartan Cilexetil-HCTZ,Candesartan-Hydrochlorothiazid,Candesartan/Hydrochlorothiazid,214354|5487,candesartan | hydrochlorothiazide
+Capecitabine,Capecitabine,Capecitabine,194000,capecitabine
+Captopril,Captopril,Captopril,1998,captopril
+Captopril-Hydrochlorothiazide,Captopril-Hydrochlorothiazide,Captopril/Hydrochlorothiazide,1998|5487,captopril | hydrochlorothiazide
+Carbamazepine,Carbamazepine,Carbamazepine,2002,carbamazepine
+Carbamazepine,Carbamazepine ER,Carbamazepine,2002,carbamazepine
+Carbamazepine,Carbatrol,Carbamazepine,2002,carbamazepine
+Carbamazepine,Epitol,Carbamazepine,2002,carbamazepine
+Carbamazepine,Equetro,Carbamazepine,2002,carbamazepine
+Carbamazepine,Tegretol,Carbamazepine,2002,carbamazepine
+Carbamazepine,Tegretol XR,Carbamazepine,2002,carbamazepine
+Carbamazepine ER,Carbamazepine,Carbamazepine,2002,carbamazepine
+Carbamazepine ER,Carbamazepine ER,Carbamazepine,2002,carbamazepine
+Carbamazepine ER,Carbatrol,Carbamazepine,2002,carbamazepine
+Carbamazepine ER,Epitol,Carbamazepine,2002,carbamazepine
+Carbamazepine ER,Equetro,Carbamazepine,2002,carbamazepine
+Carbamazepine ER,Tegretol,Carbamazepine,2002,carbamazepine
+Carbamazepine ER,Tegretol XR,Carbamazepine,2002,carbamazepine
+Carbidopa,Carbidopa,Carbidopa,2019,carbidopa
+Carbidopa & Levodopa ER,Carbidopa-Levodopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa & Levodopa ER,Carbidopa-Levodopa ER,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa & Levodopa ER,Crexont,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa & Levodopa ER,Dhivy,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa & Levodopa ER,Duopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa & Levodopa ER,Rytary,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa & Levodopa ER,Sinemet,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa,Carbidopa-Levodopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa,Carbidopa-Levodopa ER,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa,Crexont,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa,Dhivy,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa,Duopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa,Rytary,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa,Sinemet,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa ER,Carbidopa-Levodopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa ER,Carbidopa-Levodopa ER,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa ER,Crexont,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa ER,Dhivy,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa ER,Duopa,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa ER,Rytary,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa ER,Sinemet,Carbidopa/Levodopa,2019|6375,carbidopa | levodopa
+Carbidopa-Levodopa-Entacapone,Carbidopa-Levodopa-Entacapone,Carbidopa/Levodopa/Entacapone,2019|60307|6375,carbidopa | entacapone | levodopa
+Carbidopa-Levodopa-Entacapone,Stalevo 100,Carbidopa/Levodopa/Entacapone,2019|60307|6375,carbidopa | entacapone | levodopa
+Carbidopa-Levodopa-Entacapone,Stalevo 150,Carbidopa/Levodopa/Entacapone,2019|60307|6375,carbidopa | entacapone | levodopa
+Carbidopa-Levodopa-Entacapone,Stalevo 200,Carbidopa/Levodopa/Entacapone,2019|60307|6375,carbidopa | entacapone | levodopa
+Carbinoxamine Maleate,Carbinoxamine Maleate,Carbinoxamine Maleate,20220,carbinoxamine
+Carbinoxamine Maleate,Ryvent,Carbinoxamine Maleate,20220,carbinoxamine
+CaroSpir (Spironolactone),Aldactone,Spironolactone,9997,spironolactone
+CaroSpir (Spironolactone),Carospir,Spironolactone,9997,spironolactone
+CaroSpir (Spironolactone),Spironolactone,Spironolactone,9997,spironolactone
+Carteolol HCl,Carteolol HCl,Carteolol HCl,2116,carteolol
+Carvedilol,Carvedilol,Carvedilol,20352,carvedilol
+Carvedilol,Carvedilol ER,Carvedilol Phosphate,20352,carvedilol
+Carvedilol,Coreg,Carvedilol,20352,carvedilol
+Carvedilol,Coreg Cr,Carvedilol Phosphate,20352,carvedilol
+Carvedilol Phosphate ER,Carvedilol,Carvedilol,20352,carvedilol
+Carvedilol Phosphate ER,Carvedilol ER,Carvedilol Phosphate,20352,carvedilol
+Carvedilol Phosphate ER,Coreg,Carvedilol,20352,carvedilol
+Carvedilol Phosphate ER,Coreg Cr,Carvedilol Phosphate,20352,carvedilol
+Cefaclor,Cefaclor,Cefaclor,2176,cefaclor
+Cefaclor,Cefaclor ER,Cefaclor,2176,cefaclor
+Cefaclor ER,Cefaclor,Cefaclor,2176,cefaclor
+Cefaclor ER,Cefaclor ER,Cefaclor,2176,cefaclor
+Cefadroxil,Cefadroxil,Cefadroxil,2177,cefadroxil
+Cefdinir,Cefdinir,Cefdinir,25037,cefdinir
+Cefixime,Cefixime,Cefixime,25033,cefixime
+Cefpodoxime Proxetil,Cefpodoxime Proxetil,Cefpodoxime Proxetil,20489,cefpodoxime
+Cefprozil,Cefprozil,Cefprozil,19552,cefprozil
+Cefuroxime Axetil,Cefuroxime,Cefuroxime Axetil,2194,cefuroxime
+Cefuroxime Axetil,Cefuroxime Sodium*,Cefuroxime Sodium,2194,cefuroxime
+Celecoxib,Celebrex,Celecoxib,140587,celecoxib
+Celecoxib,Celecoxib,Celecoxib,140587,celecoxib
+Celecoxib,Elyxyb,Celecoxib,140587,celecoxib
+Cephalexin,Cephalexin,Cephalexin,2231,cephalexin
+Cetirizine HCl,Cetirizine HCl,Cetirizine HCl,20610,cetirizine
+Cetirizine HCl,Quzyttir,Cetirizine HCl,20610,cetirizine
+Cetirizine HCl,Zerviate,Cetirizine HCl,20610,cetirizine
+Cevimeline HCl,Cevimeline HCl,Cevimeline HCl,44281,cevimeline
+Cevimeline HCl,Evoxac,Cevimeline HCl,44281,cevimeline
+Chlorhexidine Gluconate,Chlorhexidine Gluconate,Chlorhexidine Gluconate,2358,chlorhexidine
+Chlorhexidine Gluconate,Periogard,Chlorhexidine Gluconate,2358,chlorhexidine
+Chloroquine Phosphate,Chloroquine Phosphate,Chloroquine Phosphate,2393,chloroquine
+Chlorpromazine HCl,Chlorpromazine HCl*,Chlorpromazine HCl,2403,chlorpromazine
+Chlorthalidone,Chlorthalidone,Chlorthalidone,2409,chlorthalidone
+Chlorthalidone,Thalitone,Chlorthalidone,2409,chlorthalidone
+Chlorzoxazone,Chlorzoxazone,Chlorzoxazone,2410,chlorzoxazone
+Chlorzoxazone,Lorzone,Chlorzoxazone,2410,chlorzoxazone
+Cholestyramine,Cholestyramine Light,Cholestyramine,2447,cholestyramine resin
+Cholestyramine,Prevalite,Cholestyramine,2447,cholestyramine resin
+Cholestyramine Light,Cholestyramine Light,Cholestyramine,2447,cholestyramine resin
+Cholestyramine Light,Prevalite,Cholestyramine,2447,cholestyramine resin
+Choline Fenofibrate,Fenofibrate,Fenofibrate,8703,fenofibrate
+Choline Fenofibrate,Lipofen,Fenofibrate,8703,fenofibrate
+Ciclopirox,Ciclodan,Ciclopirox,21090,ciclopirox
+Ciclopirox,Ciclopirox,Ciclopirox,21090,ciclopirox
+Ciclopirox,Ciclopirox,Ciclopirox Olamine,21090,ciclopirox
+Cilostazol,Cilostazol,Cilostazol,21107,cilostazol
+Cimetidine,Cimetidine,Cimetidine,2541,cimetidine
+Cinacalcet HCl,Cinacalcet HCl,Cinacalcet HCl,407990,cinacalcet
+Cinacalcet HCl,Sensipar,Cinacalcet HCl,407990,cinacalcet
+Ciprofloxacin,Ciloxan,Ciprofloxacin HCl,2551,ciprofloxacin
+Ciprofloxacin,Cipro,Ciprofloxacin,2551,ciprofloxacin
+Ciprofloxacin,Cipro,Ciprofloxacin HCl,2551,ciprofloxacin
+Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,2551,ciprofloxacin
+Ciprofloxacin,Ciprofloxacin HCl*,Ciprofloxacin HCl,2551,ciprofloxacin
+Ciprofloxacin HCl,Ciloxan,Ciprofloxacin HCl,2551,ciprofloxacin
+Ciprofloxacin HCl,Cipro,Ciprofloxacin,2551,ciprofloxacin
+Ciprofloxacin HCl,Cipro,Ciprofloxacin HCl,2551,ciprofloxacin
+Ciprofloxacin HCl,Ciprofloxacin,Ciprofloxacin,2551,ciprofloxacin
+Ciprofloxacin HCl,Ciprofloxacin HCl*,Ciprofloxacin HCl,2551,ciprofloxacin
+Citalopram Hydrobromide,Celexa,Citalopram Hydrobromide,2556,citalopram
+Citalopram Hydrobromide,Citalopram HBr,Citalopram Hydrobromide,2556,citalopram
+Clarithromycin,Clarithromycin,Clarithromycin,21212,clarithromycin
+Clarithromycin,Clarithromycin ER,Clarithromycin,21212,clarithromycin
+Clarithromycin ER,Clarithromycin,Clarithromycin,21212,clarithromycin
+Clarithromycin ER,Clarithromycin ER,Clarithromycin,21212,clarithromycin
+Clindamycin,Cleocin,Clindamycin Phosphate,2582,clindamycin
+Clindamycin,Cleocin HCl,Clindamycin HCl,2582,clindamycin
+Clindamycin,Cleocin Phosphate,Clindamycin Phosphate,2582,clindamycin
+Clindamycin,Cleocin T,Clindamycin Phosphate,2582,clindamycin
+Clindamycin,Clindacin,Clindamycin Phosphate,2582,clindamycin
+Clindamycin,Clindacin Etz,Clindamycin Phosphate,2582,clindamycin
+Clindamycin,Clindacin P,Clindamycin Phosphate,2582,clindamycin
+Clindamycin,Clindagel,Clindamycin Phosphate,2582,clindamycin
+Clindamycin,Clindamycin (Pediatric),Clindamycin Palmitate HCl,2582,clindamycin
+Clindamycin,Clindamycin HCl,Clindamycin HCl,2582,clindamycin
+Clindamycin,Clindamycin Phosphate*,Clindamycin Phosphate,2582,clindamycin
+Clindamycin,Clindesse,Clindamycin Phosphate,2582,clindamycin
+Clindamycin,Xaciato,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phos-Benzoyl Perox,Acanya,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin Phos-Benzoyl Perox,Clindamycin Phos-Benzoyl Perox,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin Phos-Benzoyl Perox,Clindamycin-Benzoyl Peroxide,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin Phos-Benzoyl Perox,Neuac,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin Phos-Benzoyl Perox,Onexton,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin Phosphate,Cleocin,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate,Cleocin HCl,Clindamycin HCl,2582,clindamycin
+Clindamycin Phosphate,Cleocin Phosphate,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate,Cleocin T,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate,Clindacin,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate,Clindacin Etz,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate,Clindacin P,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate,Clindagel,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate,Clindamycin (Pediatric),Clindamycin Palmitate HCl,2582,clindamycin
+Clindamycin Phosphate,Clindamycin HCl,Clindamycin HCl,2582,clindamycin
+Clindamycin Phosphate,Clindamycin Phosphate*,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate,Clindesse,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate,Xaciato,Clindamycin Phosphate,2582,clindamycin
+Clindamycin Phosphate Benzoyl Peroxide,Acanya,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin Phosphate Benzoyl Peroxide,Clindamycin Phos-Benzoyl Perox,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin Phosphate Benzoyl Peroxide,Clindamycin-Benzoyl Peroxide,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin Phosphate Benzoyl Peroxide,Neuac,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin Phosphate Benzoyl Peroxide,Onexton,Clindamycin Phos/Benzoyl Perox,1418|2582,benzoyl peroxide | clindamycin
+Clindamycin-Tretinoin,Clindamycin Phos-Tretinoin,Clindamycin/Tretinoin,10753|2582,tretinoin | clindamycin
+Clindamycin-Tretinoin,Ziana,Clindamycin/Tretinoin,10753|2582,tretinoin | clindamycin
+Clobetasol Propionate,Clobetasol Propionate,Clobetasol Propionate,2590,clobetasol
+Clobetasol Propionate,Clobex,Clobetasol Propionate,2590,clobetasol
+Clobetasol Propionate,Clodan,Clobetasol Propionate,2590,clobetasol
+Clobetasol Propionate Emollient,Clobetasol Propionate,Clobetasol Propionate,2590,clobetasol
+Clobetasol Propionate Emollient,Clobex,Clobetasol Propionate,2590,clobetasol
+Clobetasol Propionate Emollient,Clodan,Clobetasol Propionate,2590,clobetasol
+Clobetasol Propionate Emulsion,Clobetasol Propionate,Clobetasol Propionate,2590,clobetasol
+Clobetasol Propionate Emulsion,Clobex,Clobetasol Propionate,2590,clobetasol
+Clobetasol Propionate Emulsion,Clodan,Clobetasol Propionate,2590,clobetasol
+Clocortolone Pivalate,Clocortolone Pivalate,Clocortolone Pivalate,21249,clocortolone
+Clocortolone Pivalate,Cloderm,Clocortolone Pivalate,21249,clocortolone
+Clomipramine HCl,Anafranil,Clomipramine HCl,2597,clomipramine
+Clomipramine HCl,Clomipramine HCl,Clomipramine HCl,2597,clomipramine
+Clonidine,Clonidine,Clonidine,2599,clonidine
+Clonidine,Clonidine HCl,Clonidine HCl,2599,clonidine
+Clonidine,Clonidine HCl ER,Clonidine HCl,2599,clonidine
+Clonidine Extended Release (ER),Clonidine,Clonidine,2599,clonidine
+Clonidine Extended Release (ER),Clonidine HCl,Clonidine HCl,2599,clonidine
+Clonidine Extended Release (ER),Clonidine HCl ER,Clonidine HCl,2599,clonidine
+Clopidogrel,Clopidogrel,Clopidogrel Bisulfate,32968,clopidogrel
+Clopidogrel,Plavix,Clopidogrel Bisulfate,32968,clopidogrel
+Clotrimazole,Clotrimazole*,Clotrimazole,2623,clotrimazole
+Colchicine,Colchicine,Colchicine,2683,colchicine
+Colchicine,Colcrys,Colchicine,2683,colchicine
+Colchicine,Gloperba,Colchicine,2683,colchicine
+Colchicine,Lodoco,Colchicine,2683,colchicine
+Colchicine,Mitigare,Colchicine,2683,colchicine
+Colchicine-Probenecid,Probenecid-Colchicine,Probenecid/Colchicine,2683|8698,colchicine | probenecid
+Colesevelam HCl,Colesevelam HCl,Colesevelam HCl,141626,colesevelam
+Colesevelam HCl,Welchol,Colesevelam HCl,141626,colesevelam
+Colestipol HCl,Colestid,Colestipol HCl,2685,colestipol
+Colestipol HCl,Colestipol HCl,Colestipol HCl,2685,colestipol
+Cromolyn Sodium,Cromolyn Sodium*,Cromolyn Sodium,42612,cromolyn
+Cromolyn Sodium,Gastrocrom,Cromolyn Sodium,42612,cromolyn
+Cyclobenzaprine,Amrix,Cyclobenzaprine HCl,21949,cyclobenzaprine
+Cyclobenzaprine,Cyclobenzaprine HCl,Cyclobenzaprine HCl,21949,cyclobenzaprine
+Cyclobenzaprine,Cyclobenzaprine HCl ER,Cyclobenzaprine HCl,21949,cyclobenzaprine
+Cyclobenzaprine Extended Release (ER),Amrix,Cyclobenzaprine HCl,21949,cyclobenzaprine
+Cyclobenzaprine Extended Release (ER),Cyclobenzaprine HCl,Cyclobenzaprine HCl,21949,cyclobenzaprine
+Cyclobenzaprine Extended Release (ER),Cyclobenzaprine HCl ER,Cyclobenzaprine HCl,21949,cyclobenzaprine
+Cyclopentolate HCl,Cyclogyl,Cyclopentolate HCl,3001,cyclopentolate
+Cyclopentolate HCl,Cyclopentolate HCl,Cyclopentolate HCl,3001,cyclopentolate
+Cyclophosphamide,Cyclophosphamide*,Cyclophosphamide,3002,cyclophosphamide
+Cyclosporine,Cequa,Cyclosporine,3008,cyclosporine
+Cyclosporine,Cyclosporine Modified,"Cyclosporine, Modified",3008,cyclosporine
+Cyclosporine,Cyclosporine*,Cyclosporine,3008,cyclosporine
+Cyclosporine,Gengraf,"Cyclosporine, Modified",3008,cyclosporine
+Cyclosporine,Neoral,"Cyclosporine, Modified",3008,cyclosporine
+Cyclosporine,Restasis,Cyclosporine,3008,cyclosporine
+Cyclosporine,Restasis Multidose,Cyclosporine,3008,cyclosporine
+Cyclosporine,Sandimmune*,Cyclosporine,3008,cyclosporine
+Cyclosporine,Verkazia,Cyclosporine,3008,cyclosporine
+Cyclosporine,Vevye,Cyclosporine,3008,cyclosporine
+Cyclosporine Modified,Cequa,Cyclosporine,3008,cyclosporine
+Cyclosporine Modified,Cyclosporine Modified,"Cyclosporine, Modified",3008,cyclosporine
+Cyclosporine Modified,Cyclosporine*,Cyclosporine,3008,cyclosporine
+Cyclosporine Modified,Gengraf,"Cyclosporine, Modified",3008,cyclosporine
+Cyclosporine Modified,Neoral,"Cyclosporine, Modified",3008,cyclosporine
+Cyclosporine Modified,Restasis,Cyclosporine,3008,cyclosporine
+Cyclosporine Modified,Restasis Multidose,Cyclosporine,3008,cyclosporine
+Cyclosporine Modified,Sandimmune*,Cyclosporine,3008,cyclosporine
+Cyclosporine Modified,Verkazia,Cyclosporine,3008,cyclosporine
+Cyclosporine Modified,Vevye,Cyclosporine,3008,cyclosporine
+Cyproheptadine HCl,CyproHEPtadine HCl,CyproHEPtadine HCl,3013,cyproheptadine
+Dabigatran Etexilate Mesylate,Dabigatran Etexilate,Dabigatran Etexilate Mesylate,1037042,dabigatran etexilate
+Dabigatran Etexilate Mesylate,Pradaxa,Dabigatran Etexilate Mesylate,1037042,dabigatran etexilate
+Dalfampridine ER,Ampyra,Dalfampridine,897018,dalfampridine
+Dalfampridine ER,Dalfampridine ER,Dalfampridine,897018,dalfampridine
+Danazol,Danazol,Danazol,3102,danazol
+Dantrolene Sodium,Dantrium,Dantrolene Sodium,3105,dantrolene
+Dantrolene Sodium,Dantrolene Sodium,Dantrolene Sodium,3105,dantrolene
+Dapagliflozin Propanediol,Dapagliflozin,Dapagliflozin Propanediol,1488564,dapagliflozin
+Dapagliflozin Propanediol,Farxiga,Dapagliflozin Propanediol,1488564,dapagliflozin
+Dapsone,Aczone,Dapsone,3108,dapsone
+Dapsone,Dapsone*,Dapsone,3108,dapsone
+Darifenacin Hydrobromide ER,Darifenacin ER,Darifenacin Hydrobromide,136198,darifenacin
+Darunavir,Darunavir,Darunavir,460132,darunavir
+Darunavir,Prezista,Darunavir,460132,darunavir
+Dasatinib,Dasatinib,Dasatinib,475342,dasatinib
+Dasatinib,Sprycel,Dasatinib,475342,dasatinib
+Deferasirox,Deferasirox,Deferasirox,614373,deferasirox
+Deferasirox,Exjade,Deferasirox,614373,deferasirox
+Deferasirox,Jadenu,Deferasirox,614373,deferasirox
+Deferasirox,Jadenu Sprinkle,Deferasirox,614373,deferasirox
+Deferiprone,Deferiprone,Deferiprone,11645,deferiprone
+Deferiprone,Deferiprone (3 Times A Day),Deferiprone,11645,deferiprone
+Deferiprone,Ferriprox,Deferiprone,11645,deferiprone
+Deferiprone,Ferriprox (2 Times A Day),Deferiprone,11645,deferiprone
+Deferiprone,Ferriprox (3 Times A Day),Deferiprone,11645,deferiprone
+Demeclocycline HCl,Demeclocycline HCl,Demeclocycline HCl,3154,demeclocycline
+Desipramine HCl,Desipramine HCl,Desipramine HCl,3247,desipramine
+Desloratadine,Clarinex,Desloratadine,275635,desloratadine
+Desloratadine,Desloratadine,Desloratadine,275635,desloratadine
+Desmopressin Ace Spray Refrig,Ddavp*,Desmopressin Acetate,3251,desmopressin
+Desmopressin Ace Spray Refrig,Desmopressin Acetate*,Desmopressin Acetate,3251,desmopressin
+Desmopressin Ace Spray Refrig,Nocdurna,Desmopressin Acetate,3251,desmopressin
+Desmopressin Acetate,Ddavp*,Desmopressin Acetate,3251,desmopressin
+Desmopressin Acetate,Desmopressin Acetate*,Desmopressin Acetate,3251,desmopressin
+Desmopressin Acetate,Nocdurna,Desmopressin Acetate,3251,desmopressin
+Desonide,Desonide,Desonide,3254,desonide
+Desoximetasone,Desoximetasone,Desoximetasone,3255,desoximetasone
+Desvenlafaxine Succinate Extended Release (ER),Desvenlafaxine ER,Desvenlafaxine,734064,desvenlafaxine
+Desvenlafaxine Succinate Extended Release (ER),Desvenlafaxine Succinate ER,Desvenlafaxine Succinate,734064,desvenlafaxine
+Desvenlafaxine Succinate Extended Release (ER),Pristiq,Desvenlafaxine Succinate,734064,desvenlafaxine
+Dexamethasone,Dexamethasone,Dexamethasone,3264,dexamethasone
+Dexamethasone,Dexamethasone Intensol,Dexamethasone,3264,dexamethasone
+Dexamethasone,Dexamethasone Sodium Phosphate*,Dexamethasone Sodium Phosphate,3264,dexamethasone
+Dexamethasone,Hemady,Dexamethasone,3264,dexamethasone
+Dexamethasone,Maxidex,Dexamethasone,3264,dexamethasone
+Dexamethasone,Ozurdex,Dexamethasone,3264,dexamethasone
+Dexlansoprazole,Dexilant,Dexlansoprazole,816346,dexlansoprazole
+Dexlansoprazole,Dexlansoprazole Dr,Dexlansoprazole,816346,dexlansoprazole
+Dextromethorphan HBr-Quinidine Sulfate,Nuedexta,Dextromethorphan HBr/Quinidine,3289|9068,dextromethorphan | quinidine
+Diazoxide,Diazoxide,Diazoxide,3327,diazoxide
+Diazoxide,Proglycem,Diazoxide,3327,diazoxide
+Diclofenac Potassium,Cambia,Diclofenac Potassium,3355,diclofenac
+Diclofenac Potassium,Diclofenac Epolamine,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Potassium,Diclofenac Potassium,Diclofenac Potassium,3355,diclofenac
+Diclofenac Potassium,Diclofenac Sodium ER,Diclofenac Sodium,3355,diclofenac
+Diclofenac Potassium,Diclofenac Sodium*,Diclofenac Sodium,3355,diclofenac
+Diclofenac Potassium,Flector,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Potassium,Licart,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Potassium,Lofena,Diclofenac Potassium,3355,diclofenac
+Diclofenac Potassium,Pennsaid,Diclofenac Sodium,3355,diclofenac
+Diclofenac Potassium,Zipsor,Diclofenac Potassium,3355,diclofenac
+Diclofenac Potassium(Migraine),Cambia,Diclofenac Potassium,3355,diclofenac
+Diclofenac Potassium(Migraine),Diclofenac Epolamine,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Potassium(Migraine),Diclofenac Potassium,Diclofenac Potassium,3355,diclofenac
+Diclofenac Potassium(Migraine),Diclofenac Sodium ER,Diclofenac Sodium,3355,diclofenac
+Diclofenac Potassium(Migraine),Diclofenac Sodium*,Diclofenac Sodium,3355,diclofenac
+Diclofenac Potassium(Migraine),Flector,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Potassium(Migraine),Licart,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Potassium(Migraine),Lofena,Diclofenac Potassium,3355,diclofenac
+Diclofenac Potassium(Migraine),Pennsaid,Diclofenac Sodium,3355,diclofenac
+Diclofenac Potassium(Migraine),Zipsor,Diclofenac Potassium,3355,diclofenac
+Diclofenac Sodium,Cambia,Diclofenac Potassium,3355,diclofenac
+Diclofenac Sodium,Diclofenac Epolamine,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Sodium,Diclofenac Potassium,Diclofenac Potassium,3355,diclofenac
+Diclofenac Sodium,Diclofenac Sodium ER,Diclofenac Sodium,3355,diclofenac
+Diclofenac Sodium,Diclofenac Sodium*,Diclofenac Sodium,3355,diclofenac
+Diclofenac Sodium,Flector,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Sodium,Licart,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Sodium,Lofena,Diclofenac Potassium,3355,diclofenac
+Diclofenac Sodium,Pennsaid,Diclofenac Sodium,3355,diclofenac
+Diclofenac Sodium,Zipsor,Diclofenac Potassium,3355,diclofenac
+Diclofenac Sodium ER,Cambia,Diclofenac Potassium,3355,diclofenac
+Diclofenac Sodium ER,Diclofenac Epolamine,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Sodium ER,Diclofenac Potassium,Diclofenac Potassium,3355,diclofenac
+Diclofenac Sodium ER,Diclofenac Sodium ER,Diclofenac Sodium,3355,diclofenac
+Diclofenac Sodium ER,Diclofenac Sodium*,Diclofenac Sodium,3355,diclofenac
+Diclofenac Sodium ER,Flector,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Sodium ER,Licart,Diclofenac Epolamine,3355,diclofenac
+Diclofenac Sodium ER,Lofena,Diclofenac Potassium,3355,diclofenac
+Diclofenac Sodium ER,Pennsaid,Diclofenac Sodium,3355,diclofenac
+Diclofenac Sodium ER,Zipsor,Diclofenac Potassium,3355,diclofenac
+Diclofenac-Misoprostol,Arthrotec 50,Diclofenac Sodium/Misoprostol,3355|42331,diclofenac | misoprostol
+Diclofenac-Misoprostol,Arthrotec 75,Diclofenac Sodium/Misoprostol,3355|42331,diclofenac | misoprostol
+Diclofenac-Misoprostol,Diclofenac Sodium-Misoprostol,Diclofenac Sodium/Misoprostol,3355|42331,diclofenac | misoprostol
+Dicloxacillin Sodium,Dicloxacillin Sodium,Dicloxacillin Sodium,3356,dicloxacillin
+Dicyclomine HCl,Bentyl,Dicyclomine HCl,3361,dicyclomine
+Dicyclomine HCl,Dicyclomine HCl*,Dicyclomine HCl,3361,dicyclomine
+Diflorasone Diacetate,Diflorasone Diacetate,Diflorasone Diacetate,91311,diflorasone
+Diflunisal,Diflunisal,Diflunisal,3393,diflunisal
+Diflunisal,Dolobid,Diflunisal,3393,diflunisal
+Difluprednate,Difluprednate,Difluprednate,23043,difluprednate
+Difluprednate,Durezol,Difluprednate,23043,difluprednate
+Digoxin,Digoxin*,Digoxin,3407,digoxin
+Digoxin,Lanoxin*,Digoxin,3407,digoxin
+Dihydroergotamine Mesylate,Dihydroergotamine Mesylate*,Dihydroergotamine Mesylate,3418,dihydroergotamine
+Dihydroergotamine Mesylate,Migranal,Dihydroergotamine Mesylate,3418,dihydroergotamine
+Dihydroergotamine Mesylate,Trudhesa,Dihydroergotamine Mesylate,3418,dihydroergotamine
+Diltiazem HCl,Cardizem,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Cardizem CD,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Cardizem La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Cartia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Dilt-XR,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Diltiazem 12hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Diltiazem 24hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Diltiazem 24hr ER (Cd),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Diltiazem 24hr ER (La),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Diltiazem 24hr ER (XR),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Diltiazem HCl*,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Matzim La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Taztia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Tiadylt ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl,Tiazac,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Cardizem,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Cardizem CD,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Cardizem La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Cartia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Dilt-XR,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Diltiazem 12hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Diltiazem 24hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Diltiazem 24hr ER (Cd),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Diltiazem 24hr ER (La),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Diltiazem 24hr ER (XR),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Diltiazem HCl*,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Matzim La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Taztia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Tiadylt ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER,Tiazac,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Cardizem,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Cardizem CD,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Cardizem La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Cartia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Dilt-XR,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Diltiazem 12hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Diltiazem 24hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Diltiazem 24hr ER (Cd),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Diltiazem 24hr ER (La),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Diltiazem 24hr ER (XR),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Diltiazem HCl*,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Matzim La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Taztia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Tiadylt ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl ER Coated Beads,Tiazac,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Cardizem,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Cardizem CD,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Cardizem La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Cartia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Dilt-XR,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Diltiazem 12hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Diltiazem 24hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Diltiazem 24hr ER (Cd),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Diltiazem 24hr ER (La),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Diltiazem 24hr ER (XR),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Diltiazem HCl*,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Matzim La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Taztia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Tiadylt ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl Extended Release,Tiazac,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Cardizem,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Cardizem CD,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Cardizem La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Cartia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Dilt-XR,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Diltiazem 12hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Diltiazem 24hr ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Diltiazem 24hr ER (Cd),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Diltiazem 24hr ER (La),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Diltiazem 24hr ER (XR),Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Diltiazem HCl*,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Matzim La,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Taztia Xt,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Tiadylt ER,Diltiazem HCl,3443,diltiazem
+Diltiazem HCl LA,Tiazac,Diltiazem HCl,3443,diltiazem
+Dimethyl Fumarate,Dimethyl Fumarate,Dimethyl Fumarate,1373478,dimethyl fumarate
+Dimethyl Fumarate,Tecfidera,Dimethyl Fumarate,1373478,dimethyl fumarate
+Diphenhydramine HCl,Diphenhydramine HCl*,Diphenhydramine HCl,3498,diphenhydramine
+Dipyridamole,Dipyridamole,Dipyridamole,3521,dipyridamole
+Disopyramide Phosphate,Disopyramide Phosphate,Disopyramide Phosphate,3541,disopyramide
+Disopyramide Phosphate,Norpace,Disopyramide Phosphate,3541,disopyramide
+Disopyramide Phosphate,Norpace Cr,Disopyramide Phosphate,3541,disopyramide
+Disulfiram,Disulfiram,Disulfiram,3554,disulfiram
+Divalproex Sodium Delayed Release (DR),Depakote,Divalproex Sodium,40254,valproate
+Divalproex Sodium Delayed Release (DR),Depakote ER,Divalproex Sodium,40254,valproate
+Divalproex Sodium Delayed Release (DR),Depakote Sprinkle,Divalproex Sodium,40254,valproate
+Divalproex Sodium Delayed Release (DR),Divalproex Sodium,Divalproex Sodium,40254,valproate
+Divalproex Sodium Delayed Release (DR),Divalproex Sodium ER,Divalproex Sodium,40254,valproate
+Divalproex Sodium Delayed Release (DR),Valproic Acid,Valproic Acid,40254,valproate
+Divalproex Sodium Extended Release (ER),Depakote,Divalproex Sodium,40254,valproate
+Divalproex Sodium Extended Release (ER),Depakote ER,Divalproex Sodium,40254,valproate
+Divalproex Sodium Extended Release (ER),Depakote Sprinkle,Divalproex Sodium,40254,valproate
+Divalproex Sodium Extended Release (ER),Divalproex Sodium,Divalproex Sodium,40254,valproate
+Divalproex Sodium Extended Release (ER),Divalproex Sodium ER,Divalproex Sodium,40254,valproate
+Divalproex Sodium Extended Release (ER),Valproic Acid,Valproic Acid,40254,valproate
+Dofetilide,Dofetilide,Dofetilide,49247,dofetilide
+Dofetilide,Tikosyn,Dofetilide,49247,dofetilide
+Donepezil,Adlarity,Donepezil HCl,135447,donepezil
+Donepezil,Aricept,Donepezil HCl,135447,donepezil
+Donepezil,Donepezil HCl,Donepezil HCl,135447,donepezil
+Donepezil,Donepezil HCl ODT,Donepezil HCl,135447,donepezil
+Donepezil HCl,Adlarity,Donepezil HCl,135447,donepezil
+Donepezil HCl,Aricept,Donepezil HCl,135447,donepezil
+Donepezil HCl,Donepezil HCl,Donepezil HCl,135447,donepezil
+Donepezil HCl,Donepezil HCl ODT,Donepezil HCl,135447,donepezil
+Dorzolamide HCl,Dorzolamide HCl,Dorzolamide HCl,60207,dorzolamide
+Doxazosin Mesylate,Cardura,Doxazosin Mesylate,49276,doxazosin
+Doxazosin Mesylate,Cardura XL,Doxazosin Mesylate,49276,doxazosin
+Doxazosin Mesylate,Doxazosin Mesylate,Doxazosin Mesylate,49276,doxazosin
+Doxepin HCl,Doxepin HCl*,Doxepin HCl,3638,doxepin
+Doxepin HCl,Silenor,Doxepin HCl,3638,doxepin
+Doxepin HCl,Zonalon,Doxepin HCl,3638,doxepin
+Doxercalciferol,Doxercalciferol*,Doxercalciferol,11516,doxercalciferol
+Doxycycline (Rosacea),Doryx Mpc,Doxycycline Hyclate,3640,doxycycline
+Doxycycline (Rosacea),Doxy 100,Doxycycline Hyclate,3640,doxycycline
+Doxycycline (Rosacea),Doxycycline Hyclate*,Doxycycline Hyclate,3640,doxycycline
+Doxycycline (Rosacea),Doxycycline Ir-Dr,Doxycycline Monohydrate,3640,doxycycline
+Doxycycline (Rosacea),Doxycycline Monohydrate,Doxycycline Monohydrate,3640,doxycycline
+Doxycycline (Rosacea),Oracea,Doxycycline Monohydrate,3640,doxycycline
+Doxycycline (Rosacea),Targadox,Doxycycline Hyclate,3640,doxycycline
+Doxycycline (Rosacea),Vibramycin,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Hyclate,Doryx Mpc,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Hyclate,Doxy 100,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Hyclate,Doxycycline Hyclate*,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Hyclate,Doxycycline Ir-Dr,Doxycycline Monohydrate,3640,doxycycline
+Doxycycline Hyclate,Doxycycline Monohydrate,Doxycycline Monohydrate,3640,doxycycline
+Doxycycline Hyclate,Oracea,Doxycycline Monohydrate,3640,doxycycline
+Doxycycline Hyclate,Targadox,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Hyclate,Vibramycin,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Monohydrate,Doryx Mpc,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Monohydrate,Doxy 100,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Monohydrate,Doxycycline Hyclate*,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Monohydrate,Doxycycline Ir-Dr,Doxycycline Monohydrate,3640,doxycycline
+Doxycycline Monohydrate,Doxycycline Monohydrate,Doxycycline Monohydrate,3640,doxycycline
+Doxycycline Monohydrate,Oracea,Doxycycline Monohydrate,3640,doxycycline
+Doxycycline Monohydrate,Targadox,Doxycycline Hyclate,3640,doxycycline
+Doxycycline Monohydrate,Vibramycin,Doxycycline Hyclate,3640,doxycycline
+Droxidopa,Droxidopa,Droxidopa,1489913,droxidopa
+Droxidopa,Northera,Droxidopa,1489913,droxidopa
+Duloxetine Delayed Release (DR),Cymbalta,Duloxetine HCl,72625,duloxetine
+Duloxetine Delayed Release (DR),Drizalma Sprinkle,Duloxetine HCl,72625,duloxetine
+Duloxetine Delayed Release (DR),Duloxetine HCl,Duloxetine HCl,72625,duloxetine
+Dutasteride,Avodart,Dutasteride,228790,dutasteride
+Dutasteride,Dutasteride,Dutasteride,228790,dutasteride
+Dutasteride-Tamsulosin HCl,Dutasteride-Tamsulosin,Dutasteride/Tamsulosin HCl,228790|77492,dutasteride | tamsulosin
+Dutasteride-Tamsulosin HCl,Jalyn,Dutasteride/Tamsulosin HCl,228790|77492,dutasteride | tamsulosin
+Econazole Nitrate,Econazole Nitrate,Econazole Nitrate,3743,econazole
+Efavirenz,Efavirenz,Efavirenz,195085,efavirenz
+Eletriptan Hydrobromide,Eletriptan HBr,Eletriptan Hydrobromide,231049,eletriptan
+Eletriptan Hydrobromide,Relpax,Eletriptan Hydrobromide,231049,eletriptan
+Eltrombopag Olamine,Alvaiz,Eltrombopag Choline,711942,eltrombopag
+Eltrombopag Olamine,Promacta,Eltrombopag Olamine,711942,eltrombopag
+Emtricitabine,Emtricitabine,Emtricitabine,276237,emtricitabine
+Emtricitabine,Emtriva,Emtricitabine,276237,emtricitabine
+Enalapril Maleate,Enalapril Maleate,Enalapril Maleate,3827,enalapril
+Enalapril Maleate,Epaned,Enalapril Maleate,3827,enalapril
+Enalapril Maleate,Vasotec,Enalapril Maleate,3827,enalapril
+Enalapril-Hydrochlorothiazide,Enalapril-Hydrochlorothiazide,Enalapril/Hydrochlorothiazide,3827|5487,enalapril | hydrochlorothiazide
+Enalapril-Hydrochlorothiazide,Vaseretic,Enalapril/Hydrochlorothiazide,3827|5487,enalapril | hydrochlorothiazide
+Enoby,Prolia,Denosumab,993449,denosumab
+Enoby,Xgeva,Denosumab,993449,denosumab
+Entacapone,Entacapone,Entacapone,60307,entacapone
+Entecavir,Baraclude,Entecavir,306266,entecavir
+Entecavir,Entecavir,Entecavir,306266,entecavir
+Epinastine HCl,Epinastine HCl,Epinastine HCl,39684,epinastine
+Eplerenone,Eplerenone,Eplerenone,298869,eplerenone
+Eplerenone,Inspra,Eplerenone,298869,eplerenone
+Erlotinib HCl,Erlotinib HCl,Erlotinib HCl,337525,erlotinib
+Erythromycin,E.E.S. 200,Erythromycin Ethylsuccinate,4053,erythromycin
+Erythromycin,E.E.S. 400,Erythromycin Ethylsuccinate,4053,erythromycin
+Erythromycin,Eryped 400,Erythromycin Ethylsuccinate,4053,erythromycin
+Erythromycin,Erythrocin Lactobionate,Erythromycin Lactobionate,4053,erythromycin
+Erythromycin,Erythromycin Ethylsuccinate,Erythromycin Ethylsuccinate,4053,erythromycin
+Erythromycin Base,E.E.S. 200,Erythromycin Ethylsuccinate,4053,erythromycin
+Erythromycin Base,E.E.S. 400,Erythromycin Ethylsuccinate,4053,erythromycin
+Erythromycin Base,Eryped 400,Erythromycin Ethylsuccinate,4053,erythromycin
+Erythromycin Base,Erythrocin Lactobionate,Erythromycin Lactobionate,4053,erythromycin
+Erythromycin Base,Erythromycin Ethylsuccinate,Erythromycin Ethylsuccinate,4053,erythromycin
+Escitalopram Oxalate,Escitalopram Oxalate,Escitalopram Oxalate,321988,escitalopram
+Escitalopram Oxalate,Lexapro,Escitalopram Oxalate,321988,escitalopram
+Eslicarbazepine Acetate,Aptiom,Eslicarbazepine Acetate,1482502,eslicarbazepine
+Esomeprazole Magnesium,Esomeprazole Magnesium,Esomeprazole Magnesium,283742,esomeprazole
+Esomeprazole Magnesium,Esomeprazole Sodium,Esomeprazole Sodium,283742,esomeprazole
+Esomeprazole Magnesium,Nexium,Esomeprazole Magnesium,283742,esomeprazole
+Estradiol,Climara,Estradiol,4083,estradiol
+Estradiol,Delestrogen,Estradiol Valerate,4083,estradiol
+Estradiol,Depo-Estradiol,Estradiol Cypionate,4083,estradiol
+Estradiol,Divigel,Estradiol,4083,estradiol
+Estradiol,Dotti,Estradiol,4083,estradiol
+Estradiol,Elestrin,Estradiol,4083,estradiol
+Estradiol,Estrace*,Estradiol,4083,estradiol
+Estradiol,Estradiol (Once Weekly),Estradiol,4083,estradiol
+Estradiol,Estradiol (Twice Weekly),Estradiol,4083,estradiol
+Estradiol,Estradiol Valerate,Estradiol Valerate,4083,estradiol
+Estradiol,Estradiol*,Estradiol,4083,estradiol
+Estradiol,Estring,Estradiol,4083,estradiol
+Estradiol,Estrogel,Estradiol,4083,estradiol
+Estradiol,Evamist,Estradiol,4083,estradiol
+Estradiol,Femring,Estradiol Acetate,4083,estradiol
+Estradiol,Imvexxy,Estradiol,4083,estradiol
+Estradiol,Lyllana,Estradiol,4083,estradiol
+Estradiol,Menostar,Estradiol,4083,estradiol
+Estradiol,Minivelle,Estradiol,4083,estradiol
+Estradiol,Vagifem,Estradiol,4083,estradiol
+Estradiol,Vivelle-Dot,Estradiol,4083,estradiol
+Estradiol,Yuvafem,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Climara,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Delestrogen,Estradiol Valerate,4083,estradiol
+Estradiol (Twice Weekly),Depo-Estradiol,Estradiol Cypionate,4083,estradiol
+Estradiol (Twice Weekly),Divigel,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Dotti,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Elestrin,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Estrace*,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Estradiol (Once Weekly),Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Estradiol (Twice Weekly),Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Estradiol Valerate,Estradiol Valerate,4083,estradiol
+Estradiol (Twice Weekly),Estradiol*,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Estring,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Estrogel,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Evamist,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Femring,Estradiol Acetate,4083,estradiol
+Estradiol (Twice Weekly),Imvexxy,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Lyllana,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Menostar,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Minivelle,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Vagifem,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Vivelle-Dot,Estradiol,4083,estradiol
+Estradiol (Twice Weekly),Yuvafem,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Climara,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Delestrogen,Estradiol Valerate,4083,estradiol
+Estradiol Oral Estrogen Tablet,Depo-Estradiol,Estradiol Cypionate,4083,estradiol
+Estradiol Oral Estrogen Tablet,Divigel,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Dotti,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Elestrin,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Estrace*,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Estradiol (Once Weekly),Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Estradiol (Twice Weekly),Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Estradiol Valerate,Estradiol Valerate,4083,estradiol
+Estradiol Oral Estrogen Tablet,Estradiol*,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Estring,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Estrogel,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Evamist,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Femring,Estradiol Acetate,4083,estradiol
+Estradiol Oral Estrogen Tablet,Imvexxy,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Lyllana,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Menostar,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Minivelle,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Vagifem,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Vivelle-Dot,Estradiol,4083,estradiol
+Estradiol Oral Estrogen Tablet,Yuvafem,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Climara,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Delestrogen,Estradiol Valerate,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Depo-Estradiol,Estradiol Cypionate,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Divigel,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Dotti,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Elestrin,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Estrace*,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Estradiol (Once Weekly),Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Estradiol (Twice Weekly),Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Estradiol Valerate,Estradiol Valerate,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Estradiol*,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Estring,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Estrogel,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Evamist,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Femring,Estradiol Acetate,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Imvexxy,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Lyllana,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Menostar,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Minivelle,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Vagifem,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Vivelle-Dot,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Cream,Yuvafem,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Climara,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Delestrogen,Estradiol Valerate,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Depo-Estradiol,Estradiol Cypionate,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Divigel,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Dotti,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Elestrin,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Estrace*,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Estradiol (Once Weekly),Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Estradiol (Twice Weekly),Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Estradiol Valerate,Estradiol Valerate,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Estradiol*,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Estring,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Estrogel,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Evamist,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Femring,Estradiol Acetate,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Imvexxy,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Lyllana,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Menostar,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Minivelle,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Vagifem,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Vivelle-Dot,Estradiol,4083,estradiol
+Estradiol Vaginal Estrogen Tablet Insert,Yuvafem,Estradiol,4083,estradiol
+"Estrogens, Conjugated",Premarin*,"Estrogens, Conjugated",4099,"estrogens, conjugated (USP)"
+Ethacrynic Acid,Edecrin,Ethacrynic Acid,62349,ethacrynate
+Ethacrynic Acid,Ethacrynate Sodium,Ethacrynate Sodium,62349,ethacrynate
+Ethacrynic Acid,Ethacrynic Acid,Ethacrynic Acid,62349,ethacrynate
+Ethambutol HCl,Ethambutol HCl,Ethambutol HCl,4110,ethambutol
+Ethosuximide,Ethosuximide,Ethosuximide,4135,ethosuximide
+Ethosuximide,Zarontin,Ethosuximide,4135,ethosuximide
+Etodolac,Etodolac,Etodolac,24605,etodolac
+Etodolac,Etodolac ER,Etodolac,24605,etodolac
+Etodolac ER,Etodolac,Etodolac,24605,etodolac
+Etodolac ER,Etodolac ER,Etodolac,24605,etodolac
+Etonogestrel-Ethinyl Estradiol,Eluryng,Etonogestrel/Ethinyl Estradiol,14584|4124,etonogestrel | ethinyl estradiol
+Etonogestrel-Ethinyl Estradiol,Enilloring,Etonogestrel/Ethinyl Estradiol,14584|4124,etonogestrel | ethinyl estradiol
+Etonogestrel-Ethinyl Estradiol,Etonogestrel-Ethinyl Estradiol,Etonogestrel/Ethinyl Estradiol,14584|4124,etonogestrel | ethinyl estradiol
+Etonogestrel-Ethinyl Estradiol,Haloette,Etonogestrel/Ethinyl Estradiol,14584|4124,etonogestrel | ethinyl estradiol
+Etonogestrel-Ethinyl Estradiol,Nuvaring,Etonogestrel/Ethinyl Estradiol,14584|4124,etonogestrel | ethinyl estradiol
+Etravirine,Etravirine,Etravirine,475969,etravirine
+Etravirine,Intelence,Etravirine,475969,etravirine
+Everolimus,Afinitor,Everolimus,141704,everolimus
+Everolimus,Afinitor Disperz,Everolimus,141704,everolimus
+Everolimus,Everolimus,Everolimus,141704,everolimus
+Everolimus,Zortress,Everolimus,141704,everolimus
+Exemestane,Aromasin,Exemestane,258494,exemestane
+Exemestane,Exemestane,Exemestane,258494,exemestane
+Exenatide,Byetta,Exenatide,60548,exenatide
+Ezetimibe,Ezetimibe,Ezetimibe,341248,ezetimibe
+Ezetimibe,Zetia,Ezetimibe,341248,ezetimibe
+Ezetimibe-Simvastatin,Ezetimibe-Simvastatin,Ezetimibe/Simvastatin,341248|36567,ezetimibe | simvastatin
+Ezetimibe-Simvastatin,Vytorin,Ezetimibe/Simvastatin,341248|36567,ezetimibe | simvastatin
+Famciclovir,Famciclovir,Famciclovir,68099,famciclovir
+Famotidine,Famotidine*,Famotidine,4278,famotidine
+Famotidine,Pepcid,Famotidine,4278,famotidine
+Febuxostat,Febuxostat,Febuxostat,73689,febuxostat
+Febuxostat,Uloric,Febuxostat,73689,febuxostat
+Felbamate,Felbamate,Felbamate,24812,felbamate
+Felbamate,Felbatol,Felbamate,24812,felbamate
+Felodipine ER,Felodipine ER,Felodipine,4316,felodipine
+Fenofibrate,Fenofibrate,Fenofibrate,8703,fenofibrate
+Fenofibrate,Lipofen,Fenofibrate,8703,fenofibrate
+Fenofibrate Micronized,Fenofibrate,Fenofibrate,8703,fenofibrate
+Fenofibrate Micronized,Lipofen,Fenofibrate,8703,fenofibrate
+Fesoterodine Fumarate ER,Fesoterodine Fumarate ER,Fesoterodine Fumarate,797195,fesoterodine
+Fesoterodine Fumarate ER,Toviaz,Fesoterodine Fumarate,797195,fesoterodine
+Fidaxomicin,Dificid,Fidaxomicin,1111103,fidaxomicin
+Finasteride,Finasteride,Finasteride,25025,finasteride
+Finasteride,Proscar,Finasteride,25025,finasteride
+Fingolimod HCl,Fingolimod,Fingolimod HCl,1012892,fingolimod
+Fingolimod HCl,Gilenya,Fingolimod HCl,1012892,fingolimod
+Fingolimod HCl,Tascenso ODT,Fingolimod Lauryl Sulfate,1012892,fingolimod
+Flavoxate HCl,Flavoxate HCl,Flavoxate HCl,4440,flavoxate
+Flecainide Acetate,Flecainide Acetate,Flecainide Acetate,4441,flecainide
+Fluconazole,Diflucan,Fluconazole,4450,fluconazole
+Fluconazole,Fluconazole,Fluconazole,4450,fluconazole
+Flucytosine,Flucytosine,Flucytosine,4451,flucytosine
+Fludrocortisone Acetate,Fludrocortisone Acetate,Fludrocortisone Acetate,4452,fludrocortisone
+Flunisolide,Flunisolide,Flunisolide,25120,flunisolide
+Fluocinolone Acetonide,Derma-Smoothe-FS,Fluocinolone Acetonide,25126,fluocinolone
+Fluocinolone Acetonide,Fluocinolone Acetonide,Fluocinolone Acetonide,25126,fluocinolone
+Fluocinolone Acetonide Body,Derma-Smoothe-FS,Fluocinolone Acetonide,25126,fluocinolone
+Fluocinolone Acetonide Body,Fluocinolone Acetonide,Fluocinolone Acetonide,25126,fluocinolone
+Fluocinolone Acetonide Scalp,Derma-Smoothe-FS,Fluocinolone Acetonide,25126,fluocinolone
+Fluocinolone Acetonide Scalp,Fluocinolone Acetonide,Fluocinolone Acetonide,25126,fluocinolone
+Fluocinonide,Fluocinonide,Fluocinonide,4462,fluocinonide
+Fluocinonide,Vanos,Fluocinonide,4462,fluocinonide
+Fluocinonide Emulsified Base,Fluocinonide,Fluocinonide,4462,fluocinonide
+Fluocinonide Emulsified Base,Vanos,Fluocinonide,4462,fluocinonide
+Fluorouracil,Efudex,Fluorouracil,4492,fluorouracil
+Fluorouracil,Fluorouracil*,Fluorouracil,4492,fluorouracil
+Fluorouracil,Tolak,Fluorouracil,4492,fluorouracil
+Fluoxetine,Fluoxetine Dr,Fluoxetine HCl,4493,fluoxetine
+Fluoxetine,Fluoxetine HCl,Fluoxetine HCl,4493,fluoxetine
+Fluoxetine,Prozac,Fluoxetine HCl,4493,fluoxetine
+Fluoxetine HCl,Fluoxetine Dr,Fluoxetine HCl,4493,fluoxetine
+Fluoxetine HCl,Fluoxetine HCl,Fluoxetine HCl,4493,fluoxetine
+Fluoxetine HCl,Prozac,Fluoxetine HCl,4493,fluoxetine
+Fluphenazine HCl,Fluphenazine Decanoate,Fluphenazine Decanoate,4496,fluphenazine
+Fluphenazine HCl,Fluphenazine HCl*,Fluphenazine HCl,4496,fluphenazine
+Flurandrenolide,Cordran,Flurandrenolide,4500,flurandrenolide
+Flurandrenolide,Flurandrenolide,Flurandrenolide,4500,flurandrenolide
+Flurbiprofen,Flurbiprofen,Flurbiprofen,4502,flurbiprofen
+Flurbiprofen,Flurbiprofen Sodium,Flurbiprofen Sodium,4502,flurbiprofen
+Flurbiprofen Sodium,Flurbiprofen,Flurbiprofen,4502,flurbiprofen
+Flurbiprofen Sodium,Flurbiprofen Sodium,Flurbiprofen Sodium,4502,flurbiprofen
+Fluticasone Furoate-Vilanterol,Breo Ellipta,Fluticasone/Vilanterol,1424884|41126,vilanterol | fluticasone
+Fluticasone Furoate-Vilanterol,Fluticasone-Vilanterol,Fluticasone/Vilanterol,1424884|41126,vilanterol | fluticasone
+Fluticasone Propionate,Armonair Digihaler,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate,Arnuity Ellipta,Fluticasone Furoate,41126,fluticasone
+Fluticasone Propionate,Flovent Diskus,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate,Flovent HFA,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate,Fluticasone Propionate HFA,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate,Fluticasone Propionate*,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate,Xhance,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate (Inhalation),Armonair Digihaler,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate (Inhalation),Arnuity Ellipta,Fluticasone Furoate,41126,fluticasone
+Fluticasone Propionate (Inhalation),Flovent Diskus,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate (Inhalation),Flovent HFA,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate (Inhalation),Fluticasone Propionate HFA,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate (Inhalation),Fluticasone Propionate*,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate (Inhalation),Xhance,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate HFA,Armonair Digihaler,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate HFA,Arnuity Ellipta,Fluticasone Furoate,41126,fluticasone
+Fluticasone Propionate HFA,Flovent Diskus,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate HFA,Flovent HFA,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate HFA,Fluticasone Propionate HFA,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate HFA,Fluticasone Propionate*,Fluticasone Propionate,41126,fluticasone
+Fluticasone Propionate HFA,Xhance,Fluticasone Propionate,41126,fluticasone
+Fluvastatin Sodium,Fluvastatin ER,Fluvastatin Sodium,41127,fluvastatin
+Fluvastatin Sodium,Fluvastatin Sodium,Fluvastatin Sodium,41127,fluvastatin
+Fluvastatin Sodium,Lescol XL,Fluvastatin Sodium,41127,fluvastatin
+Fluvastatin Sodium ER,Fluvastatin ER,Fluvastatin Sodium,41127,fluvastatin
+Fluvastatin Sodium ER,Fluvastatin Sodium,Fluvastatin Sodium,41127,fluvastatin
+Fluvastatin Sodium ER,Lescol XL,Fluvastatin Sodium,41127,fluvastatin
+Fluvoxamine Maleate,Fluvoxamine Maleate,Fluvoxamine Maleate,42355,fluvoxamine
+Fluvoxamine Maleate,Fluvoxamine Maleate ER,Fluvoxamine Maleate,42355,fluvoxamine
+Fluvoxamine Maleate ER,Fluvoxamine Maleate,Fluvoxamine Maleate,42355,fluvoxamine
+Fluvoxamine Maleate ER,Fluvoxamine Maleate ER,Fluvoxamine Maleate,42355,fluvoxamine
+Folic Acid,Folic Acid*,Folic Acid,4511,folic acid
+Formoterol Fumarate,Formoterol Fumarate,Formoterol Fumarate,25255,formoterol
+Formoterol Fumarate,Perforomist,Formoterol Fumarate,25255,formoterol
+Fosamprenavir Calcium,Fosamprenavir Calcium,Fosamprenavir Calcium,358262,fosamprenavir
+Fosamprenavir Calcium,Lexiva,Fosamprenavir Calcium,358262,fosamprenavir
+Fosfomycin Tromethamine,Fosfomycin Tromethamine,Fosfomycin Tromethamine,4550,fosfomycin
+Fosinopril Sodium,Fosinopril Sodium,Fosinopril Sodium,50166,fosinopril
+Fosinopril Sodium-HCTZ,Fosinopril-Hydrochlorothiazide,Fosinopril/Hydrochlorothiazide,50166|5487,fosinopril | hydrochlorothiazide
+Frovatriptan Succinate,Frova,Frovatriptan Succinate,228783,frovatriptan
+Frovatriptan Succinate,Frovatriptan Succinate,Frovatriptan Succinate,228783,frovatriptan
+Furosemide,Furoscix,Furosemide,4603,furosemide
+Furosemide,Furosemide*,Furosemide,4603,furosemide
+Furosemide,Lasix,Furosemide,4603,furosemide
+Galantamine Hydrobromide,Galantamine ER,Galantamine HBr,4637,galantamine
+Galantamine Hydrobromide,Galantamine HBr,Galantamine HBr,4637,galantamine
+Galantamine Hydrobromide,Galantamine Hydrobromide,Galantamine HBr,4637,galantamine
+Galantamine Hydrobromide ER,Galantamine ER,Galantamine HBr,4637,galantamine
+Galantamine Hydrobromide ER,Galantamine HBr,Galantamine HBr,4637,galantamine
+Galantamine Hydrobromide ER,Galantamine Hydrobromide,Galantamine HBr,4637,galantamine
+Gatifloxacin,Gatifloxacin,Gatifloxacin,228476,gatifloxacin
+Gefitinib,Gefitinib,Gefitinib,328134,gefitinib
+Gefitinib,Iressa,Gefitinib,328134,gefitinib
+Gemfibrozil,Gemfibrozil,Gemfibrozil,4719,gemfibrozil
+Gemfibrozil,Lopid,Gemfibrozil,4719,gemfibrozil
+Gentamicin Sulfate,Gentak,Gentamicin Sulfate,1596450,gentamicin
+Gentamicin Sulfate,Gentamicin Sulfate*,Gentamicin Sulfate,1596450,gentamicin
+Glatopa (Glatiramer Acetate),Copaxone,Glatiramer Acetate,214582,glatiramer
+Glatopa (Glatiramer Acetate),Glatiramer Acetate,Glatiramer Acetate,214582,glatiramer
+Glatopa (Glatiramer Acetate),Glatopa,Glatiramer Acetate,214582,glatiramer
+Glimepiride,Glimepiride,Glimepiride,25789,glimepiride
+Glipizide,Glipizide,Glipizide,4821,glipizide
+Glipizide,Glipizide ER,Glipizide,4821,glipizide
+Glipizide,Glipizide XL,Glipizide,4821,glipizide
+Glipizide,Glucotrol XL,Glipizide,4821,glipizide
+Glipizide Extended Release (ER),Glipizide,Glipizide,4821,glipizide
+Glipizide Extended Release (ER),Glipizide ER,Glipizide,4821,glipizide
+Glipizide Extended Release (ER),Glipizide XL,Glipizide,4821,glipizide
+Glipizide Extended Release (ER),Glucotrol XL,Glipizide,4821,glipizide
+Glipizide-Metformin HCl,Glipizide-Metformin,Glipizide/Metformin HCl,4821|6809,glipizide | metformin
+Glucagon,Baqsimi,Glucagon,4832,glucagon
+Glucagon,Glucagen,Glucagon,4832,glucagon
+Glucagon,Glucagon Emergency Kit,Glucagon,4832,glucagon
+Glucagon,Glucagon Emergency Kit,Glucagon HCl,4832,glucagon
+Glucagon,Gvoke,Glucagon,4832,glucagon
+Glucagon,Gvoke Hypopen 1-Pack,Glucagon,4832,glucagon
+Glucagon,Gvoke Hypopen 2-Pack,Glucagon,4832,glucagon
+Glucagon,Gvoke PFS 1-Pack Syringe,Glucagon,4832,glucagon
+Glucagon,Gvoke PFS 2-Pack Syringe,Glucagon,4832,glucagon
+Glyburide,Glyburide,Glyburide,4815,glyburide
+Glyburide Micronized,Glyburide,Glyburide,4815,glyburide
+Glyburide-Metformin,Glyburide-Metformin HCl,Glyburide/Metformin HCl,4815|6809,glyburide | metformin
+Glycopyrrolate,Cuvposa,Glycopyrrolate,1546438,glycopyrronium
+Glycopyrrolate,Glycate,Glycopyrrolate,1546438,glycopyrronium
+Glycopyrrolate,Glycopyrrolate*,Glycopyrrolate,1546438,glycopyrronium
+Glycopyrrolate,Qbrexza,Glycopyrronium Tosylate,1546438,glycopyrronium
+Granisetron HCl,Granisetron HCl*,Granisetron HCl,26237,granisetron
+Granisetron HCl,Sancuso,Granisetron,26237,granisetron
+Granisetron HCl,Sustol,Granisetron,26237,granisetron
+Guanfacine HCl,Guanfacine HCl,Guanfacine HCl,40114,guanfacine
+Guanfacine HCl,Guanfacine HCl ER,Guanfacine HCl,40114,guanfacine
+Guanfacine HCl,Intuniv,Guanfacine HCl,40114,guanfacine
+Guanfacine HCl Extended Release (ER),Guanfacine HCl,Guanfacine HCl,40114,guanfacine
+Guanfacine HCl Extended Release (ER),Guanfacine HCl ER,Guanfacine HCl,40114,guanfacine
+Guanfacine HCl Extended Release (ER),Intuniv,Guanfacine HCl,40114,guanfacine
+Halobetasol Propionate,Bryhali,Halobetasol Propionate,41208,halobetasol
+Halobetasol Propionate,Halobetasol Propionate,Halobetasol Propionate,41208,halobetasol
+Haloperidol,Haldol Decanoate 100,Haloperidol Decanoate,5093,haloperidol
+Haloperidol,Haldol Decanoate 50,Haloperidol Decanoate,5093,haloperidol
+Haloperidol,Haloperidol,Haloperidol,5093,haloperidol
+Haloperidol,Haloperidol Decanoate,Haloperidol Decanoate,5093,haloperidol
+Haloperidol,Haloperidol Decanoate 100,Haloperidol Decanoate,5093,haloperidol
+Haloperidol,Haloperidol Lactate*,Haloperidol Lactate,5093,haloperidol
+Hydralazine,Hydralazine HCl*,Hydralazine HCl,5470,hydralazine
+Hydrochlorothiazide,Hydrochlorothiazide,Hydrochlorothiazide,5487,hydrochlorothiazide
+Hydrocortisone,Ala-Cort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Ala-Scalp,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Anusol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Cortef,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Cortenema,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Cortifoam,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone,Hydrocortisone Acetate,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone,Hydrocortisone Butyrate,Hydrocortisone Butyrate,5492,hydrocortisone
+Hydrocortisone,Hydrocortisone Valerate,Hydrocortisone Valerate,5492,hydrocortisone
+Hydrocortisone,Hydrocortisone*,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Pandel,Hydrocortisone Probutate,5492,hydrocortisone
+Hydrocortisone,Procto-Med HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Proctocort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Proctosol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Proctozone-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone,Texacort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Ala-Cort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Ala-Scalp,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Anusol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Cortef,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Cortenema,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Cortifoam,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone (Perianal),Hydrocortisone Acetate,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone (Perianal),Hydrocortisone Butyrate,Hydrocortisone Butyrate,5492,hydrocortisone
+Hydrocortisone (Perianal),Hydrocortisone Valerate,Hydrocortisone Valerate,5492,hydrocortisone
+Hydrocortisone (Perianal),Hydrocortisone*,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Pandel,Hydrocortisone Probutate,5492,hydrocortisone
+Hydrocortisone (Perianal),Procto-Med HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Proctocort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Proctosol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Proctozone-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone (Perianal),Texacort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Ace-Pramoxine,Analpram HC*,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone
+Hydrocortisone Ace-Pramoxine,Epifoam,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone
+Hydrocortisone Ace-Pramoxine,Hydrocortisone-Pramoxine,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone
+Hydrocortisone Ace-Pramoxine,Pramosone,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone
+Hydrocortisone Ace-Pramoxine,Proctofoam-HC,Hydrocortisone/Pramoxine,34347|5492,pramoxine | hydrocortisone
+Hydrocortisone Butyrate,Ala-Cort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Ala-Scalp,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Anusol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Cortef,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Cortenema,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Cortifoam,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone Butyrate,Hydrocortisone Acetate,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone Butyrate,Hydrocortisone Butyrate,Hydrocortisone Butyrate,5492,hydrocortisone
+Hydrocortisone Butyrate,Hydrocortisone Valerate,Hydrocortisone Valerate,5492,hydrocortisone
+Hydrocortisone Butyrate,Hydrocortisone*,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Pandel,Hydrocortisone Probutate,5492,hydrocortisone
+Hydrocortisone Butyrate,Procto-Med HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Proctocort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Proctosol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Proctozone-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Butyrate,Texacort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Ala-Cort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Ala-Scalp,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Anusol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Cortef,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Cortenema,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Cortifoam,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone Perianal,Hydrocortisone Acetate,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone Perianal,Hydrocortisone Butyrate,Hydrocortisone Butyrate,5492,hydrocortisone
+Hydrocortisone Perianal,Hydrocortisone Valerate,Hydrocortisone Valerate,5492,hydrocortisone
+Hydrocortisone Perianal,Hydrocortisone*,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Pandel,Hydrocortisone Probutate,5492,hydrocortisone
+Hydrocortisone Perianal,Procto-Med HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Proctocort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Proctosol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Proctozone-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Perianal,Texacort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Ala-Cort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Ala-Scalp,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Anusol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Cortef,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Cortenema,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Cortifoam,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone Valerate,Hydrocortisone Acetate,Hydrocortisone Acetate,5492,hydrocortisone
+Hydrocortisone Valerate,Hydrocortisone Butyrate,Hydrocortisone Butyrate,5492,hydrocortisone
+Hydrocortisone Valerate,Hydrocortisone Valerate,Hydrocortisone Valerate,5492,hydrocortisone
+Hydrocortisone Valerate,Hydrocortisone*,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Pandel,Hydrocortisone Probutate,5492,hydrocortisone
+Hydrocortisone Valerate,Procto-Med HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Proctocort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Proctosol-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Proctozone-HC,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone Valerate,Texacort,Hydrocortisone,5492,hydrocortisone
+Hydrocortisone-Acetic Acid,Hydrocortisone-Acetic Acid,Hydrocortisone/Acetic Acid,168|5492,acetic acid | hydrocortisone
+Hydroxychloroquine Sulfate,Hydroxychloroquine Sulfate,Hydroxychloroquine Sulfate,5521,hydroxychloroquine
+Hydroxychloroquine Sulfate,Plaquenil,Hydroxychloroquine Sulfate,5521,hydroxychloroquine
+Hydroxychloroquine Sulfate,Sovuna,Hydroxychloroquine Sulfate,5521,hydroxychloroquine
+Hydroxyurea,Droxia,Hydroxyurea,5552,hydroxyurea
+Hydroxyurea,Hydrea,Hydroxyurea,5552,hydroxyurea
+Hydroxyurea,Hydroxyurea,Hydroxyurea,5552,hydroxyurea
+Hydroxyurea,Siklos,Hydroxyurea,5552,hydroxyurea
+Hydroxyzine HCl,Hydroxyzine HCl*,Hydroxyzine HCl,5553,hydroxyzine
+Hydroxyzine HCl,Hydroxyzine Pamoate,Hydroxyzine Pamoate,5553,hydroxyzine
+Hydroxyzine HCl,Vistaril,Hydroxyzine Pamoate,5553,hydroxyzine
+Hydroxyzine Pamoate,Hydroxyzine HCl*,Hydroxyzine HCl,5553,hydroxyzine
+Hydroxyzine Pamoate,Hydroxyzine Pamoate,Hydroxyzine Pamoate,5553,hydroxyzine
+Hydroxyzine Pamoate,Vistaril,Hydroxyzine Pamoate,5553,hydroxyzine
+Hyoscyamine Sulfate,Hyoscyamine Sulfate ER,Hyoscyamine Sulfate,153970,hyoscyamine
+Hyoscyamine Sulfate,Hyoscyamine Sulfate*,Hyoscyamine Sulfate,153970,hyoscyamine
+Hyoscyamine Sulfate,Levsin*,Hyoscyamine Sulfate,153970,hyoscyamine
+Hyoscyamine Sulfate,Levsin-Sl,Hyoscyamine Sulfate,153970,hyoscyamine
+Hyoscyamine Sulfate,Nulev,Hyoscyamine Sulfate,153970,hyoscyamine
+Hyoscyamine Sulfate,Oscimin,Hyoscyamine Sulfate,153970,hyoscyamine
+Hyoscyamine Sulfate,Oscimin Sl,Hyoscyamine Sulfate,153970,hyoscyamine
+Ibandronate Sodium,Ibandronate Sodium*,Ibandronate Sodium,115264,ibandronate
+Ibuprofen,Caldolor,Ibuprofen,5640,ibuprofen
+Ibuprofen,Ibu,Ibuprofen,5640,ibuprofen
+Ibuprofen,Ibuprofen,Ibuprofen,5640,ibuprofen
+Ibuprofen-Famotidine,Duexis,Ibuprofen/FAmotidine,4278|5640,famotidine | ibuprofen
+Ibuprofen-Famotidine,Ibuprofen-Famotidine,Ibuprofen/FAmotidine,4278|5640,famotidine | ibuprofen
+Icosapent Ethyl,Icosapent Ethyl,Icosapent Ethyl,1304974,icosapent ethyl
+Icosapent Ethyl,Vascepa,Icosapent Ethyl,1304974,icosapent ethyl
+Imatinib,Gleevec,Imatinib Mesylate,282388,imatinib
+Imatinib,Imatinib Mesylate,Imatinib Mesylate,282388,imatinib
+Imipramine HCl,Imipramine HCl,Imipramine HCl,5691,imipramine
+Imipramine HCl,Imipramine Pamoate,Imipramine Pamoate,5691,imipramine
+Imipramine Pamoate,Imipramine HCl,Imipramine HCl,5691,imipramine
+Imipramine Pamoate,Imipramine Pamoate,Imipramine Pamoate,5691,imipramine
+Imiquimod,Imiquimod,Imiquimod,59943,imiquimod
+Imiquimod,Zyclara,Imiquimod,59943,imiquimod
+Imiquimod Pump,Imiquimod,Imiquimod,59943,imiquimod
+Imiquimod Pump,Zyclara,Imiquimod,59943,imiquimod
+Indapamide,Indapamide,Indapamide,5764,indapamide
+Indomethacin,Indocin*,Indomethacin,5781,indomethacin
+Indomethacin,Indomethacin ER,Indomethacin,5781,indomethacin
+Indomethacin,Indomethacin*,Indomethacin,5781,indomethacin
+Indomethacin Extended Release (ER),Indocin*,Indomethacin,5781,indomethacin
+Indomethacin Extended Release (ER),Indomethacin ER,Indomethacin,5781,indomethacin
+Indomethacin Extended Release (ER),Indomethacin*,Indomethacin,5781,indomethacin
+Ipratropium Bromide,Atrovent HFA,Ipratropium Bromide,7213,ipratropium
+Ipratropium Bromide,Ipratropium Bromide*,Ipratropium Bromide,7213,ipratropium
+Ipratropium-Albuterol,Combivent Respimat,Ipratropium/Albuterol Sulfate,435|7213,albuterol | ipratropium
+Ipratropium-Albuterol,Ipratropium-Albuterol,Ipratropium/Albuterol Sulfate,435|7213,albuterol | ipratropium
+Irbesartan,Avapro,Irbesartan,83818,irbesartan
+Irbesartan,Irbesartan,Irbesartan,83818,irbesartan
+Irbesartan-Hydrochlorothiazide,Avalide,Irbesartan/Hydrochlorothiazide,5487|83818,hydrochlorothiazide | irbesartan
+Irbesartan-Hydrochlorothiazide,Irbesartan-Hydrochlorothiazide,Irbesartan/Hydrochlorothiazide,5487|83818,hydrochlorothiazide | irbesartan
+Isoniazid,Isoniazid,Isoniazid,6038,isoniazid
+Isosorbide Dinitrate,Isordil,Isosorbide Dinitrate,6058,isosorbide dinitrate
+Isosorbide Dinitrate,Isordil Titradose,Isosorbide Dinitrate,6058,isosorbide dinitrate
+Isosorbide Dinitrate,Isosorbide Dinitrate,Isosorbide Dinitrate,6058,isosorbide dinitrate
+Isosorbide Mononitrate,Isosorbide Mononitrate,Isosorbide Mononitrate,6057,isosorbide
+Isosorbide Mononitrate,Isosorbide Mononitrate ER,Isosorbide Mononitrate,6057,isosorbide
+Isosorbide Mononitrate Extended Release (ER),Isosorbide Mononitrate,Isosorbide Mononitrate,6057,isosorbide
+Isosorbide Mononitrate Extended Release (ER),Isosorbide Mononitrate ER,Isosorbide Mononitrate,6057,isosorbide
+Isradipine,Isradipine,Isradipine,33910,isradipine
+Itraconazole,Itraconazole,Itraconazole,28031,itraconazole
+Itraconazole,Sporanox,Itraconazole,28031,itraconazole
+Itraconazole,Tolsura,Itraconazole,28031,itraconazole
+Ivabradine HCl,Corlanor,IVabradine HCl,1649480,ivabradine
+Ivabradine HCl,IVabradine HCl,IVabradine HCl,1649480,ivabradine
+Ivermectin,IVermectin*,IVermectin,6069,ivermectin
+Ivermectin,Soolantra,IVermectin,6069,ivermectin
+Ivermectin,Stromectol,IVermectin,6069,ivermectin
+Ketoconazole,Ketoconazole*,Ketoconazole,6135,ketoconazole
+Ketoconazole,Ketodan,Ketoconazole,6135,ketoconazole
+Ketoconazole,Recorlev,Levoketoconazole,6135,ketoconazole
+Ketoprofen,Ketoprofen,Ketoprofen,6142,ketoprofen
+Ketorolac Tromethamine,Acular,Ketorolac Tromethamine,35827,ketorolac
+Ketorolac Tromethamine,Acular Ls,Ketorolac Tromethamine,35827,ketorolac
+Ketorolac Tromethamine,Ketorolac Tromethamine*,Ketorolac Tromethamine,35827,ketorolac
+Ketorolac Tromethamine,Sprix,Ketorolac Tromethamine,35827,ketorolac
+Labetalol HCl,Labetalol HCl*,Labetalol HCl,6185,labetalol
+Lactic Acid (Ammonium Lactate),Ammonium Lactate,Ammonium Lactate,114202,lactate
+Lactulose,Constulose,Lactulose,6218,lactulose
+Lactulose,Enulose,Lactulose,6218,lactulose
+Lactulose,Generlac,Lactulose,6218,lactulose
+Lactulose,Kristalose,Lactulose,6218,lactulose
+Lactulose,Lactulose,Lactulose,6218,lactulose
+Lamivudine,Epivir,Lamivudine,68244,lamivudine
+Lamivudine,Lamivudine,Lamivudine,68244,lamivudine
+Lamivudine,Lamivudine Hbv,Lamivudine,68244,lamivudine
+Lamivudine-Zidovudine,Combivir,Lamivudine/Zidovudine,11413|68244,zidovudine | lamivudine
+Lamivudine-Zidovudine,Lamivudine-Zidovudine,Lamivudine/Zidovudine,11413|68244,zidovudine | lamivudine
+Lamotrigine,Lamictal,Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamictal (Orange),Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamictal ODT,Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamictal XR,Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamotrigine,Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamotrigine (Blue),Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamotrigine (Green),Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamotrigine (Orange),Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamotrigine ER,Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamotrigine ODT,Lamotrigine,28439,lamotrigine
+Lamotrigine,Lamotrigine ODT (Orange),Lamotrigine,28439,lamotrigine
+Lamotrigine,Subvenite,Lamotrigine,28439,lamotrigine
+Lamotrigine,Subvenite (Blue),Lamotrigine,28439,lamotrigine
+Lamotrigine,Subvenite (Green),Lamotrigine,28439,lamotrigine
+Lamotrigine,Subvenite (Orange),Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamictal,Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamictal (Orange),Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamictal ODT,Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamictal XR,Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamotrigine,Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamotrigine (Blue),Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamotrigine (Green),Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamotrigine (Orange),Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamotrigine ER,Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamotrigine ODT,Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Lamotrigine ODT (Orange),Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Subvenite,Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Subvenite (Blue),Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Subvenite (Green),Lamotrigine,28439,lamotrigine
+Lamotrigine Extended Release (ER),Subvenite (Orange),Lamotrigine,28439,lamotrigine
+Lansoprazole DR Orally Disintegrating Tablets (ODT),Lansoprazole,Lansoprazole,17128,lansoprazole
+Lansoprazole DR Orally Disintegrating Tablets (ODT),Prevacid,Lansoprazole,17128,lansoprazole
+Lansoprazole Delayed Release (DR),Lansoprazole,Lansoprazole,17128,lansoprazole
+Lansoprazole Delayed Release (DR),Prevacid,Lansoprazole,17128,lansoprazole
+Lanthanum Carbonate,Fosrenol,Lanthanum Carbonate,234416,lanthanum carbonate
+Lanthanum Carbonate,Lanthanum Carbonate,Lanthanum Carbonate,234416,lanthanum carbonate
+Lapatinib Ditosylate,Lapatinib,Lapatinib Ditosylate,480167,lapatinib
+Lapatinib Ditosylate,Tykerb,Lapatinib Ditosylate,480167,lapatinib
+Latanoprost,Latanoprost,Latanoprost,43611,latanoprost
+Latanoprost,Xalatan,Latanoprost,43611,latanoprost
+Leflunomide,Arava,Leflunomide,27169,leflunomide
+Leflunomide,Leflunomide,Leflunomide,27169,leflunomide
+Letrozole,Femara,Letrozole,72965,letrozole
+Letrozole,Letrozole,Letrozole,72965,letrozole
+Leucovorin Calcium,Leucovorin Calcium*,Leucovorin Calcium,6313,leucovorin
+Leuprolide Acetate,Eligard,Leuprolide Acetate,42375,leuprolide
+Leuprolide Acetate,Leuprolide Acetate,Leuprolide Acetate,42375,leuprolide
+Leuprolide Acetate,Leuprolide Depot,Leuprolide Acetate,42375,leuprolide
+Leuprolide Acetate,Lupron Depot,Leuprolide Acetate,42375,leuprolide
+Leuprolide Acetate,Lupron Depot-Ped,Leuprolide Acetate,42375,leuprolide
+Levalbuterol HCl,Levalbuterol Concentrate,Levalbuterol HCl,237159,levalbuterol
+Levalbuterol HCl,Levalbuterol HCl,Levalbuterol HCl,237159,levalbuterol
+Levalbuterol HCl,Levalbuterol Tartrate HFA,Levalbuterol Tartrate,237159,levalbuterol
+Levalbuterol HCl,Xopenex HFA,Levalbuterol Tartrate,237159,levalbuterol
+Levalbuterol Tartrate,Levalbuterol Concentrate,Levalbuterol HCl,237159,levalbuterol
+Levalbuterol Tartrate,Levalbuterol HCl,Levalbuterol HCl,237159,levalbuterol
+Levalbuterol Tartrate,Levalbuterol Tartrate HFA,Levalbuterol Tartrate,237159,levalbuterol
+Levalbuterol Tartrate,Xopenex HFA,Levalbuterol Tartrate,237159,levalbuterol
+Levetiracetam,Keppra XR,Levetiracetam,114477,levetiracetam
+Levetiracetam,Keppra*,Levetiracetam,114477,levetiracetam
+Levetiracetam,Levetiracetam ER,Levetiracetam,114477,levetiracetam
+Levetiracetam,Levetiracetam*,Levetiracetam,114477,levetiracetam
+Levetiracetam,Roweepra,Levetiracetam,114477,levetiracetam
+Levetiracetam,Spritam,Levetiracetam,114477,levetiracetam
+Levetiracetam Extended Release (ER),Keppra XR,Levetiracetam,114477,levetiracetam
+Levetiracetam Extended Release (ER),Keppra*,Levetiracetam,114477,levetiracetam
+Levetiracetam Extended Release (ER),Levetiracetam ER,Levetiracetam,114477,levetiracetam
+Levetiracetam Extended Release (ER),Levetiracetam*,Levetiracetam,114477,levetiracetam
+Levetiracetam Extended Release (ER),Roweepra,Levetiracetam,114477,levetiracetam
+Levetiracetam Extended Release (ER),Spritam,Levetiracetam,114477,levetiracetam
+Levobunolol HCl,Levobunolol HCl,Levobunolol HCl,1813,levobunolol
+Levocarnitine,Carnitor SF,Levocarnitine,42955,levocarnitine
+Levocarnitine,Carnitor*,Levocarnitine,42955,levocarnitine
+Levocarnitine,Levocarnitine SF,Levocarnitine,42955,levocarnitine
+Levocarnitine,Levocarnitine*,Levocarnitine,42955,levocarnitine
+Levocetirizine Dihydrochloride,Levocetirizine Dihydrochloride,Levocetirizine Dihydrochloride,356887,levocetirizine
+Levofloxacin,Levofloxacin*,Levofloxacin,82122,levofloxacin
+Levonorgestrel,Kyleena,Levonorgestrel,6373,levonorgestrel
+Levonorgestrel,Liletta,Levonorgestrel,6373,levonorgestrel
+Levonorgestrel,Mirena,Levonorgestrel,6373,levonorgestrel
+Levonorgestrel,Skyla,Levonorgestrel,6373,levonorgestrel
+Levothyroxine,Ermeza,Levothyroxine Sodium,10582,levothyroxine
+Levothyroxine,Euthyrox,Levothyroxine Sodium,10582,levothyroxine
+Levothyroxine,Levo-T,Levothyroxine Sodium,10582,levothyroxine
+Levothyroxine,Levothyroxine Sodium*,Levothyroxine Sodium,10582,levothyroxine
+Levothyroxine,Levoxyl,Levothyroxine Sodium,10582,levothyroxine
+Levothyroxine,Synthroid,Levothyroxine Sodium,10582,levothyroxine
+Levothyroxine,Thyquidity,Levothyroxine Sodium,10582,levothyroxine
+Levothyroxine,Tirosint,Levothyroxine Sodium,10582,levothyroxine
+Levothyroxine,Tirosint-Sol,Levothyroxine Sodium,10582,levothyroxine
+Levothyroxine,Unithroid,Levothyroxine Sodium,10582,levothyroxine
+Lidocaine,Dermacinrx Lidocan,Lidocaine,6387,lidocaine
+Lidocaine,Dermacinrx Lidogel,Lidocaine HCl,6387,lidocaine
+Lidocaine,Glydo,Lidocaine HCl,6387,lidocaine
+Lidocaine,Lidocaine,Lidocaine,6387,lidocaine
+Lidocaine,Lidocaine HCl Viscous,Lidocaine HCl,6387,lidocaine
+Lidocaine,Lidocaine HCl*,Lidocaine HCl,6387,lidocaine
+Lidocaine,Lidocan III,Lidocaine,6387,lidocaine
+Lidocaine,Lidocan IV,Lidocaine,6387,lidocaine
+Lidocaine,Lidocan V,Lidocaine,6387,lidocaine
+Lidocaine,Lidoderm,Lidocaine,6387,lidocaine
+Lidocaine,Tridacaine III,Lidocaine,6387,lidocaine
+Lidocaine,Xylocaine,Lidocaine HCl,6387,lidocaine
+Lidocaine,Ztlido,Lidocaine,6387,lidocaine
+Lidocaine HCl,Dermacinrx Lidocan,Lidocaine,6387,lidocaine
+Lidocaine HCl,Dermacinrx Lidogel,Lidocaine HCl,6387,lidocaine
+Lidocaine HCl,Glydo,Lidocaine HCl,6387,lidocaine
+Lidocaine HCl,Lidocaine,Lidocaine,6387,lidocaine
+Lidocaine HCl,Lidocaine HCl Viscous,Lidocaine HCl,6387,lidocaine
+Lidocaine HCl,Lidocaine HCl*,Lidocaine HCl,6387,lidocaine
+Lidocaine HCl,Lidocan III,Lidocaine,6387,lidocaine
+Lidocaine HCl,Lidocan IV,Lidocaine,6387,lidocaine
+Lidocaine HCl,Lidocan V,Lidocaine,6387,lidocaine
+Lidocaine HCl,Lidoderm,Lidocaine,6387,lidocaine
+Lidocaine HCl,Tridacaine III,Lidocaine,6387,lidocaine
+Lidocaine HCl,Xylocaine,Lidocaine HCl,6387,lidocaine
+Lidocaine HCl,Ztlido,Lidocaine,6387,lidocaine
+Lidocaine Prilocaine,Lidocaine-Prilocaine,Lidocaine/Prilocaine,6387|8686,lidocaine | prilocaine
+Linezolid,Linezolid,Linezolid,190376,linezolid
+Linezolid,Zyvox,Linezolid,190376,linezolid
+Liothyronine Sodium,Cytomel,Liothyronine Sodium,10814,liothyronine
+Liothyronine Sodium,Liothyronine Sodium*,Liothyronine Sodium,10814,liothyronine
+Liraglutide,Liraglutide,Liraglutide,475968,liraglutide
+Liraglutide,Victoza 2-Pak,Liraglutide,475968,liraglutide
+Liraglutide,Victoza 3-Pak,Liraglutide,475968,liraglutide
+Liraglutide -Weight Management,Liraglutide,Liraglutide,475968,liraglutide
+Liraglutide -Weight Management,Victoza 2-Pak,Liraglutide,475968,liraglutide
+Liraglutide -Weight Management,Victoza 3-Pak,Liraglutide,475968,liraglutide
+Lisinopril,Lisinopril,Lisinopril,29046,lisinopril
+Lisinopril,Qbrelis,Lisinopril,29046,lisinopril
+Lisinopril,Zestril,Lisinopril,29046,lisinopril
+Lisinopril / HCTZ,Lisinopril-Hydrochlorothiazide,Lisinopril/Hydrochlorothiazide,29046|5487,lisinopril | hydrochlorothiazide
+Lisinopril / HCTZ,Zestoretic,Lisinopril/Hydrochlorothiazide,29046|5487,lisinopril | hydrochlorothiazide
+Lithium Carbonate,Lithium Carbonate,Lithium Carbonate,42351,lithium carbonate
+Lithium Carbonate,Lithium Carbonate ER,Lithium Carbonate,42351,lithium carbonate
+Lithium Carbonate,Lithobid,Lithium Carbonate,42351,lithium carbonate
+Lithium Carbonate ER,Lithium Carbonate,Lithium Carbonate,42351,lithium carbonate
+Lithium Carbonate ER,Lithium Carbonate ER,Lithium Carbonate,42351,lithium carbonate
+Lithium Carbonate ER,Lithobid,Lithium Carbonate,42351,lithium carbonate
+Lithium Carbonate Extended Release (ER),Lithium Carbonate,Lithium Carbonate,42351,lithium carbonate
+Lithium Carbonate Extended Release (ER),Lithium Carbonate ER,Lithium Carbonate,42351,lithium carbonate
+Lithium Carbonate Extended Release (ER),Lithobid,Lithium Carbonate,42351,lithium carbonate
+Loperamide HCl,Loperamide,Loperamide HCl,6468,loperamide
+Lopinavir-Ritonavir,Kaletra,Lopinavir/Ritonavir,195088|85762,lopinavir | ritonavir
+Lopinavir-Ritonavir,Lopinavir-Ritonavir,Lopinavir/Ritonavir,195088|85762,lopinavir | ritonavir
+Losartan,Cozaar,Losartan Potassium,52175,losartan
+Losartan,Losartan Potassium,Losartan Potassium,52175,losartan
+Losartan / HCTZ,Hyzaar,Losartan/Hydrochlorothiazide,52175|5487,losartan | hydrochlorothiazide
+Losartan / HCTZ,Losartan-Hydrochlorothiazide,Losartan/Hydrochlorothiazide,52175|5487,losartan | hydrochlorothiazide
+Loteprednol Etabonate,Alrex,Loteprednol Etabonate,52177,loteprednol etabonate
+Loteprednol Etabonate,Eysuvis,Loteprednol Etabonate,52177,loteprednol etabonate
+Loteprednol Etabonate,Inveltys,Loteprednol Etabonate,52177,loteprednol etabonate
+Loteprednol Etabonate,Lotemax,Loteprednol Etabonate,52177,loteprednol etabonate
+Loteprednol Etabonate,Lotemax Sm,Loteprednol Etabonate,52177,loteprednol etabonate
+Loteprednol Etabonate,Loteprednol Etabonate,Loteprednol Etabonate,52177,loteprednol etabonate
+Lovastatin,Altoprev,Lovastatin,6472,lovastatin
+Lovastatin,Lovastatin,Lovastatin,6472,lovastatin
+Loxapine Succinate,Loxapine,Loxapine Succinate,6475,loxapine
+Lubiprostone,Amitiza,Lubiprostone,623033,lubiprostone
+Lubiprostone,Lubiprostone,Lubiprostone,623033,lubiprostone
+Lurasidone HCl,Latuda,Lurasidone HCl,1040028,lurasidone
+Lurasidone HCl,Lurasidone HCl,Lurasidone HCl,1040028,lurasidone
+Macitentan,Opsumit,Macitentan,1442132,macitentan
+Malathion,Malathion,Malathion,6606,malathion
+Maraviroc,Maraviroc,Maraviroc,620216,maraviroc
+Maraviroc,Selzentry,Maraviroc,620216,maraviroc
+Meclizine HCl,Meclizine HCl,Meclizine HCl,6676,meclizine
+Medroxyprogesterone Acetate,Depo-Provera,Medroxyprogesterone Acetate,6691,medroxyprogesterone
+Medroxyprogesterone Acetate,Depo-Subq Provera 104,Medroxyprogesterone Acetate,6691,medroxyprogesterone
+Medroxyprogesterone Acetate,Medroxyprogesterone Acetate*,Medroxyprogesterone Acetate,6691,medroxyprogesterone
+Medroxyprogesterone Acetate,Provera,Medroxyprogesterone Acetate,6691,medroxyprogesterone
+Mefenamic Acid,Mefenamic Acid,Mefenamic Acid,257844,mefenamate
+Mefloquine HCl,Mefloquine HCl,Mefloquine HCl,6694,mefloquine
+Megestrol Acetate,Megestrol Acetate,Megestrol Acetate,6703,megestrol
+Meloxicam,Meloxicam,Meloxicam,41493,meloxicam
+Memantine,Memantine HCl,Memantine HCl,6719,memantine
+Memantine,Memantine HCl ER,Memantine HCl,6719,memantine
+Memantine,Namenda,Memantine HCl,6719,memantine
+Memantine,Namenda XR,Memantine HCl,6719,memantine
+Memantine Extended Release (ER),Memantine HCl,Memantine HCl,6719,memantine
+Memantine Extended Release (ER),Memantine HCl ER,Memantine HCl,6719,memantine
+Memantine Extended Release (ER),Namenda,Memantine HCl,6719,memantine
+Memantine Extended Release (ER),Namenda XR,Memantine HCl,6719,memantine
+Mercaptopurine,Mercaptopurine,Mercaptopurine,103,mercaptopurine
+Mercaptopurine,Purixan,Mercaptopurine,103,mercaptopurine
+Mesalamine,Apriso,Mesalamine,52582,mesalamine
+Mesalamine,Canasa,Mesalamine,52582,mesalamine
+Mesalamine,Delzicol,Mesalamine,52582,mesalamine
+Mesalamine,Lialda,Mesalamine,52582,mesalamine
+Mesalamine,Mesalamine Dr,Mesalamine,52582,mesalamine
+Mesalamine,Mesalamine ER,Mesalamine,52582,mesalamine
+Mesalamine,Mesalamine*,Mesalamine,52582,mesalamine
+Mesalamine,Pentasa,Mesalamine,52582,mesalamine
+Mesalamine,Sfrowasa,Mesalamine,52582,mesalamine
+Mesalamine DR,Apriso,Mesalamine,52582,mesalamine
+Mesalamine DR,Canasa,Mesalamine,52582,mesalamine
+Mesalamine DR,Delzicol,Mesalamine,52582,mesalamine
+Mesalamine DR,Lialda,Mesalamine,52582,mesalamine
+Mesalamine DR,Mesalamine Dr,Mesalamine,52582,mesalamine
+Mesalamine DR,Mesalamine ER,Mesalamine,52582,mesalamine
+Mesalamine DR,Mesalamine*,Mesalamine,52582,mesalamine
+Mesalamine DR,Pentasa,Mesalamine,52582,mesalamine
+Mesalamine DR,Sfrowasa,Mesalamine,52582,mesalamine
+Mesalamine Extended Release (ER),Apriso,Mesalamine,52582,mesalamine
+Mesalamine Extended Release (ER),Canasa,Mesalamine,52582,mesalamine
+Mesalamine Extended Release (ER),Delzicol,Mesalamine,52582,mesalamine
+Mesalamine Extended Release (ER),Lialda,Mesalamine,52582,mesalamine
+Mesalamine Extended Release (ER),Mesalamine Dr,Mesalamine,52582,mesalamine
+Mesalamine Extended Release (ER),Mesalamine ER,Mesalamine,52582,mesalamine
+Mesalamine Extended Release (ER),Mesalamine*,Mesalamine,52582,mesalamine
+Mesalamine Extended Release (ER),Pentasa,Mesalamine,52582,mesalamine
+Mesalamine Extended Release (ER),Sfrowasa,Mesalamine,52582,mesalamine
+Metaxalone,Metaxalone,Metaxalone,59078,metaxalone
+Metformin,Glumetza,Metformin HCl,6809,metformin
+Metformin,Metformin ER Gastric,Metformin HCl,6809,metformin
+Metformin,Metformin ER Osmotic,Metformin HCl,6809,metformin
+Metformin,Metformin HCl,Metformin HCl,6809,metformin
+Metformin,Metformin HCl ER,Metformin HCl,6809,metformin
+Metformin Extended Release (ER),Glumetza,Metformin HCl,6809,metformin
+Metformin Extended Release (ER),Metformin ER Gastric,Metformin HCl,6809,metformin
+Metformin Extended Release (ER),Metformin ER Osmotic,Metformin HCl,6809,metformin
+Metformin Extended Release (ER),Metformin HCl,Metformin HCl,6809,metformin
+Metformin Extended Release (ER),Metformin HCl ER,Metformin HCl,6809,metformin
+Metformin HCl,Glumetza,Metformin HCl,6809,metformin
+Metformin HCl,Metformin ER Gastric,Metformin HCl,6809,metformin
+Metformin HCl,Metformin ER Osmotic,Metformin HCl,6809,metformin
+Metformin HCl,Metformin HCl,Metformin HCl,6809,metformin
+Metformin HCl,Metformin HCl ER,Metformin HCl,6809,metformin
+Metformin HCl ER (Mod),Glumetza,Metformin HCl,6809,metformin
+Metformin HCl ER (Mod),Metformin ER Gastric,Metformin HCl,6809,metformin
+Metformin HCl ER (Mod),Metformin ER Osmotic,Metformin HCl,6809,metformin
+Metformin HCl ER (Mod),Metformin HCl,Metformin HCl,6809,metformin
+Metformin HCl ER (Mod),Metformin HCl ER,Metformin HCl,6809,metformin
+Metformin HCl ER (Osm),Glumetza,Metformin HCl,6809,metformin
+Metformin HCl ER (Osm),Metformin ER Gastric,Metformin HCl,6809,metformin
+Metformin HCl ER (Osm),Metformin ER Osmotic,Metformin HCl,6809,metformin
+Metformin HCl ER (Osm),Metformin HCl,Metformin HCl,6809,metformin
+Metformin HCl ER (Osm),Metformin HCl ER,Metformin HCl,6809,metformin
+Methazolamide,Methazolamide,Methazolamide,6826,methazolamide
+Methenamine Hippurate,Methenamine Hippurate,Methenamine Hippurate,6832,methenamine
+Methenamine Hippurate,Methenamine Mandelate,Methenamine Mandelate,6832,methenamine
+Methimazole,Methimazole,Methimazole,6835,methimazole
+Methocarbamol,Methocarbamol*,Methocarbamol,6845,methocarbamol
+Methocarbamol,Tanlor,Methocarbamol,6845,methocarbamol
+Methotrexate,Methotrexate*,Methotrexate Sodium,6851,methotrexate
+Methotrexate,Trexall,Methotrexate Sodium,6851,methotrexate
+Methotrexate,Xatmep,Methotrexate,6851,methotrexate
+Methoxsalen Rapid,Methoxsalen,Methoxsalen,6854,methoxsalen
+Methscopolamine Bromide,Methscopolamine Bromide,Methscopolamine Bromide,89785,methscopolamine
+Methylergonovine Maleate,Methylergonovine Maleate*,Methylergonovine Maleate,6883,methylergonovine
+Methylprednisolone,Depo-Medrol,Methylprednisolone Acetate,6902,methylprednisolone
+Methylprednisolone,Medrol,Methylprednisolone,6902,methylprednisolone
+Methylprednisolone,Methylprednisolone,Methylprednisolone,6902,methylprednisolone
+Methylprednisolone,Methylprednisolone Acetate,Methylprednisolone Acetate,6902,methylprednisolone
+Metoclopramide HCl,Gimoti,Metoclopramide HCl,6915,metoclopramide
+Metoclopramide HCl,Metoclopramide HCl*,Metoclopramide HCl,6915,metoclopramide
+Metoclopramide HCl,Reglan,Metoclopramide HCl,6915,metoclopramide
+Metolazone,Metolazone,Metolazone,6916,metolazone
+Metoprolol Extended Release (ER),Kapspargo Sprinkle,Metoprolol Succinate,6918,metoprolol
+Metoprolol Extended Release (ER),Lopressor,Metoprolol Tartrate,6918,metoprolol
+Metoprolol Extended Release (ER),Metoprolol Succinate,Metoprolol Succinate,6918,metoprolol
+Metoprolol Extended Release (ER),Metoprolol Tartrate*,Metoprolol Tartrate,6918,metoprolol
+Metoprolol Extended Release (ER),Toprol XL,Metoprolol Succinate,6918,metoprolol
+Metoprolol Tartrate,Kapspargo Sprinkle,Metoprolol Succinate,6918,metoprolol
+Metoprolol Tartrate,Lopressor,Metoprolol Tartrate,6918,metoprolol
+Metoprolol Tartrate,Metoprolol Succinate,Metoprolol Succinate,6918,metoprolol
+Metoprolol Tartrate,Metoprolol Tartrate*,Metoprolol Tartrate,6918,metoprolol
+Metoprolol Tartrate,Toprol XL,Metoprolol Succinate,6918,metoprolol
+Metoprolol-Hydrochlorothiazide,Metoprolol-Hydrochlorothiazide,Metoprolol/Hydrochlorothiazide,5487|6918,hydrochlorothiazide | metoprolol
+Metronidazole,Flagyl,Metronidazole,6922,metronidazole
+Metronidazole,Metrogel,Metronidazole,6922,metronidazole
+Metronidazole,Metronidazole*,Metronidazole,6922,metronidazole
+Metronidazole,Noritate,Metronidazole,6922,metronidazole
+Metronidazole,Nuvessa,Metronidazole,6922,metronidazole
+Metronidazole,Vandazole,Metronidazole,6922,metronidazole
+Metyrosine,Demser,Metyrosine,266604,metyrosine
+Metyrosine,Metyrosine,Metyrosine,266604,metyrosine
+Mexiletine HCl,Mexiletine HCl,Mexiletine HCl,6926,mexiletine
+Miconazole 3,Miconazole 3,Miconazole Nitrate,6932,miconazole
+Miconazole Antifungal,Miconazole 3,Miconazole Nitrate,6932,miconazole
+Miconazole Nitrate,Miconazole 3,Miconazole Nitrate,6932,miconazole
+Midodrine HCl,Midodrine HCl,Midodrine HCl,6963,midodrine
+Miglitol,Miglitol,Miglitol,30009,miglitol
+Miglustat,Miglustat,Miglustat,402316,miglustat
+Miglustat,Opfolda,Miglustat,402316,miglustat
+Miglustat,Zavesca,Miglustat,402316,miglustat
+Milnacipran HCl,Savella,Milnacipran HCl,588250,milnacipran
+Minocycline HCl,Amzeeq,Minocycline HCl,6980,minocycline
+Minocycline HCl,Minocin*,Minocycline HCl,6980,minocycline
+Minocycline HCl,Minocycline HCl,Minocycline HCl,6980,minocycline
+Minocycline HCl,Minocycline HCl ER,Minocycline HCl,6980,minocycline
+Minocycline HCl,Zilxi,Minocycline HCl,6980,minocycline
+Minocycline HCl ER,Amzeeq,Minocycline HCl,6980,minocycline
+Minocycline HCl ER,Minocin*,Minocycline HCl,6980,minocycline
+Minocycline HCl ER,Minocycline HCl,Minocycline HCl,6980,minocycline
+Minocycline HCl ER,Minocycline HCl ER,Minocycline HCl,6980,minocycline
+Minocycline HCl ER,Zilxi,Minocycline HCl,6980,minocycline
+Minoxidil,Minoxidil,Minoxidil,6984,minoxidil
+Mirabegron ER,Mirabegron ER,Mirabegron,1300786,mirabegron
+Mirabegron ER,Myrbetriq,Mirabegron,1300786,mirabegron
+Mirtazapine,Mirtazapine,Mirtazapine,15996,mirtazapine
+Mirtazapine,Remeron,Mirtazapine,15996,mirtazapine
+Mirtazapine ODT,Mirtazapine,Mirtazapine,15996,mirtazapine
+Mirtazapine ODT,Remeron,Mirtazapine,15996,mirtazapine
+Misoprostol,Cytotec,Misoprostol,42331,misoprostol
+Misoprostol,Misoprostol,Misoprostol,42331,misoprostol
+Moexipril HCl,Moexipril HCl,Moexipril HCl,30131,moexipril
+Molindone HCl,Molindone HCl,Molindone HCl,7019,molindone
+Mometasone Furoate,Asmanex,Mometasone Furoate,108118,mometasone
+Mometasone Furoate,Asmanex HFA,Mometasone Furoate,108118,mometasone
+Mometasone Furoate,Mometasone Furoate*,Mometasone Furoate,108118,mometasone
+Montelukast,Montelukast Sodium,Montelukast Sodium,88249,montelukast
+Montelukast,Singulair,Montelukast Sodium,88249,montelukast
+Moxifloxacin HCl,Moxifloxacin,Moxifloxacin HCl,139462,moxifloxacin
+Moxifloxacin HCl,Moxifloxacin HCl,Moxifloxacin HCl,139462,moxifloxacin
+Moxifloxacin HCl,Vigamox,Moxifloxacin HCl,139462,moxifloxacin
+Moxifloxacin HCl (2X Day),Moxifloxacin,Moxifloxacin HCl,139462,moxifloxacin
+Moxifloxacin HCl (2X Day),Moxifloxacin HCl,Moxifloxacin HCl,139462,moxifloxacin
+Moxifloxacin HCl (2X Day),Vigamox,Moxifloxacin HCl,139462,moxifloxacin
+Mupirocin,Mupirocin,Mupirocin,42372,mupirocin
+Mupirocin,Mupirocin,Mupirocin Calcium,42372,mupirocin
+Mycophenolate Mofetil,Cellcept,Mycophenolate Mofetil,68149,mycophenolate mofetil
+Mycophenolate Mofetil,Mycophenolate Mofetil,Mycophenolate Mofetil,68149,mycophenolate mofetil
+Mycophenolate Mofetil,Myhibbin,Mycophenolate Mofetil,68149,mycophenolate mofetil
+Nabumetone,Nabumetone,Nabumetone,31448,nabumetone
+Nabumetone,Relafen Ds,Nabumetone,31448,nabumetone
+Nadolol,Corgard,Nadolol,7226,nadolol
+Nadolol,Nadolol,Nadolol,7226,nadolol
+Naftifine HCl,Naftifine HCl,Naftifine HCl,31476,naftifine
+Naftifine HCl,Naftin,Naftifine HCl,31476,naftifine
+Naloxone HCl,Kloxxado,Naloxone HCl,7242,naloxone
+Naloxone HCl,Naloxone HCl*,Naloxone HCl,7242,naloxone
+Naloxone HCl,Narcan,Naloxone HCl,7242,naloxone
+Naloxone HCl,Zimhi,Naloxone HCl,7242,naloxone
+Naltrexone HCl,Naltrexone HCl,Naltrexone HCl,7243,naltrexone
+Naproxen,Ec-Naproxen,Naproxen,7258,naproxen
+Naproxen,Naprelan,Naproxen Sodium,7258,naproxen
+Naproxen,Naproxen,Naproxen,7258,naproxen
+Naproxen,Naproxen Sodium,Naproxen Sodium,7258,naproxen
+Naproxen,Naproxen Sodium Cr,Naproxen Sodium,7258,naproxen
+Naproxen,Naproxen Sodium ER,Naproxen Sodium,7258,naproxen
+Naproxen EC,Ec-Naproxen,Naproxen,7258,naproxen
+Naproxen EC,Naprelan,Naproxen Sodium,7258,naproxen
+Naproxen EC,Naproxen,Naproxen,7258,naproxen
+Naproxen EC,Naproxen Sodium,Naproxen Sodium,7258,naproxen
+Naproxen EC,Naproxen Sodium Cr,Naproxen Sodium,7258,naproxen
+Naproxen EC,Naproxen Sodium ER,Naproxen Sodium,7258,naproxen
+Naproxen Sodium ER,Ec-Naproxen,Naproxen,7258,naproxen
+Naproxen Sodium ER,Naprelan,Naproxen Sodium,7258,naproxen
+Naproxen Sodium ER,Naproxen,Naproxen,7258,naproxen
+Naproxen Sodium ER,Naproxen Sodium,Naproxen Sodium,7258,naproxen
+Naproxen Sodium ER,Naproxen Sodium Cr,Naproxen Sodium,7258,naproxen
+Naproxen Sodium ER,Naproxen Sodium ER,Naproxen Sodium,7258,naproxen
+Naratriptan HCl,Naratriptan HCl,Naratriptan HCl,141366,naratriptan
+Nateglinide,Nateglinide,Nateglinide,274332,nateglinide
+Nebivolol HCl,Bystolic,Nebivolol HCl,31555,nebivolol
+Nebivolol HCl,Nebivolol HCl,Nebivolol HCl,31555,nebivolol
+Nefazodone HCl,Nefazodone HCl,Nefazodone HCl,31565,nefazodone
+Neomycin Sulfate,Neomycin Sulfate,Neomycin Sulfate,7299,neomycin
+Nevirapine,Nevirapine,Nevirapine,53654,nevirapine
+Nevirapine,Nevirapine ER,Nevirapine,53654,nevirapine
+Nevirapine ER,Nevirapine,Nevirapine,53654,nevirapine
+Nevirapine ER,Nevirapine ER,Nevirapine,53654,nevirapine
+Niacin ER (Antihyperlipidemic),Niacin,Niacin,7393,niacin
+Niacin ER (Antihyperlipidemic),Niacin ER,Niacin,7393,niacin
+Niacin ER (Antihyperlipidemic),Niacor,Niacin,7393,niacin
+Nicardipine HCl,Nicardipine HCl*,Nicardipine HCl,7396,nicardipine
+Nicotine Polacrilex,Nicotrol,Nicotine,7407,nicotine
+Nicotine Polacrilex,Nicotrol Ns,Nicotine,7407,nicotine
+Nicotine TD,Nicotrol,Nicotine,7407,nicotine
+Nicotine TD,Nicotrol Ns,Nicotine,7407,nicotine
+Nifedipine,Nifedipine,Nifedipine,7417,nifedipine
+Nifedipine,Nifedipine ER,Nifedipine,7417,nifedipine
+Nifedipine,Procardia XL,Nifedipine,7417,nifedipine
+Nifedipine ER,Nifedipine,Nifedipine,7417,nifedipine
+Nifedipine ER,Nifedipine ER,Nifedipine,7417,nifedipine
+Nifedipine ER,Procardia XL,Nifedipine,7417,nifedipine
+Nifedipine Extended Release (ER),Nifedipine,Nifedipine,7417,nifedipine
+Nifedipine Extended Release (ER),Nifedipine ER,Nifedipine,7417,nifedipine
+Nifedipine Extended Release (ER),Procardia XL,Nifedipine,7417,nifedipine
+Nimodipine,Nimodipine,Nimodipine,7426,nimodipine
+Nintedanib Esylate,Ofev,Nintedanib Esylate,1592737,nintedanib
+Nisoldipine ER,Nisoldipine,Nisoldipine,7435,nisoldipine
+Nisoldipine ER,Sular,Nisoldipine,7435,nisoldipine
+Nitazoxanide,Nitazoxanide,Nitazoxanide,31819,nitazoxanide
+Nitisinone,Nitisinone,Nitisinone,61805,nitisinone
+Nitisinone,Nityr,Nitisinone,61805,nitisinone
+Nitisinone,Orfadin,Nitisinone,61805,nitisinone
+Nitrofurantoin,Nitrofurantoin,Nitrofurantoin,7454,nitrofurantoin
+Nitrofurantoin Macrocrystal,Nitrofurantoin,Nitrofurantoin,7454,nitrofurantoin
+Nitrofurantoin Mono/Macro,Nitrofurantoin,Nitrofurantoin,7454,nitrofurantoin
+Nitroglycerin,Nitro-Bid,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin,Nitro-Dur,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin,Nitroglycerin Patch,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin,Nitroglycerin*,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin,Nitrolingual,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin,Nitrostat,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin,Rectiv,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin SL,Nitro-Bid,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin SL,Nitro-Dur,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin SL,Nitroglycerin Patch,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin SL,Nitroglycerin*,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin SL,Nitrolingual,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin SL,Nitrostat,Nitroglycerin,4917,nitroglycerin
+Nitroglycerin SL,Rectiv,Nitroglycerin,4917,nitroglycerin
+Nizatidine,Nizatidine,Nizatidine,42319,nizatidine
+Norelgestromin-Ethinyl Estradiol,Norelgestromin-Eth Estradiol,Norelgestromin/Ethin.Estradiol,326374|4124,norelgestromin | ethinyl estradiol
+Norelgestromin-Ethinyl Estradiol,Xulane,Norelgestromin/Ethin.Estradiol,326374|4124,norelgestromin | ethinyl estradiol
+Norelgestromin-Ethinyl Estradiol,Zafemy,Norelgestromin/Ethin.Estradiol,326374|4124,norelgestromin | ethinyl estradiol
+Norethindrone Acetate,Camila,Norethindrone,7514,norethindrone
+Norethindrone Acetate,Deblitane,Norethindrone,7514,norethindrone
+Norethindrone Acetate,Errin,Norethindrone,7514,norethindrone
+Norethindrone Acetate,Gallifrey,Norethindrone Acetate,7514,norethindrone
+Norethindrone Acetate,Heather,Norethindrone,7514,norethindrone
+Norethindrone Acetate,Incassia,Norethindrone,7514,norethindrone
+Norethindrone Acetate,Jencycla,Norethindrone,7514,norethindrone
+Norethindrone Acetate,Lyleq,Norethindrone,7514,norethindrone
+Norethindrone Acetate,Nora-Be,Norethindrone,7514,norethindrone
+Norethindrone Acetate,Norethindrone,Norethindrone,7514,norethindrone
+Norethindrone Acetate,Norethindrone Acetate,Norethindrone Acetate,7514,norethindrone
+Norethindrone Acetate,Sharobel,Norethindrone,7514,norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Alyacen,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Aranelle,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Aurovela,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Balziva,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Briellyn,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Dasetta,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Fyavolv,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Hailey,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Jinteli,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Junel,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Larin,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Loestrin,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Microgestin,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Necon,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Norethindron-Ethinyl Estradiol,Norethindrone Ac/Eth Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Nortrel,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Nylia,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Philith,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Vyfemla,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Norethindrone Acetate-Ethinyl Estradiol,Wera,Norethindrone-Ethin. Estradiol,4124|7514,ethinyl estradiol | norethindrone
+Nortriptyline HCl,Nortriptyline HCl,Nortriptyline HCl,7531,nortriptyline
+Nortriptyline HCl,Pamelor,Nortriptyline HCl,7531,nortriptyline
+Nystatin,Klayesta,Nystatin,7597,nystatin
+Nystatin,Nyamyc,Nystatin,7597,nystatin
+Nystatin,Nystatin*,Nystatin,7597,nystatin
+Nystatin,Nystop,Nystatin,7597,nystatin
+Ofloxacin,Ocuflox,Ofloxacin,7623,ofloxacin
+Ofloxacin,Ofloxacin*,Ofloxacin,7623,ofloxacin
+Ofloxacin Otic,Ocuflox,Ofloxacin,7623,ofloxacin
+Ofloxacin Otic,Ofloxacin*,Ofloxacin,7623,ofloxacin
+Olanzapine,Olanzapine ODT,Olanzapine,61381,olanzapine
+Olanzapine,Olanzapine*,Olanzapine,61381,olanzapine
+Olanzapine,Zyprexa Relprevv,Olanzapine Pamoate,61381,olanzapine
+Olanzapine,Zyprexa Zydis,Olanzapine,61381,olanzapine
+Olanzapine,Zyprexa*,Olanzapine,61381,olanzapine
+Olanzapine-Fluoxetine HCl,Olanzapine-Fluoxetine HCl,Olanzapine/Fluoxetine HCl,4493|61381,fluoxetine | olanzapine
+Olanzapine-Fluoxetine HCl,Symbyax,Olanzapine/Fluoxetine HCl,4493|61381,fluoxetine | olanzapine
+Olmesartan Medoxomil,Benicar,Olmesartan Medoxomil,321064,olmesartan
+Olmesartan Medoxomil,Olmesartan Medoxomil,Olmesartan Medoxomil,321064,olmesartan
+Olmesartan Medoxomil/HCTZ,Benicar HCT,Olmesartan/Hydrochlorothiazide,321064|5487,olmesartan | hydrochlorothiazide
+Olmesartan Medoxomil/HCTZ,Olmesartan-Hydrochlorothiazide,Olmesartan/Hydrochlorothiazide,321064|5487,olmesartan | hydrochlorothiazide
+Olopatadine HCl,Olopatadine HCl*,Olopatadine HCl,135391,olopatadine
+Omega 3 Acid Ethyl Esters,Lovaza,Omega-3 Acid Ethyl Esters,484348,omega-3 acid ethyl esters (USP)
+Omega 3 Acid Ethyl Esters,Omega-3 Acid Ethyl Esters,Omega-3 Acid Ethyl Esters,484348,omega-3 acid ethyl esters (USP)
+Omeprazole Delayed Release (DR),Omeprazole,Omeprazole,7646,omeprazole
+Omeprazole Delayed Release (DR),Prilosec,Omeprazole Magnesium,7646,omeprazole
+Omeprazole Magnesium Delayed Release (DR),Omeprazole,Omeprazole,7646,omeprazole
+Omeprazole Magnesium Delayed Release (DR),Prilosec,Omeprazole Magnesium,7646,omeprazole
+Omeprazole-Sodium Bicarbonate,Konvomep,Omeprazole/Sodium Bicarbonate,36676|7646,sodium bicarbonate | omeprazole
+Omeprazole-Sodium Bicarbonate,Omeprazole-Sodium Bicarbonate,Omeprazole/Sodium Bicarbonate,36676|7646,sodium bicarbonate | omeprazole
+Omeprazole-Sodium Bicarbonate,Zegerid,Omeprazole/Sodium Bicarbonate,36676|7646,sodium bicarbonate | omeprazole
+Ondansetron,Ondansetron HCl*,Ondansetron HCl,26225,ondansetron
+Ondansetron,Ondansetron ODT,Ondansetron,26225,ondansetron
+Ondansetron HCl,Ondansetron HCl*,Ondansetron HCl,26225,ondansetron
+Ondansetron HCl,Ondansetron ODT,Ondansetron,26225,ondansetron
+Orphenadrine Citrate ER,Orphenadrine Citrate,Orphenadrine Citrate,7715,orphenadrine
+Orphenadrine Citrate ER,Orphenadrine Citrate ER,Orphenadrine Citrate,7715,orphenadrine
+Oseltamivir,Oseltamivir Phosphate,Oseltamivir Phosphate,260101,oseltamivir
+Oseltamivir,Tamiflu,Oseltamivir Phosphate,260101,oseltamivir
+Oxaprozin,Daypro,Oxaprozin,32613,oxaprozin
+Oxaprozin,Oxaprozin,Oxaprozin,32613,oxaprozin
+Oxcarbazepine,Oxcarbazepine,Oxcarbazepine,32624,oxcarbazepine
+Oxcarbazepine,Oxcarbazepine ER,Oxcarbazepine,32624,oxcarbazepine
+Oxcarbazepine,Oxtellar XR,Oxcarbazepine,32624,oxcarbazepine
+Oxcarbazepine,Trileptal,Oxcarbazepine,32624,oxcarbazepine
+Oxiconazole Nitrate,Oxiconazole Nitrate,Oxiconazole Nitrate,32638,oxiconazole
+Oxiconazole Nitrate,Oxistat,Oxiconazole Nitrate,32638,oxiconazole
+Oxybutynin Chloride,Gelnique,Oxybutynin Chloride,32675,oxybutynin
+Oxybutynin Chloride,Oxybutynin Chloride,Oxybutynin Chloride,32675,oxybutynin
+Oxybutynin Chloride,Oxybutynin Chloride ER,Oxybutynin Chloride,32675,oxybutynin
+Oxybutynin Chloride,Oxytrol,Oxybutynin,32675,oxybutynin
+Oxybutynin Extended Release (ER),Gelnique,Oxybutynin Chloride,32675,oxybutynin
+Oxybutynin Extended Release (ER),Oxybutynin Chloride,Oxybutynin Chloride,32675,oxybutynin
+Oxybutynin Extended Release (ER),Oxybutynin Chloride ER,Oxybutynin Chloride,32675,oxybutynin
+Oxybutynin Extended Release (ER),Oxytrol,Oxybutynin,32675,oxybutynin
+Paliperidone ER,Invega,Paliperidone,679314,paliperidone
+Paliperidone ER,Invega Hafyera,Paliperidone Palmitate,679314,paliperidone
+Paliperidone ER,Invega Sustenna,Paliperidone Palmitate,679314,paliperidone
+Paliperidone ER,Invega Trinza,Paliperidone Palmitate,679314,paliperidone
+Paliperidone ER,Paliperidone ER,Paliperidone,679314,paliperidone
+Pantoprazole Sodium,Pantoprazole Sodium*,Pantoprazole Sodium,40790,pantoprazole
+Pantoprazole Sodium,Protonix,Pantoprazole Sodium,40790,pantoprazole
+Pantoprazole Sodium,Protonix IV,Pantoprazole Sodium,40790,pantoprazole
+Paricalcitol,Paricalcitol*,Paricalcitol,73710,paricalcitol
+Paricalcitol,Zemplar*,Paricalcitol,73710,paricalcitol
+Paroxetine,Paroxetine Cr,Paroxetine HCl,32937,paroxetine
+Paroxetine,Paroxetine ER,Paroxetine HCl,32937,paroxetine
+Paroxetine,Paroxetine HCl,Paroxetine HCl,32937,paroxetine
+Paroxetine,Paroxetine Mesylate,Paroxetine Mesylate,32937,paroxetine
+Paroxetine,Paxil,Paroxetine HCl,32937,paroxetine
+Paroxetine,Paxil Cr,Paroxetine HCl,32937,paroxetine
+Paroxetine Extended Release (ER),Paroxetine Cr,Paroxetine HCl,32937,paroxetine
+Paroxetine Extended Release (ER),Paroxetine ER,Paroxetine HCl,32937,paroxetine
+Paroxetine Extended Release (ER),Paroxetine HCl,Paroxetine HCl,32937,paroxetine
+Paroxetine Extended Release (ER),Paroxetine Mesylate,Paroxetine Mesylate,32937,paroxetine
+Paroxetine Extended Release (ER),Paxil,Paroxetine HCl,32937,paroxetine
+Paroxetine Extended Release (ER),Paxil Cr,Paroxetine HCl,32937,paroxetine
+Paroxetine Mesylate,Paroxetine Cr,Paroxetine HCl,32937,paroxetine
+Paroxetine Mesylate,Paroxetine ER,Paroxetine HCl,32937,paroxetine
+Paroxetine Mesylate,Paroxetine HCl,Paroxetine HCl,32937,paroxetine
+Paroxetine Mesylate,Paroxetine Mesylate,Paroxetine Mesylate,32937,paroxetine
+Paroxetine Mesylate,Paxil,Paroxetine HCl,32937,paroxetine
+Paroxetine Mesylate,Paxil Cr,Paroxetine HCl,32937,paroxetine
+Pazopanib HCl,Pazopanib HCl,Pazopanib HCl,714438,pazopanib
+Pazopanib HCl,Votrient,Pazopanib HCl,714438,pazopanib
+Penciclovir,Denavir,Penciclovir,59839,penciclovir
+Penciclovir,Penciclovir,Penciclovir,59839,penciclovir
+Penicillamine,Cuprimine,Penicillamine,7975,penicillamine
+Penicillamine,Penicillamine,Penicillamine,7975,penicillamine
+Penicillin V Potassium,Penicillin V Potassium,Penicillin V Potassium,7984,penicillin V
+Pentoxifylline ER,Pentoxifylline,Pentoxifylline,8013,pentoxifylline
+Perindopril Erbumine,Perindopril Erbumine,Perindopril Erbumine,54552,perindopril
+Permethrin,Permethrin,Permethrin,33199,permethrin
+Perphenazine,Perphenazine,Perphenazine,8076,perphenazine
+Perphenazine-Amitriptyline,Perphenazine-Amitriptyline,Perphenazine/Amitriptyline HCl,704|8076,amitriptyline | perphenazine
+Phenelzine Sulfate,Nardil,Phenelzine Sulfate,8123,phenelzine
+Phenelzine Sulfate,Phenelzine Sulfate,Phenelzine Sulfate,8123,phenelzine
+Phenoxybenzamine HCl,Phenoxybenzamine HCl,Phenoxybenzamine HCl,8149,phenoxybenzamine
+Phenytoin,Dilantin,Phenytoin,8183,phenytoin
+Phenytoin,Dilantin-125,Phenytoin,8183,phenytoin
+Phenytoin,Phenytoin,Phenytoin,8183,phenytoin
+Phenytoin,Phenytoin Sodium,Phenytoin Sodium,8183,phenytoin
+Pilocarpine HCl,Pilocarpine HCl*,Pilocarpine HCl,8328,pilocarpine
+Pilocarpine HCl,Salagen,Pilocarpine HCl,8328,pilocarpine
+Pilocarpine HCl,Vuity,Pilocarpine HCl,8328,pilocarpine
+Pimecrolimus,Elidel,Pimecrolimus,321952,pimecrolimus
+Pimecrolimus,Pimecrolimus,Pimecrolimus,321952,pimecrolimus
+Pimozide,Pimozide,Pimozide,8331,pimozide
+Pindolol,Pindolol,Pindolol,8332,pindolol
+Pioglitazone,Actos,Pioglitazone HCl,33738,pioglitazone
+Pioglitazone,Pioglitazone HCl,Pioglitazone HCl,33738,pioglitazone
+Pioglitazone HCl-Glimepiride,Pioglitazone-Glimepiride,Pioglitazone HCl/Glimepiride,25789|33738,glimepiride | pioglitazone
+Pioglitazone-Metformin,Actoplus Met,Pioglitazone HCl/Metformin HCl,33738|6809,pioglitazone | metformin
+Pioglitazone-Metformin,Pioglitazone-Metformin,Pioglitazone HCl/Metformin HCl,33738|6809,pioglitazone | metformin
+Pirfenidone,Esbriet,Pirfenidone,1592254,pirfenidone
+Pirfenidone,Pirfenidone,Pirfenidone,1592254,pirfenidone
+Piroxicam,Piroxicam,Piroxicam,8356,piroxicam
+Pitavastatin Calcium,Livalo,Pitavastatin Calcium,861634,pitavastatin
+Pitavastatin Calcium,Pitavastatin Calcium,Pitavastatin Calcium,861634,pitavastatin
+Pitavastatin Calcium,Zypitamag,Pitavastatin Magnesium,861634,pitavastatin
+Podofilox,Condylox,Podofilox,8463,podofilox
+Podofilox,Podofilox,Podofilox,8463,podofilox
+Polymyxin B Trimethoprim,Polymyxin B Sul-Trimethoprim,Polymyxin B Sulf/Trimethoprim,10829|8536,trimethoprim | polymyxin B
+Posaconazole,Noxafil*,Posaconazole,282446,posaconazole
+Posaconazole,Posaconazole*,Posaconazole,282446,posaconazole
+Potassium Chloride,K-Tab ER,Potassium Chloride,8591,potassium chloride
+Potassium Chloride,Klor-Con,Potassium Chloride,8591,potassium chloride
+Potassium Chloride,Klor-Con 10,Potassium Chloride,8591,potassium chloride
+Potassium Chloride,Klor-Con 8,Potassium Chloride,8591,potassium chloride
+Potassium Chloride,Klor-Con M10,Potassium Chloride,8591,potassium chloride
+Potassium Chloride,Klor-Con M15,Potassium Chloride,8591,potassium chloride
+Potassium Chloride,Klor-Con M20,Potassium Chloride,8591,potassium chloride
+Potassium Chloride,Potassium Chloride*,Potassium Chloride,8591,potassium chloride
+Potassium Chloride ER,K-Tab ER,Potassium Chloride,8591,potassium chloride
+Potassium Chloride ER,Klor-Con,Potassium Chloride,8591,potassium chloride
+Potassium Chloride ER,Klor-Con 10,Potassium Chloride,8591,potassium chloride
+Potassium Chloride ER,Klor-Con 8,Potassium Chloride,8591,potassium chloride
+Potassium Chloride ER,Klor-Con M10,Potassium Chloride,8591,potassium chloride
+Potassium Chloride ER,Klor-Con M15,Potassium Chloride,8591,potassium chloride
+Potassium Chloride ER,Klor-Con M20,Potassium Chloride,8591,potassium chloride
+Potassium Chloride ER,Potassium Chloride*,Potassium Chloride,8591,potassium chloride
+Potassium Chloride Extended Release (ER),K-Tab ER,Potassium Chloride,8591,potassium chloride
+Potassium Chloride Extended Release (ER),Klor-Con,Potassium Chloride,8591,potassium chloride
+Potassium Chloride Extended Release (ER),Klor-Con 10,Potassium Chloride,8591,potassium chloride
+Potassium Chloride Extended Release (ER),Klor-Con 8,Potassium Chloride,8591,potassium chloride
+Potassium Chloride Extended Release (ER),Klor-Con M10,Potassium Chloride,8591,potassium chloride
+Potassium Chloride Extended Release (ER),Klor-Con M15,Potassium Chloride,8591,potassium chloride
+Potassium Chloride Extended Release (ER),Klor-Con M20,Potassium Chloride,8591,potassium chloride
+Potassium Chloride Extended Release (ER),Potassium Chloride*,Potassium Chloride,8591,potassium chloride
+Potassium Citrate ER,Potassium Citrate ER,Potassium Citrate,54993,potassium citrate
+Potassium Citrate ER,Urocit-K,Potassium Citrate,54993,potassium citrate
+Prasugrel HCl,Effient,Prasugrel HCl,613391,prasugrel
+Prasugrel HCl,Prasugrel HCl,Prasugrel HCl,613391,prasugrel
+Pravastatin,Pravastatin Sodium,Pravastatin Sodium,42463,pravastatin
+Praziquantel,Praziquantel,Praziquantel,8628,praziquantel
+Prazosin HCl,Prazosin HCl,Prazosin HCl,8629,prazosin
+Prednisolone,Millipred,Prednisolone,8638,prednisolone
+Prednisolone,Pred Forte,Prednisolone Acetate,8638,prednisolone
+Prednisolone,Pred Mild,Prednisolone Acetate,8638,prednisolone
+Prednisolone,Prednisolone,Prednisolone,8638,prednisolone
+Prednisolone,Prednisolone Acetate,Prednisolone Acetate,8638,prednisolone
+Prednisolone,Prednisolone Sodium Phos ODT,Prednisolone Sodium Phosphate,8638,prednisolone
+Prednisolone,Prednisolone Sodium Phosphate*,Prednisolone Sodium Phosphate,8638,prednisolone
+Prednisolone Sodium Phosphate,Millipred,Prednisolone,8638,prednisolone
+Prednisolone Sodium Phosphate,Pred Forte,Prednisolone Acetate,8638,prednisolone
+Prednisolone Sodium Phosphate,Pred Mild,Prednisolone Acetate,8638,prednisolone
+Prednisolone Sodium Phosphate,Prednisolone,Prednisolone,8638,prednisolone
+Prednisolone Sodium Phosphate,Prednisolone Acetate,Prednisolone Acetate,8638,prednisolone
+Prednisolone Sodium Phosphate,Prednisolone Sodium Phos ODT,Prednisolone Sodium Phosphate,8638,prednisolone
+Prednisolone Sodium Phosphate,Prednisolone Sodium Phosphate*,Prednisolone Sodium Phosphate,8638,prednisolone
+Prednisone,Prednisone,Prednisone,8640,prednisone
+Prednisone,Prednisone Intensol,Prednisone,8640,prednisone
+Prednisone,Rayos,Prednisone,8640,prednisone
+Primidone,Mysoline,Primidone,8691,primidone
+Primidone,Primidone,Primidone,8691,primidone
+Probenecid,Probenecid,Probenecid,8698,probenecid
+Prochlorperazine,Compro,Prochlorperazine,8704,prochlorperazine
+Prochlorperazine,Prochlorperazine,Prochlorperazine,8704,prochlorperazine
+Prochlorperazine,Prochlorperazine Edisylate,Prochlorperazine Edisylate,8704,prochlorperazine
+Prochlorperazine,Prochlorperazine Maleate,Prochlorperazine Maleate,8704,prochlorperazine
+Prochlorperazine Maleate,Compro,Prochlorperazine,8704,prochlorperazine
+Prochlorperazine Maleate,Prochlorperazine,Prochlorperazine,8704,prochlorperazine
+Prochlorperazine Maleate,Prochlorperazine Edisylate,Prochlorperazine Edisylate,8704,prochlorperazine
+Prochlorperazine Maleate,Prochlorperazine Maleate,Prochlorperazine Maleate,8704,prochlorperazine
+Progesterone,Progesterone,Progesterone,8727,progesterone
+Promethazine HCl,Phenergan,Promethazine HCl,8745,promethazine
+Promethazine HCl,Promethazine HCl*,Promethazine HCl,8745,promethazine
+Promethazine HCl,Promethegan,Promethazine HCl,8745,promethazine
+Promethazine-DM,Promethazine-DM,Promethazine/Dextromethorphan,3289|8745,dextromethorphan | promethazine
+Propafenone HCl,Propafenone HCl,Propafenone HCl,8754,propafenone
+Propafenone HCl,Propafenone HCl ER,Propafenone HCl,8754,propafenone
+Propafenone HCl ER,Propafenone HCl,Propafenone HCl,8754,propafenone
+Propafenone HCl ER,Propafenone HCl ER,Propafenone HCl,8754,propafenone
+Proparacaine HCl,Proparacaine HCl,Proparacaine HCl,34905,proparacaine
+Propranolol HCl,Inderal La,Propranolol HCl,8787,propranolol
+Propranolol HCl,Inderal XL,Propranolol HCl,8787,propranolol
+Propranolol HCl,Innopran XL,Propranolol HCl,8787,propranolol
+Propranolol HCl,Propranolol HCl ER,Propranolol HCl,8787,propranolol
+Propranolol HCl,Propranolol HCl*,Propranolol HCl,8787,propranolol
+Propranolol HCl ER,Inderal La,Propranolol HCl,8787,propranolol
+Propranolol HCl ER,Inderal XL,Propranolol HCl,8787,propranolol
+Propranolol HCl ER,Innopran XL,Propranolol HCl,8787,propranolol
+Propranolol HCl ER,Propranolol HCl ER,Propranolol HCl,8787,propranolol
+Propranolol HCl ER,Propranolol HCl*,Propranolol HCl,8787,propranolol
+Propylthiouracil,Propylthiouracil,Propylthiouracil,8794,propylthiouracil
+Protriptyline HCl,Protriptyline HCl,Protriptyline HCl,8886,protriptyline
+Prucalopride Succinate,Motegrity,Prucalopride Succinate,2107310,prucalopride
+Pyridostigmine Bromide,Mestinon,Pyridostigmine Bromide,9000,pyridostigmine
+Pyridostigmine Bromide,Pyridostigmine Bromide,Pyridostigmine Bromide,9000,pyridostigmine
+Pyridostigmine Bromide,Pyridostigmine Bromide ER,Pyridostigmine Bromide,9000,pyridostigmine
+Pyridostigmine Bromide,Regonol,Pyridostigmine Bromide,9000,pyridostigmine
+Pyrimethamine,Pyrimethamine,Pyrimethamine,9010,pyrimethamine
+Quetiapine Fumarate,Quetiapine Fumarate,Quetiapine Fumarate,51272,quetiapine
+Quetiapine Fumarate,Quetiapine Fumarate ER,Quetiapine Fumarate,51272,quetiapine
+Quetiapine Fumarate,Seroquel,Quetiapine Fumarate,51272,quetiapine
+Quetiapine Fumarate,Seroquel XR,Quetiapine Fumarate,51272,quetiapine
+Quetiapine Fumarate ER,Quetiapine Fumarate,Quetiapine Fumarate,51272,quetiapine
+Quetiapine Fumarate ER,Quetiapine Fumarate ER,Quetiapine Fumarate,51272,quetiapine
+Quetiapine Fumarate ER,Seroquel,Quetiapine Fumarate,51272,quetiapine
+Quetiapine Fumarate ER,Seroquel XR,Quetiapine Fumarate,51272,quetiapine
+Quinidine Gluconate ER,Quinidine Gluconate,Quinidine Gluconate,9068,quinidine
+Quinidine Gluconate ER,Quinidine Sulfate,Quinidine Sulfate,9068,quinidine
+Quinidine Sulfate,Quinidine Gluconate,Quinidine Gluconate,9068,quinidine
+Quinidine Sulfate,Quinidine Sulfate,Quinidine Sulfate,9068,quinidine
+Quinine Sulfate,Quinine Sulfate,Quinine Sulfate,9071,quinine
+Rabeprazole Sodium DR,Aciphex,Rabeprazole Sodium,114979,rabeprazole
+Rabeprazole Sodium DR,Rabeprazole Sodium,Rabeprazole Sodium,114979,rabeprazole
+Raloxifene HCl,Evista,Raloxifene HCl,72143,raloxifene
+Raloxifene HCl,Raloxifene HCl,Raloxifene HCl,72143,raloxifene
+Raltegravir Potassium,Isentress,Raltegravir Potassium,719872,raltegravir
+Raltegravir Potassium,Isentress Hd,Raltegravir Potassium,719872,raltegravir
+Ramelteon,Ramelteon,Ramelteon,596205,ramelteon
+Ramelteon,Rozerem,Ramelteon,596205,ramelteon
+Ramipril,Altace,Ramipril,35296,ramipril
+Ramipril,Ramipril,Ramipril,35296,ramipril
+Ranolazine Extended Release (ER),Aspruzyo Sprinkle,Ranolazine,35829,ranolazine
+Ranolazine Extended Release (ER),Ranolazine ER,Ranolazine,35829,ranolazine
+Rasagiline Mesylate,Azilect,Rasagiline Mesylate,134748,rasagiline
+Rasagiline Mesylate,Rasagiline Mesylate,Rasagiline Mesylate,134748,rasagiline
+Repaglinide,Repaglinide,Repaglinide,73044,repaglinide
+Ribavirin,Ribavirin*,Ribavirin,9344,ribavirin
+Rifabutin,Mycobutin,Rifabutin,55672,rifabutin
+Rifabutin,Rifabutin,Rifabutin,55672,rifabutin
+Rifampin,Rifadin,Rifampin,9384,rifampin
+Rifampin,Rifampin*,Rifampin,9384,rifampin
+Riluzole,Exservan,Riluzole,35623,riluzole
+Riluzole,Riluzole,Riluzole,35623,riluzole
+Riluzole,Teglutik,Riluzole,35623,riluzole
+Rimantadine HCl,Rimantadine HCl,Rimantadine HCl,9386,rimantadine
+Risedronate Sodium,Actonel,Risedronate Sodium,73056,risedronate
+Risedronate Sodium,Atelvia,Risedronate Sodium,73056,risedronate
+Risedronate Sodium,Risedronate Sodium,Risedronate Sodium,73056,risedronate
+Risedronate Sodium,Risedronate Sodium Dr,Risedronate Sodium,73056,risedronate
+Risperidone,Perseris,Risperidone,35636,risperidone
+Risperidone,Risperdal,Risperidone,35636,risperidone
+Risperidone,Risperidone,Risperidone,35636,risperidone
+Risperidone,Risperidone ODT,Risperidone,35636,risperidone
+Risperidone,Uzedy,Risperidone,35636,risperidone
+Ritonavir,Norvir,Ritonavir,85762,ritonavir
+Ritonavir,Ritonavir,Ritonavir,85762,ritonavir
+Rivaroxaban,Xarelto,Rivaroxaban,1114195,rivaroxaban
+Rivastigmine,Exelon,Rivastigmine,183379,rivastigmine
+Rivastigmine,Rivastigmine,Rivastigmine,183379,rivastigmine
+Rivastigmine,Rivastigmine,Rivastigmine Tartrate,183379,rivastigmine
+Rizatriptan Benzoate,Maxalt,Rizatriptan Benzoate,88014,rizatriptan
+Rizatriptan Benzoate,Maxalt Mlt,Rizatriptan Benzoate,88014,rizatriptan
+Rizatriptan Benzoate,Rizatriptan,Rizatriptan Benzoate,88014,rizatriptan
+Roflumilast,Daliresp,Roflumilast,1091836,roflumilast
+Roflumilast,Roflumilast,Roflumilast,1091836,roflumilast
+Roflumilast,Zoryve,Roflumilast,1091836,roflumilast
+Ropinirole,Ropinirole ER,Ropinirole HCl,72302,ropinirole
+Ropinirole,Ropinirole HCl,Ropinirole HCl,72302,ropinirole
+Ropinirole Extended Release (ER),Ropinirole ER,Ropinirole HCl,72302,ropinirole
+Ropinirole Extended Release (ER),Ropinirole HCl,Ropinirole HCl,72302,ropinirole
+Rosuvastatin,Crestor,Rosuvastatin Calcium,301542,rosuvastatin
+Rosuvastatin,Ezallor Sprinkle,Rosuvastatin Calcium,301542,rosuvastatin
+Rosuvastatin,Rosuvastatin Calcium,Rosuvastatin Calcium,301542,rosuvastatin
+Rufinamide,Banzel,Rufinamide,69036,rufinamide
+Rufinamide,Rufinamide,Rufinamide,69036,rufinamide
+Sacubitril-Valsartan,Entresto,Sacubitril/Valsartan,1656328|69749,sacubitril | valsartan
+Sacubitril-Valsartan,Entresto Sprinkle,Sacubitril/Valsartan,1656328|69749,sacubitril | valsartan
+Sapropterin Dihydrochloride,Javygtor,Sapropterin Dihydrochloride,753340,sapropterin
+Sapropterin Dihydrochloride,Kuvan,Sapropterin Dihydrochloride,753340,sapropterin
+Sapropterin Dihydrochloride,Sapropterin Dihydrochloride,Sapropterin Dihydrochloride,753340,sapropterin
+Saxagliptin HCl,Onglyza,Saxagliptin HCl,857974,saxagliptin
+Saxagliptin HCl,Saxagliptin HCl,Saxagliptin HCl,857974,saxagliptin
+Saxagliptin-Metformin ER,Kombiglyze XR,Saxagliptin HCl/Metformin HCl,6809|857974,metformin | saxagliptin
+Saxagliptin-Metformin ER,Saxagliptin-Metformin ER,Saxagliptin HCl/Metformin HCl,6809|857974,metformin | saxagliptin
+Scopolamine,Scopolamine,Scopolamine,9601,scopolamine
+Scopolamine,Transderm-Scop,Scopolamine,9601,scopolamine
+Selegiline HCl,Emsam,Selegiline,9639,selegiline
+Selegiline HCl,Selegiline HCl,Selegiline HCl,9639,selegiline
+Selegiline HCl,Zelapar,Selegiline HCl,9639,selegiline
+Selenium Sulfide,Selenium Sulfide,Selenium Sulfide,36345,selenium sulfide
+Sertraline,Sertraline HCl,Sertraline HCl,36437,sertraline
+Sertraline,Zoloft,Sertraline HCl,36437,sertraline
+Sevelamer Carbonate,Renvela,Sevelamer Carbonate,214824,sevelamer
+Sevelamer Carbonate,Sevelamer Carbonate,Sevelamer Carbonate,214824,sevelamer
+Sevelamer Carbonate,Sevelamer HCl,Sevelamer HCl,214824,sevelamer
+Sevelamer HCl,Renvela,Sevelamer Carbonate,214824,sevelamer
+Sevelamer HCl,Sevelamer Carbonate,Sevelamer Carbonate,214824,sevelamer
+Sevelamer HCl,Sevelamer HCl,Sevelamer HCl,214824,sevelamer
+Sildenafil Citrate,Revatio,Sildenafil Citrate,136411,sildenafil
+Sildenafil Citrate,Sildenafil Citrate,Sildenafil Citrate,136411,sildenafil
+Sildenafil Citrate,Viagra,Sildenafil Citrate,136411,sildenafil
+Silodosin,Rapaflo,Silodosin,720825,silodosin
+Silodosin,Silodosin,Silodosin,720825,silodosin
+Silver Sulfadiazine,Silvadene,Silver Sulfadiazine,9793,silver sulfadiazine
+Silver Sulfadiazine,Silver Sulfadiazine,Silver Sulfadiazine,9793,silver sulfadiazine
+Silver Sulfadiazine,Ssd,Silver Sulfadiazine,9793,silver sulfadiazine
+Simvastatin,Flolipid,Simvastatin,36567,simvastatin
+Simvastatin,Simvastatin,Simvastatin,36567,simvastatin
+Simvastatin,Zocor,Simvastatin,36567,simvastatin
+Sirolimus,Hyftor,Sirolimus,35302,sirolimus
+Sirolimus,Rapamune,Sirolimus,35302,sirolimus
+Sirolimus,Sirolimus,Sirolimus,35302,sirolimus
+Sirolimus Oral Solution,Hyftor,Sirolimus,35302,sirolimus
+Sirolimus Oral Solution,Rapamune,Sirolimus,35302,sirolimus
+Sirolimus Oral Solution,Sirolimus,Sirolimus,35302,sirolimus
+Sitagliptin,Januvia,Sitagliptin Phosphate,593411,sitagliptin
+Sitagliptin,Sitagliptin,Sitagliptin,593411,sitagliptin
+Sitagliptin Free Base-Metformin HCl,Janumet,Sitagliptin Phos/Metformin HCl,593411|6809,sitagliptin | metformin
+Sitagliptin Free Base-Metformin HCl,Janumet XR,Sitagliptin Phos/Metformin HCl,593411|6809,sitagliptin | metformin
+Sitagliptin Free Base-Metformin HCl,Sitagliptin-Metformin,Sitagliptin/Metformin HCl,593411|6809,sitagliptin | metformin
+Sitagliptin Phosphate-Metformin HCl,Janumet,Sitagliptin Phos/Metformin HCl,593411|6809,sitagliptin | metformin
+Sitagliptin Phosphate-Metformin HCl,Janumet XR,Sitagliptin Phos/Metformin HCl,593411|6809,sitagliptin | metformin
+Sitagliptin Phosphate-Metformin HCl,Sitagliptin-Metformin,Sitagliptin/Metformin HCl,593411|6809,sitagliptin | metformin
+Sodium Phenylbutyrate,Buphenyl,Sodium Phenylbutyrate,81647,phenylbutyrate
+Sodium Phenylbutyrate,Olpruva,Sodium Phenylbutyrate,81647,phenylbutyrate
+Sodium Phenylbutyrate,Pheburane,Sodium Phenylbutyrate,81647,phenylbutyrate
+Sodium Phenylbutyrate,Sodium Phenylbutyrate,Sodium Phenylbutyrate,81647,phenylbutyrate
+Sodium Polystyrene Sulfonate,Sodium Polystyrene Sulfonate*,Sodium Polystyrene Sulfonate,56512,sodium polystyrene sulfonate
+Solifenacin Succinate,Solifenacin Succinate,Solifenacin Succinate,322167,solifenacin
+Solifenacin Succinate,Vesicare,Solifenacin Succinate,322167,solifenacin
+Solifenacin Succinate,Vesicare Ls,Solifenacin Succinate,322167,solifenacin
+Sorafenib Tosylate,Nexavar,Sorafenib Tosylate,495881,sorafenib
+Sorafenib Tosylate,Sorafenib,Sorafenib Tosylate,495881,sorafenib
+Sotalol HCl,Betapace,Sotalol HCl,9947,sotalol
+Sotalol HCl,Betapace Af,Sotalol HCl,9947,sotalol
+Sotalol HCl,Sotalol,Sotalol HCl,9947,sotalol
+Sotalol HCl,Sotalol Af,Sotalol HCl,9947,sotalol
+Sotalol HCl,Sotylize,Sotalol HCl,9947,sotalol
+Sotalol HCl (AF),Betapace,Sotalol HCl,9947,sotalol
+Sotalol HCl (AF),Betapace Af,Sotalol HCl,9947,sotalol
+Sotalol HCl (AF),Sotalol,Sotalol HCl,9947,sotalol
+Sotalol HCl (AF),Sotalol Af,Sotalol HCl,9947,sotalol
+Sotalol HCl (AF),Sotylize,Sotalol HCl,9947,sotalol
+Spironolactone,Aldactone,Spironolactone,9997,spironolactone
+Spironolactone,Carospir,Spironolactone,9997,spironolactone
+Spironolactone,Spironolactone,Spironolactone,9997,spironolactone
+Sucralfate,Carafate,Sucralfate,10156,sucralfate
+Sucralfate,Sucralfate,Sucralfate,10156,sucralfate
+Sulfacetamide Sodium,Sulfacetamide Sodium*,Sulfacetamide Sodium,10169,sulfacetamide
+Sulfacetamide Sodium (Acne),Sulfacetamide Sodium*,Sulfacetamide Sodium,10169,sulfacetamide
+Sulfamethoxazole / Trimethoprim,Bactrim,Sulfamethoxazole/Trimethoprim,10180|10829,sulfamethoxazole | trimethoprim
+Sulfamethoxazole / Trimethoprim,Bactrim Ds,Sulfamethoxazole/Trimethoprim,10180|10829,sulfamethoxazole | trimethoprim
+Sulfamethoxazole / Trimethoprim,Sulfamethoxazole-Trimethoprim*,Sulfamethoxazole/Trimethoprim,10180|10829,sulfamethoxazole | trimethoprim
+Sulfamethoxazole-Trimethoprim,Bactrim,Sulfamethoxazole/Trimethoprim,10180|10829,sulfamethoxazole | trimethoprim
+Sulfamethoxazole-Trimethoprim,Bactrim Ds,Sulfamethoxazole/Trimethoprim,10180|10829,sulfamethoxazole | trimethoprim
+Sulfamethoxazole-Trimethoprim,Sulfamethoxazole-Trimethoprim*,Sulfamethoxazole/Trimethoprim,10180|10829,sulfamethoxazole | trimethoprim
+Sulfasalazine,Azulfidine,Sulfasalazine,9524,sulfasalazine
+Sulfasalazine,Sulfasalazine,Sulfasalazine,9524,sulfasalazine
+Sulfasalazine,Sulfasalazine Dr,Sulfasalazine,9524,sulfasalazine
+Sulindac,Sulindac,Sulindac,10237,sulindac
+Sumatriptan,Imitrex,Sumatriptan,37418,sumatriptan
+Sumatriptan,Imitrex*,Sumatriptan Succinate,37418,sumatriptan
+Sumatriptan,Onzetra Xsail,Sumatriptan Succinate,37418,sumatriptan
+Sumatriptan,Sumatriptan,Sumatriptan,37418,sumatriptan
+Sumatriptan,Sumatriptan Succinate*,Sumatriptan Succinate,37418,sumatriptan
+Sumatriptan,Tosymra,Sumatriptan,37418,sumatriptan
+Sumatriptan,Zembrace Symtouch,Sumatriptan Succinate,37418,sumatriptan
+Sumatriptan Succinate,Imitrex,Sumatriptan,37418,sumatriptan
+Sumatriptan Succinate,Imitrex*,Sumatriptan Succinate,37418,sumatriptan
+Sumatriptan Succinate,Onzetra Xsail,Sumatriptan Succinate,37418,sumatriptan
+Sumatriptan Succinate,Sumatriptan,Sumatriptan,37418,sumatriptan
+Sumatriptan Succinate,Sumatriptan Succinate*,Sumatriptan Succinate,37418,sumatriptan
+Sumatriptan Succinate,Tosymra,Sumatriptan,37418,sumatriptan
+Sumatriptan Succinate,Zembrace Symtouch,Sumatriptan Succinate,37418,sumatriptan
+Sumatriptan-Naproxen Sodium,Sumatriptan Succ-Naproxen Sod,Sumatriptan Succ/Naproxen Sod,37418|7258,sumatriptan | naproxen
+Sumatriptan-Naproxen Sodium,Treximet,Sumatriptan Succ/Naproxen Sod,37418|7258,sumatriptan | naproxen
+Sunitinib Malate,Sunitinib Malate,Sunitinib Malate,357977,sunitinib
+Sunitinib Malate,Sutent,Sunitinib Malate,357977,sunitinib
+Tacrolimus,Astagraf XL,Tacrolimus,42316,tacrolimus
+Tacrolimus,Envarsus XR,Tacrolimus,42316,tacrolimus
+Tacrolimus,Prograf*,Tacrolimus,42316,tacrolimus
+Tacrolimus,Tacrolimus*,Tacrolimus,42316,tacrolimus
+Tadalafil,Adcirca,Tadalafil,358263,tadalafil
+Tadalafil,Alyq,Tadalafil,358263,tadalafil
+Tadalafil,Cialis,Tadalafil,358263,tadalafil
+Tadalafil,Tadalafil,Tadalafil,358263,tadalafil
+Tadalafil,Tadliq,Tadalafil,358263,tadalafil
+Tadalafil (PAH),Adcirca,Tadalafil,358263,tadalafil
+Tadalafil (PAH),Alyq,Tadalafil,358263,tadalafil
+Tadalafil (PAH),Cialis,Tadalafil,358263,tadalafil
+Tadalafil (PAH),Tadalafil,Tadalafil,358263,tadalafil
+Tadalafil (PAH),Tadliq,Tadalafil,358263,tadalafil
+Tamoxifen Citrate,Soltamox,Tamoxifen Citrate,10324,tamoxifen
+Tamoxifen Citrate,Tamoxifen Citrate,Tamoxifen Citrate,10324,tamoxifen
+Tamsulosin,Flomax,Tamsulosin HCl,77492,tamsulosin
+Tamsulosin,Tamsulosin HCl,Tamsulosin HCl,77492,tamsulosin
+Tasimelteon,Hetlioz,Tasimelteon,1490468,tasimelteon
+Tasimelteon,Hetlioz Lq,Tasimelteon,1490468,tasimelteon
+Tasimelteon,Tasimelteon,Tasimelteon,1490468,tasimelteon
+Tavaborole,Tavaborole,Tavaborole,1543173,tavaborole
+Tazarotene,Arazlo,Tazarotene,83947,tazarotene
+Tazarotene,Fabior,Tazarotene,83947,tazarotene
+Tazarotene,Tazarotene,Tazarotene,83947,tazarotene
+Tazarotene,Tazorac,Tazarotene,83947,tazarotene
+Telmisartan,Micardis,Telmisartan,73494,telmisartan
+Telmisartan,Telmisartan,Telmisartan,73494,telmisartan
+Telmisartan/HCTZ,Micardis HCT,Telmisartan/Hydrochlorothiazid,5487|73494,hydrochlorothiazide | telmisartan
+Telmisartan/HCTZ,Telmisartan-Hydrochlorothiazid,Telmisartan/Hydrochlorothiazid,5487|73494,hydrochlorothiazide | telmisartan
+Temozolomide,Temozolomide,Temozolomide,37776,temozolomide
+Tenofovir Disoproxil Fumarate,Tenofovir Disoproxil Fumarate,Tenofovir Disoproxil Fumarate,300195,tenofovir disoproxil
+Tenofovir Disoproxil Fumarate,Viread,Tenofovir Disoproxil Fumarate,300195,tenofovir disoproxil
+Terazosin HCl,Terazosin HCl,Terazosin HCl,37798,terazosin
+Terbinafine HCl,Terbinafine HCl,Terbinafine HCl,37801,terbinafine
+Terbutaline Sulfate,Terbutaline Sulfate*,Terbutaline Sulfate,10368,terbutaline
+Terconazole,Terconazole,Terconazole,37806,terconazole
+Teriflunomide,Aubagio,Teriflunomide,1310520,teriflunomide
+Teriflunomide,Teriflunomide,Teriflunomide,1310520,teriflunomide
+Teriparatide,Forteo,Teriparatide,32915,teriparatide
+Teriparatide,Teriparatide,Teriparatide,32915,teriparatide
+Tetrabenazine,Tetrabenazine,Tetrabenazine,10390,tetrabenazine
+Tetrabenazine,Xenazine,Tetrabenazine,10390,tetrabenazine
+Tetracycline HCl,Tetracycline HCl,Tetracycline HCl,10395,tetracycline
+Theophylline,Theo-24,Theophylline Anhydrous,10438,theophylline
+Theophylline,Theophylline,Theophylline Anhydrous,10438,theophylline
+Theophylline,Theophylline ER,Theophylline Anhydrous,10438,theophylline
+Theophylline ER,Theo-24,Theophylline Anhydrous,10438,theophylline
+Theophylline ER,Theophylline,Theophylline Anhydrous,10438,theophylline
+Theophylline ER,Theophylline ER,Theophylline Anhydrous,10438,theophylline
+Thioridazine HCl,Thioridazine HCl,Thioridazine HCl,10502,thioridazine
+Thiothixene,Thiothixene,Thiothixene,10510,thiothixene
+Tiagabine HCl,Tiagabine HCl,Tiagabine HCl,31914,tiagabine
+Ticagrelor,Brilinta,Ticagrelor,1116632,ticagrelor
+Timolol Maleate,Betimol,Timolol,10600,timolol
+Timolol Maleate,Istalol,Timolol Maleate,10600,timolol
+Timolol Maleate,Timolol Maleate*,Timolol Maleate,10600,timolol
+Timolol Maleate (Once-Daily),Betimol,Timolol,10600,timolol
+Timolol Maleate (Once-Daily),Istalol,Timolol Maleate,10600,timolol
+Timolol Maleate (Once-Daily),Timolol Maleate*,Timolol Maleate,10600,timolol
+Timolol Maleate Ocudose,Betimol,Timolol,10600,timolol
+Timolol Maleate Ocudose,Istalol,Timolol Maleate,10600,timolol
+Timolol Maleate Ocudose,Timolol Maleate*,Timolol Maleate,10600,timolol
+Tinidazole,Tinidazole,Tinidazole,10612,tinidazole
+Tiopronin,Thiola,Tiopronin,6765,tiopronin
+Tiopronin,Thiola EC,Tiopronin,6765,tiopronin
+Tiopronin,Tiopronin,Tiopronin,6765,tiopronin
+Tiopronin DR,Thiola,Tiopronin,6765,tiopronin
+Tiopronin DR,Thiola EC,Tiopronin,6765,tiopronin
+Tiopronin DR,Tiopronin,Tiopronin,6765,tiopronin
+Tizanidine HCl,Tizanidine HCl,Tizanidine HCl,57258,tizanidine
+Tizanidine HCl,Zanaflex,Tizanidine HCl,57258,tizanidine
+Tobramycin,Tobi Podhaler,Tobramycin,10627,tobramycin
+Tobramycin,Tobramycin Sulfate,Tobramycin Sulfate,10627,tobramycin
+Tobramycin,Tobramycin*,Tobramycin,10627,tobramycin
+Tobramycin,Tobrex,Tobramycin,10627,tobramycin
+Tobramycin-Dexamethasone,Tobradex,Tobramycin/Dexamethasone,10627|3264,tobramycin | dexamethasone
+Tobramycin-Dexamethasone,Tobradex St,Tobramycin/Dexamethasone,10627|3264,tobramycin | dexamethasone
+Tobramycin-Dexamethasone,Tobramycin-Dexamethasone,Tobramycin/Dexamethasone,10627|3264,tobramycin | dexamethasone
+Tofacitinib Citrate,Xeljanz,Tofacitinib Citrate,1357536,tofacitinib
+Tofacitinib Citrate,Xeljanz XR,Tofacitinib Citrate,1357536,tofacitinib
+Tofacitinib Citrate ER,Xeljanz,Tofacitinib Citrate,1357536,tofacitinib
+Tofacitinib Citrate ER,Xeljanz XR,Tofacitinib Citrate,1357536,tofacitinib
+Tolcapone,Tasmar,Tolcapone,72937,tolcapone
+Tolcapone,Tolcapone,Tolcapone,72937,tolcapone
+Tolmetin Sodium,Tolectin 600,Tolmetin Sodium,10636,tolmetin
+Tolmetin Sodium,Tolmetin Sodium,Tolmetin Sodium,10636,tolmetin
+Tolterodine Tartrate,Detrol,Tolterodine Tartrate,119565,tolterodine
+Tolterodine Tartrate,Detrol La,Tolterodine Tartrate,119565,tolterodine
+Tolterodine Tartrate,Tolterodine Tartrate,Tolterodine Tartrate,119565,tolterodine
+Tolterodine Tartrate,Tolterodine Tartrate ER,Tolterodine Tartrate,119565,tolterodine
+Tolterodine Tartrate ER,Detrol,Tolterodine Tartrate,119565,tolterodine
+Tolterodine Tartrate ER,Detrol La,Tolterodine Tartrate,119565,tolterodine
+Tolterodine Tartrate ER,Tolterodine Tartrate,Tolterodine Tartrate,119565,tolterodine
+Tolterodine Tartrate ER,Tolterodine Tartrate ER,Tolterodine Tartrate,119565,tolterodine
+Tolvaptan,Jynarque,Tolvaptan,358257,tolvaptan
+Tolvaptan,Samsca,Tolvaptan,358257,tolvaptan
+Tolvaptan,Tolvaptan,Tolvaptan,358257,tolvaptan
+Topiramate,Eprontia,Topiramate,38404,topiramate
+Topiramate,Qudexy XR,Topiramate,38404,topiramate
+Topiramate,Topamax,Topiramate,38404,topiramate
+Topiramate,Topiramate,Topiramate,38404,topiramate
+Topiramate,Topiramate ER,Topiramate,38404,topiramate
+Topiramate,Trokendi XR,Topiramate,38404,topiramate
+Topiramate ER,Eprontia,Topiramate,38404,topiramate
+Topiramate ER,Qudexy XR,Topiramate,38404,topiramate
+Topiramate ER,Topamax,Topiramate,38404,topiramate
+Topiramate ER,Topiramate,Topiramate,38404,topiramate
+Topiramate ER,Topiramate ER,Topiramate,38404,topiramate
+Topiramate ER,Trokendi XR,Topiramate,38404,topiramate
+Toremifene Citrate,Fareston,Toremifene Citrate,38409,toremifene
+Toremifene Citrate,Toremifene Citrate,Toremifene Citrate,38409,toremifene
+Torsemide,Soaanz,Torsemide,38413,torsemide
+Torsemide,Torsemide,Torsemide,38413,torsemide
+Trandolapril,Trandolapril,Trandolapril,38454,trandolapril
+Trandolapril-Verapamil HCl ER,Trandolapril-Verapamil ER,Trandolapril/Verapamil HCl,11170|38454,verapamil | trandolapril
+Tranexamic Acid,Tranexamic Acid*,Tranexamic Acid,10691,tranexamic acid
+Tranylcypromine Sulfate,Parnate,Tranylcypromine Sulfate,10734,tranylcypromine
+Tranylcypromine Sulfate,Tranylcypromine Sulfate,Tranylcypromine Sulfate,10734,tranylcypromine
+Travoprost (BAK Free),Travatan Z,Travoprost,283809,travoprost
+Travoprost (BAK Free),Travoprost,Travoprost,283809,travoprost
+Trazodone,Trazodone HCl,Trazodone HCl,10737,trazodone
+Tretinoin,Altreno,Tretinoin,10753,tretinoin
+Tretinoin,Atralin,Tretinoin,10753,tretinoin
+Tretinoin,Retin-A,Tretinoin,10753,tretinoin
+Tretinoin,Tretinoin*,Tretinoin,10753,tretinoin
+Triamcinolone Acetonide,Kenalog-10,Triamcinolone Acetonide,10759,triamcinolone
+Triamcinolone Acetonide,Kenalog-40,Triamcinolone Acetonide,10759,triamcinolone
+Triamcinolone Acetonide,Kenalog-80,Triamcinolone Acetonide,10759,triamcinolone
+Triamcinolone Acetonide,Oralone,Triamcinolone Acetonide,10759,triamcinolone
+Triamcinolone Acetonide,Triamcinolone Acetonide*,Triamcinolone Acetonide,10759,triamcinolone
+Triamcinolone Acetonide,Zilretta,Triamcinolone Acetonide,10759,triamcinolone
+Triamterene,Dyrenium,Triamterene,10763,triamterene
+Triamterene,Triamterene,Triamterene,10763,triamterene
+Triamterene & Hydrochlorothiazide,Triamterene-Hydrochlorothiazid,Triamterene/Hydrochlorothiazid,10763|5487,triamterene | hydrochlorothiazide
+Triamterene-HCTZ,Triamterene-Hydrochlorothiazid,Triamterene/Hydrochlorothiazid,10763|5487,triamterene | hydrochlorothiazide
+Trientine HCl,Cuvrior,Trientine Tetrahydrochloride,10798,trientine
+Trientine HCl,Syprine,Trientine HCl,10798,trientine
+Trientine HCl,Trientine HCl,Trientine HCl,10798,trientine
+Trifluoperazine HCl,Trifluoperazine HCl,Trifluoperazine HCl,10800,trifluoperazine
+Trifluridine,Trifluridine,Trifluridine,10803,trifluridine
+Trihexyphenidyl HCl,Trihexyphenidyl HCl,Trihexyphenidyl HCl,10811,trihexyphenidyl
+Trimethoprim,Trimethoprim,Trimethoprim,10829,trimethoprim
+Trimipramine Maleate,Trimipramine Maleate,Trimipramine Maleate,10834,trimipramine
+Tropicamide,Tropicamide,Tropicamide,10869,tropicamide
+Trospium Chloride,Trospium Chloride,Trospium Chloride,236778,trospium
+Trospium Chloride,Trospium Chloride ER,Trospium Chloride,236778,trospium
+Trospium Chloride ER,Trospium Chloride,Trospium Chloride,236778,trospium
+Trospium Chloride ER,Trospium Chloride ER,Trospium Chloride,236778,trospium
+Ursodiol,Reltone,Ursodiol,62427,ursodeoxycholate
+Ursodiol,Urso,Ursodiol,62427,ursodeoxycholate
+Ursodiol,Urso Forte,Ursodiol,62427,ursodeoxycholate
+Ursodiol,Ursodiol,Ursodiol,62427,ursodeoxycholate
+Valacyclovir,Valacyclovir,Valacyclovir HCl,73645,valacyclovir
+Valacyclovir,Valtrex,Valacyclovir HCl,73645,valacyclovir
+Valganciclovir HCl,Valcyte,Valganciclovir HCl,275891,valganciclovir
+Valganciclovir HCl,Valganciclovir HCl,Valganciclovir HCl,275891,valganciclovir
+Valproate Sodium,Depakote,Divalproex Sodium,40254,valproate
+Valproate Sodium,Depakote ER,Divalproex Sodium,40254,valproate
+Valproate Sodium,Depakote Sprinkle,Divalproex Sodium,40254,valproate
+Valproate Sodium,Divalproex Sodium,Divalproex Sodium,40254,valproate
+Valproate Sodium,Divalproex Sodium ER,Divalproex Sodium,40254,valproate
+Valproate Sodium,Valproic Acid,Valproic Acid,40254,valproate
+Valproic Acid,Depakote,Divalproex Sodium,40254,valproate
+Valproic Acid,Depakote ER,Divalproex Sodium,40254,valproate
+Valproic Acid,Depakote Sprinkle,Divalproex Sodium,40254,valproate
+Valproic Acid,Divalproex Sodium,Divalproex Sodium,40254,valproate
+Valproic Acid,Divalproex Sodium ER,Divalproex Sodium,40254,valproate
+Valproic Acid,Valproic Acid,Valproic Acid,40254,valproate
+Valsartan,Diovan,Valsartan,69749,valsartan
+Valsartan,Valsartan,Valsartan,69749,valsartan
+Valsartan-Hydrochlorothiazide,Diovan HCT,Valsartan/Hydrochlorothiazide,5487|69749,hydrochlorothiazide | valsartan
+Valsartan-Hydrochlorothiazide,Valsartan-Hydrochlorothiazide,Valsartan/Hydrochlorothiazide,5487|69749,hydrochlorothiazide | valsartan
+Vancomycin,Firvanq,Vancomycin HCl,11124,vancomycin
+Vancomycin,Vancocin HCl,Vancomycin HCl,11124,vancomycin
+Vancomycin,Vancomycin HCl*,Vancomycin HCl,11124,vancomycin
+Vardenafil HCl,Vardenafil HCl,Vardenafil HCl,306674,vardenafil
+Vardenafil HCl Orally Disintegrating Tablet,Vardenafil HCl,Vardenafil HCl,306674,vardenafil
+Varenicline Tartrate,Chantix,Varenicline Tartrate,591622,varenicline
+Varenicline Tartrate,Tyrvaya,Varenicline Tartrate,591622,varenicline
+Varenicline Tartrate,Varenicline Tartrate,Varenicline Tartrate,591622,varenicline
+Venlafaxine,Effexor XR,Venlafaxine HCl,39786,venlafaxine
+Venlafaxine,Venlafaxine HCl,Venlafaxine HCl,39786,venlafaxine
+Venlafaxine,Venlafaxine HCl ER,Venlafaxine HCl,39786,venlafaxine
+Venlafaxine HCl ER,Effexor XR,Venlafaxine HCl,39786,venlafaxine
+Venlafaxine HCl ER,Venlafaxine HCl,Venlafaxine HCl,39786,venlafaxine
+Venlafaxine HCl ER,Venlafaxine HCl ER,Venlafaxine HCl,39786,venlafaxine
+Verapamil HCl,Verapamil ER,Verapamil HCl,11170,verapamil
+Verapamil HCl,Verapamil ER PM,Verapamil HCl,11170,verapamil
+Verapamil HCl,Verapamil HCl*,Verapamil HCl,11170,verapamil
+Verapamil HCl,Verapamil SR,Verapamil HCl,11170,verapamil
+Verapamil HCl,Verelan PM,Verapamil HCl,11170,verapamil
+Verapamil HCl ER,Verapamil ER,Verapamil HCl,11170,verapamil
+Verapamil HCl ER,Verapamil ER PM,Verapamil HCl,11170,verapamil
+Verapamil HCl ER,Verapamil HCl*,Verapamil HCl,11170,verapamil
+Verapamil HCl ER,Verapamil SR,Verapamil HCl,11170,verapamil
+Verapamil HCl ER,Verelan PM,Verapamil HCl,11170,verapamil
+Verapamil HCl ER/SR,Verapamil ER,Verapamil HCl,11170,verapamil
+Verapamil HCl ER/SR,Verapamil ER PM,Verapamil HCl,11170,verapamil
+Verapamil HCl ER/SR,Verapamil HCl*,Verapamil HCl,11170,verapamil
+Verapamil HCl ER/SR,Verapamil SR,Verapamil HCl,11170,verapamil
+Verapamil HCl ER/SR,Verelan PM,Verapamil HCl,11170,verapamil
+Vilazodone HCl,Viibryd,Vilazodone HCl,1086769,vilazodone
+Vilazodone HCl,Vilazodone HCl,Vilazodone HCl,1086769,vilazodone
+Voriconazole,Vfend,Voriconazole,121243,voriconazole
+Voriconazole,Vfend IV,Voriconazole,121243,voriconazole
+Voriconazole,Voriconazole*,Voriconazole,121243,voriconazole
+Warfarin,Jantoven,Warfarin Sodium,11289,warfarin
+Warfarin,Warfarin Sodium,Warfarin Sodium,11289,warfarin
+Zafirlukast,Zafirlukast,Zafirlukast,114970,zafirlukast
+Zidovudine,Zidovudine,Zidovudine,11413,zidovudine
+Zileuton ER,Zileuton ER,Zileuton,40575,zileuton
+Zileuton ER,Zyflo,Zileuton,40575,zileuton
+Ziprasidone HCl,Geodon,Ziprasidone HCl,115698,ziprasidone
+Ziprasidone HCl,Geodon,Ziprasidone Mesylate,115698,ziprasidone
+Ziprasidone HCl,Ziprasidone HCl,Ziprasidone HCl,115698,ziprasidone
+Ziprasidone HCl,Ziprasidone Mesylate,Ziprasidone Mesylate,115698,ziprasidone
+Zolmitriptan,Zolmitriptan ODT,Zolmitriptan,135775,zolmitriptan
+Zolmitriptan,Zolmitriptan*,Zolmitriptan,135775,zolmitriptan
+Zolmitriptan,Zomig*,Zolmitriptan,135775,zolmitriptan
+Zonisamide,Zonegran,Zonisamide,39998,zonisamide
+Zonisamide,Zonisade,Zonisamide,39998,zonisamide
+Zonisamide,Zonisamide,Zonisamide,39998,zonisamide
