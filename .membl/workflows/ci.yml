@@ -1,0 +1,62 @@
+# Native Membl workflow (v1). Keep job id `ci` so the check context stays `CI / ci`.
+version: 1
+name: CI
+
+on:
+  pull_request: {}
+  push:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  policy: cancel-superseded-pr
+
+defaults:
+  compute:
+    intent: balanced
+    size: membl-x64
+
+env:
+  CI: "1"
+
+jobs:
+  base-checks:
+    name: Base checks
+    permissions:
+      contents: read
+    timeout-minutes: 10
+    steps:
+      - uses: checkout
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Compile Python sources
+        run: |
+          set -euo pipefail
+          python3 -m py_compile *.py data/*.py
+      - name: Verify Cost Plus snapshot and tracked outputs
+        run: |
+          set -euo pipefail
+          python3 -c 'from catalog import snapshot; items = snapshot(); print(f"Verified snapshot: {len(items)} offers")'
+          sha256sum -c checks/outputs.sha256
+      - name: Run offline unit and evidence tests
+        run: |
+          set -euo pipefail
+          # Full `python3 -m unittest` also exercises raw-input tests
+          # (test_spending, test_original_claim_totals, ReleaseTests) that
+          # require git-ignored CMS/NLM downloads under data/raw/ and work/rrf/.
+          python3 -m unittest -v \
+            test_partd.NameTests \
+            test_evidence.EvidenceTests.test_recovery \
+            test_evidence.EvidenceTests.test_fees_and_codes \
+            test_evidence.EvidenceTests.test_pair \
+            test_evidence.EvidenceTests.test_benchmark \
+            test_evidence.EvidenceTests.test_article_prices \
+            test_evidence.EvidenceTests.test_quantities \
+            test_evidence.PaymentTests.test_two_packages \
+            test_evidence.PaymentTests.test_teva_q2
+
+  ci:
+    type: gate
+    needs: [base-checks]
