@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public CMS drug spending dataset (Olanzapine-Fluoxetine HCl row false positive)"
+paths = ['''^results/spending\.csv$''']
